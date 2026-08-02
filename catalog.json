@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "assetVersion": "v1",
+  "assetVersion": "v2",
   "quizCount": 16,
-  "totalBytes": 58986106,
+  "totalBytes": 245098352,
   "quizzes": [
     {
       "quiz": "africa",
@@ -10,8 +10,8 @@
       "height": 10240,
       "tileSize": 512,
       "tileCount": 216,
-      "totalBytes": 2016364,
-      "source": "NASA Blue Marble Next Generation (April 2004)"
+      "totalBytes": 9924094,
+      "source": "ESA WorldCover Sentinel-2 median L2A RGB composite (2021, 10 m)"
     },
     {
       "quiz": "asia",
@@ -19,8 +19,8 @@
       "height": 10240,
       "tileSize": 512,
       "tileCount": 320,
-      "totalBytes": 5027258,
-      "source": "NASA Blue Marble Next Generation (April 2004)"
+      "totalBytes": 15499014,
+      "source": "ESA WorldCover Sentinel-2 median L2A RGB composite (2021, 10 m)"
     },
     {
       "quiz": "australia",
@@ -28,8 +28,8 @@
       "height": 10240,
       "tileSize": 512,
       "tileCount": 309,
-      "totalBytes": 2267952,
-      "source": "NASA Blue Marble Next Generation (April 2004)"
+      "totalBytes": 19260534,
+      "source": "ESA WorldCover Sentinel-2 median L2A RGB composite (2021, 10 m)"
     },
     {
       "quiz": "brazil",
@@ -37,8 +37,8 @@
       "height": 10240,
       "tileSize": 512,
       "tileCount": 226,
-      "totalBytes": 1686246,
-      "source": "NASA Blue Marble Next Generation (April 2004)"
+      "totalBytes": 13039288,
+      "source": "ESA WorldCover Sentinel-2 median L2A RGB composite (2021, 10 m)"
     },
     {
       "quiz": "canada",
@@ -46,8 +46,8 @@
       "height": 10240,
       "tileSize": 512,
       "tileCount": 288,
-      "totalBytes": 3492452,
-      "source": "NASA Blue Marble Next Generation (April 2004)"
+      "totalBytes": 20041760,
+      "source": "ESA WorldCover Sentinel-2 median L2A RGB composite (2021, 10 m)"
     },
     {
       "quiz": "china",
@@ -55,8 +55,8 @@
       "height": 10240,
       "tileSize": 512,
       "tileCount": 279,
-      "totalBytes": 3070858,
-      "source": "NASA Blue Marble Next Generation (April 2004)"
+      "totalBytes": 21464300,
+      "source": "ESA WorldCover Sentinel-2 median L2A RGB composite (2021, 10 m)"
     },
     {
       "quiz": "europe",
@@ -64,8 +64,8 @@
       "height": 10240,
       "tileSize": 512,
       "tileCount": 288,
-      "totalBytes": 3807326,
-      "source": "NASA Blue Marble Next Generation (April 2004)"
+      "totalBytes": 14906538,
+      "source": "ESA WorldCover Sentinel-2 median L2A RGB composite (2021, 10 m)"
     },
     {
       "quiz": "france",
@@ -73,8 +73,8 @@
       "height": 10240,
       "tileSize": 512,
       "tileCount": 249,
-      "totalBytes": 1893302,
-      "source": "NASA Blue Marble Next Generation, April 2004 (500 m)"
+      "totalBytes": 15072032,
+      "source": "ESA WorldCover Sentinel-2 median L2A RGB composite (2021, 10 m)"
     },
     {
       "quiz": "germany",
@@ -82,7 +82,7 @@
       "height": 10240,
       "tileSize": 512,
       "tileCount": 242,
-      "totalBytes": 16452260,
+      "totalBytes": 20230456,
       "source": "ESA WorldCover Sentinel-2 median L2A RGB composite (2021, 10 m)"
     },
     {
@@ -91,8 +91,8 @@
       "height": 10240,
       "tileSize": 512,
       "tileCount": 190,
-      "totalBytes": 1361022,
-      "source": "NASA Blue Marble Next Generation (April 2004)"
+      "totalBytes": 12791232,
+      "source": "ESA WorldCover Sentinel-2 median L2A RGB composite (2021, 10 m)"
     },
     {
       "quiz": "mexico",
@@ -100,17 +100,17 @@
       "height": 10240,
       "tileSize": 512,
       "tileCount": 280,
-      "totalBytes": 1392250,
-      "source": "NASA Blue Marble Next Generation (April 2004)"
+      "totalBytes": 15205882,
+      "source": "ESA WorldCover Sentinel-2 median L2A RGB composite (2021, 10 m)"
     },
     {
       "quiz": "north-america",
       "width": 16384,
       "height": 14043,
       "tileSize": 512,
-      "tileCount": 357,
-      "totalBytes": 4244776,
-      "source": "NASA Blue Marble Next Generation (April 2004)"
+      "tileCount": 342,
+      "totalBytes": 20016878,
+      "source": "ESA WorldCover Sentinel-2 median L2A RGB composite (2021, 10 m)"
     },
     {
       "quiz": "south-america",
@@ -118,8 +118,8 @@
       "height": 16384,
       "tileSize": 512,
       "tileCount": 374,
-      "totalBytes": 3131968,
-      "source": "NASA Blue Marble Next Generation (April 2004)"
+      "totalBytes": 20390048,
+      "source": "ESA WorldCover Sentinel-2 median L2A RGB composite (2021, 10 m)"
     },
     {
       "quiz": "uk",
@@ -127,8 +127,8 @@
       "height": 10240,
       "tileSize": 512,
       "tileCount": 124,
-      "totalBytes": 517890,
-      "source": "NASA Blue Marble Next Generation (April 2004)"
+      "totalBytes": 4986106,
+      "source": "ESA WorldCover Sentinel-2 median L2A RGB composite (2021, 10 m)"
     },
     {
       "quiz": "usa",
@@ -136,17 +136,17 @@
       "height": 10240,
       "tileSize": 512,
       "tileCount": 434,
-      "totalBytes": 3776484,
-      "source": "NASA Blue Marble Next Generation (April 2004)"
+      "totalBytes": 10682372,
+      "source": "ESA WorldCover Sentinel-2 median L2A RGB composite (2021, 10 m)"
     },
     {
       "quiz": "world",
       "width": 16384,
       "height": 10240,
       "tileSize": 512,
-      "tileCount": 290,
-      "totalBytes": 4847698,
-      "source": "NASA Blue Marble Next Generation (April 2004)"
+      "tileCount": 286,
+      "totalBytes": 11587818,
+      "source": "ESA WorldCover Sentinel-2 median L2A RGB composite (2021, 10 m)"
     }
   ]
 }

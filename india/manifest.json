@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "quiz": "india",
-  "generatedAtUtc": "2026-08-01T23:57:50.625Z",
-  "source": "NASA Blue Marble Next Generation (April 2004)",
-  "sourceUrl": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/bmng/bmng-base/april/world.200404.3x21600x10800_geo.tif",
+  "generatedAtUtc": "2026-08-02T10:55:21.032Z",
+  "source": "ESA WorldCover Sentinel-2 median L2A RGB composite (2021, 10 m)",
+  "sourceUrl": "https://esa-worldcover.org/en/data-access",
   "sourceBounds": [
-    -180,
-    -90,
-    180,
-    90
+    67,
+    5,
+    99,
+    37
   ],
   "width": 16384,
   "height": 10240,
@@ -19,7 +19,7 @@
   "minScale": 6,
   "preloadRadius": 0,
   "sharpenSigma": 0.4,
-  "totalBytes": 1361022,
+  "totalBytes": 12791232,
   "tiles": [
     {
       "column": 10,
@@ -29,8 +29,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c10_r00.webp",
-      "bytes": 13696,
-      "sha256": "8A0B1A3E6FA45A1811173D44CFFD3AC8AB2D411C91A7B660BE2F3FF8BE429909"
+      "bytes": 115548,
+      "sha256": "50D1FE1917C39884036C93A0724C5879B2245D829214BE57F474C5B1F90BD67A"
     },
     {
       "column": 11,
@@ -40,8 +40,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c11_r00.webp",
-      "bytes": 14534,
-      "sha256": "D2E3E51818D921AE54860E5A2942A66C62CD15EE9AC756D4A69317FE00DDB864"
+      "bytes": 132902,
+      "sha256": "31A28F6D3C8C9A2DCE7CCE4D4F294DBB2A15BA31B6C1BD247A56B260DD3E7C0F"
     },
     {
       "column": 12,
@@ -51,8 +51,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c12_r00.webp",
-      "bytes": 15126,
-      "sha256": "41B8D36B3CDECDA6E8E9F0F73DF0B8134712DD6D478B5BB7DE2EC4C198BD04E4"
+      "bytes": 147498,
+      "sha256": "7BF28DE6D6C95B3E64ECB9F58F685F94F469DC388DE29DD124297E830A98DEFB"
     },
     {
       "column": 13,
@@ -62,8 +62,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c13_r00.webp",
-      "bytes": 15242,
-      "sha256": "0F1B3CF64C09E5F072B42D2EC2573D7FE3A34211CF5E7419A6EE5A04A5CD23CB"
+      "bytes": 144390,
+      "sha256": "A6407B417746A0B722F09F126F13B4CC8F1F1A24E1988DBA160580CC7C99FAE7"
     },
     {
       "column": 10,
@@ -73,8 +73,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c10_r01.webp",
-      "bytes": 7412,
-      "sha256": "9FAE189D90706A3B76182672A589ECA6138B92957FAB2BA5E9AE56649A9E203D"
+      "bytes": 94344,
+      "sha256": "00F10FA51D7B482904FAC8FBB6718D7F09D75712C6043E94D2468B778818EFA5"
     },
     {
       "column": 11,
@@ -84,8 +84,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c11_r01.webp",
-      "bytes": 12158,
-      "sha256": "28702F0A82E8E55BF1966167F491FEBE3E4FAC3F5D2F666F9E84FEA99185DE3C"
+      "bytes": 101262,
+      "sha256": "895B26F1320A8776CE5C458F7FF11FD43B754937519ED9F87DDB09F5FBFB16AC"
     },
     {
       "column": 12,
@@ -95,8 +95,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c12_r01.webp",
-      "bytes": 15686,
-      "sha256": "09DF9871CB7E7FC1C44CA659A62B73720B6D2F8B486F522AEDA4B776F04DBFA5"
+      "bytes": 150216,
+      "sha256": "3626E41E5FD785EC33C48D9C71FAF05D9E484B022B69DDFAE03E99F0595C30BF"
     },
     {
       "column": 13,
@@ -106,8 +106,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c13_r01.webp",
-      "bytes": 15970,
-      "sha256": "A59D84B0A038E1B9DB9700E896DEC568787A3230FE5141605D3E58E9298CFA8D"
+      "bytes": 127864,
+      "sha256": "1B978ADE75F8A36C3679E625A89C80A279DE6A76A40748FD2EEA2DBD4B90935D"
     },
     {
       "column": 14,
@@ -117,8 +117,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c14_r01.webp",
-      "bytes": 13548,
-      "sha256": "DFDB20600E4775C4DAC8F503A351DC22FDA76580F2BA942729966B4D972E3653"
+      "bytes": 114348,
+      "sha256": "E783E05C83F08ABF8C4ED4C2349E785BF633D9CA36C9D5D72865B49060008336"
     },
     {
       "column": 11,
@@ -128,8 +128,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c11_r02.webp",
-      "bytes": 5710,
-      "sha256": "8B597DBF93F480876EDF32711D2D87906FD548BB0A4FDBB0C954D4D01E259CFE"
+      "bytes": 71232,
+      "sha256": "E997B6D433944A2FF1ECB4D40FE5377EA6CD1CBED136ECFF32EB3D038A8657A0"
     },
     {
       "column": 12,
@@ -139,8 +139,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c12_r02.webp",
-      "bytes": 12972,
-      "sha256": "4C9B257A3EF5546477F407DB9F31312B09B60982A8D2C770FE7A4DAEA16BC851"
+      "bytes": 105968,
+      "sha256": "302CB4168D269D05C82A0FD6ABB3911DDE305C64FCD30781A29F776BFE02CCB6"
     },
     {
       "column": 13,
@@ -150,8 +150,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c13_r02.webp",
-      "bytes": 16568,
-      "sha256": "5F7E8A6E9A8A895099E1E93DF6BD34A32B492E6A28283D927AB64C46E2A00DA0"
+      "bytes": 145762,
+      "sha256": "AD2B6BDA8B19DE0006B4BCE03710944C45B7B1BB0AEAD86B95C0A9AC79A4AAB6"
     },
     {
       "column": 14,
@@ -161,8 +161,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c14_r02.webp",
-      "bytes": 11672,
-      "sha256": "4B32A14E4067535E9F4FA644767CD37044A4487EF934879770A75AF4C2F51C1A"
+      "bytes": 114056,
+      "sha256": "FE295F2469623BE9072BF0B89502E948F4FA03140B9A8D9C3EDD2097F8A165FF"
     },
     {
       "column": 10,
@@ -172,8 +172,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c10_r03.webp",
-      "bytes": 6112,
-      "sha256": "32B41846BDAD7BC734D05B943A3352FA7A47B05DC601CED1252F47EF3E6DC4E7"
+      "bytes": 92754,
+      "sha256": "842E752C387D8606310B48DDD8EC3F8E0A94B48ED71DAAE13258F813EAFAEA6C"
     },
     {
       "column": 11,
@@ -183,8 +183,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c11_r03.webp",
-      "bytes": 4346,
-      "sha256": "190CA19DE483C5A0142ABC349310D0E6C8DC757C21FF719B60461A2FFA029148"
+      "bytes": 73616,
+      "sha256": "76262E63D55D31EA361B56E5E7F6996A04C76A23AB0AEF3995957D1F3665F310"
     },
     {
       "column": 12,
@@ -194,8 +194,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c12_r03.webp",
-      "bytes": 6252,
-      "sha256": "2C577EA8B70214D4450994D4D2446170FE5D5DDBE0C3E3BC2449CF6A8EA4350D"
+      "bytes": 74110,
+      "sha256": "989C1EEF25FBD9B4F7912B36312D17A9DF91DD6696054FB17F09127278197699"
     },
     {
       "column": 13,
@@ -205,8 +205,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c13_r03.webp",
-      "bytes": 13352,
-      "sha256": "439F7474B6456BB54C993EB5A677EC3D13D92C47759A6E897D439D5BD9FF89F9"
+      "bytes": 101682,
+      "sha256": "FFD793374319FD8C5310E6EDEF6AC1EC82FED8F3C782E076FA3A95B70E9E85D6"
     },
     {
       "column": 14,
@@ -216,8 +216,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c14_r03.webp",
-      "bytes": 14968,
-      "sha256": "8FE582A4BCF388F6BD4F3EA1E0BBB0C1DF63818DDD73E8D348373A3749CA1C79"
+      "bytes": 129336,
+      "sha256": "75FF2C91449822DE6F361C6EF0E0FB4219611E13C5BC8029B07A7322B0D92FCE"
     },
     {
       "column": 15,
@@ -227,8 +227,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c15_r03.webp",
-      "bytes": 16464,
-      "sha256": "E17B02D89E3FBC97167764B79A7B4F9F3AA365C4BCAFA3DB13E43E297C8839FA"
+      "bytes": 130662,
+      "sha256": "E4BCC3555F3CA7ECC245FFEE5BB5E364076FB7B8DAAED5158FD1CF47A9012E6B"
     },
     {
       "column": 23,
@@ -238,8 +238,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c23_r03.webp",
-      "bytes": 22152,
-      "sha256": "CAF7D3A15FEAEC68D43D52FE2D9F8C1E9782FFB2F58CCC61912D5E4D524CE817"
+      "bytes": 124188,
+      "sha256": "F2D5EFEB226375457ABB9928AD6CED06598532CFA5B1FBFF8996FB8CF96DEB01"
     },
     {
       "column": 24,
@@ -249,8 +249,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c24_r03.webp",
-      "bytes": 21304,
-      "sha256": "CDEABAA61928D8A7C71EA31FC0D3692DF1C9B09AB0A6D252868BBC1DBFC47606"
+      "bytes": 142616,
+      "sha256": "4878A527929CA0D5228335C779172C089592370966A03D8A12C7307A66D8EFCC"
     },
     {
       "column": 9,
@@ -260,8 +260,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c09_r04.webp",
-      "bytes": 4794,
-      "sha256": "0C348AA21A8D5C4172D0231581FB0815A13C3E1367DE526686701641007475B5"
+      "bytes": 71836,
+      "sha256": "6634707CAABD35242C7252F8A228E58CA0B07E5BA2FD967BBB60EF5550E2E76E"
     },
     {
       "column": 10,
@@ -271,8 +271,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c10_r04.webp",
-      "bytes": 4468,
-      "sha256": "811F1D52E532E97529BC774F8A5DA794F199102CD37B7553871A1817880DDD07"
+      "bytes": 85030,
+      "sha256": "E9FC7774DE718B62D5690EDE61387E144CFF525F97E661E79796A1C4A6E85E1A"
     },
     {
       "column": 11,
@@ -282,8 +282,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c11_r04.webp",
-      "bytes": 4258,
-      "sha256": "71416819511FE18E41A2E405A4F1E3E6AA0AFB3384B03AFD086D133E6439848F"
+      "bytes": 82210,
+      "sha256": "3D8D43D0C7AE709F64DA1FDB32D58A787FE158D8023431476A19D1526D6241D0"
     },
     {
       "column": 12,
@@ -293,8 +293,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c12_r04.webp",
-      "bytes": 4978,
-      "sha256": "DCB11F013A4C62D77CFC9695E2AA64A79888ED00EF7FC1FADDCAD82E9E23F7DE"
+      "bytes": 77656,
+      "sha256": "64D815177C4C314FE06720F5885B2923FA24BB92168430D676ECDB2BF76302DA"
     },
     {
       "column": 13,
@@ -304,8 +304,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c13_r04.webp",
-      "bytes": 5608,
-      "sha256": "294E87AF4041FB19C5A5F6B58B77435E98FBF59061248782F6D1DAFFA6884B94"
+      "bytes": 69554,
+      "sha256": "C7FC80EC6240E7F8B1BA1F6EC548B804ECE543DBF2E07D0340BB687288EC80BD"
     },
     {
       "column": 14,
@@ -315,8 +315,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c14_r04.webp",
-      "bytes": 9558,
-      "sha256": "F4A863C9A2180BC66E756273ED866DCE13D37B078232201B79719CBF5351D275"
+      "bytes": 76092,
+      "sha256": "D14A3E5799548D7FB4FE24C568DF87D3AE89A6C6714A80C7243546B9CF1F9DF0"
     },
     {
       "column": 15,
@@ -326,8 +326,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c15_r04.webp",
-      "bytes": 14168,
-      "sha256": "BB03A033DEF11C42D8C8591B11A772A328B41A87E2AFFD6E4FA699DD6E36E589"
+      "bytes": 97604,
+      "sha256": "620804766BEB9F2572CE1229A7574DA497FDB90AE1F92B11A3668D9F27990300"
     },
     {
       "column": 22,
@@ -337,8 +337,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c22_r04.webp",
-      "bytes": 16850,
-      "sha256": "59545B802B1F6814A261BF80EC3B230A58BDA446E8223019D1BAC4C32AAB3626"
+      "bytes": 102898,
+      "sha256": "6D978D870CB3444E57A01BD81DDA050EBA754CC60997A76F7A1549C93308B2A8"
     },
     {
       "column": 23,
@@ -348,8 +348,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c23_r04.webp",
-      "bytes": 11040,
-      "sha256": "25BFA037C1BBD96C0A13E4930C0124A45655E2A359BEBABF2067DF3957836138"
+      "bytes": 78612,
+      "sha256": "CB819D97120ABCCAC35EB9E79A18F4962ABFBA0449F915E831A1E3EB996EDC27"
     },
     {
       "column": 24,
@@ -359,8 +359,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c24_r04.webp",
-      "bytes": 13764,
-      "sha256": "DCF5041AFD4D5A73A7824D2115219D16BA88AA9F2C98613B590EFA2011EBDA3D"
+      "bytes": 90126,
+      "sha256": "0B397872F92D00D1B61FC8099EAAE049A7BAA5FD93B6C1409479304993106394"
     },
     {
       "column": 25,
@@ -370,8 +370,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c25_r04.webp",
-      "bytes": 16330,
-      "sha256": "09FE69D7E835BB39258B5918DAC13664DA40BB5556202C89345D85E65F7E79F9"
+      "bytes": 93884,
+      "sha256": "3C4641C5BA9E00902837AB44FB97AAD0C859F37271C81D1060940C04116C652F"
     },
     {
       "column": 7,
@@ -381,8 +381,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c07_r05.webp",
-      "bytes": 6484,
-      "sha256": "4DBA2E41E7DE9F2BA0CBA968AECC803844EAD25F67FB7A21DDFBD0244F038A83"
+      "bytes": 87130,
+      "sha256": "774BC6640EC1B80D1A869F9A44A72D6CD978B110921EA988FE476DD8A2B887EC"
     },
     {
       "column": 8,
@@ -392,8 +392,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c08_r05.webp",
-      "bytes": 3840,
-      "sha256": "A9180FE90F77EF5A78E1DC8E08C3C34C1994B0947421D365DCEE29EAF8BF09B1"
+      "bytes": 47512,
+      "sha256": "FA01129288EB54B6E9AA96C7E966999878E3EE11CD90E51ED305D33CEE187F7F"
     },
     {
       "column": 9,
@@ -403,8 +403,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c09_r05.webp",
-      "bytes": 3240,
-      "sha256": "6A97C06016F6E259AAE95C77339A64AC90B1FA26DA95E98D531F203ACB7B6FAB"
+      "bytes": 67014,
+      "sha256": "E71A58A6BB89D8B9273F96F773BBEB030FD0FAAA7FD62830FCF4C609CFEEF86B"
     },
     {
       "column": 10,
@@ -414,8 +414,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c10_r05.webp",
-      "bytes": 3296,
-      "sha256": "D433C4C58F290DE6006ADBB79443E171B669D2C7EC35DB3C8CCD709F1C1AA915"
+      "bytes": 79562,
+      "sha256": "31C6DD7D50947F7DE4A996A4FCF67B4A9DFA63CC7AF7EFA97FC730C591108AF6"
     },
     {
       "column": 11,
@@ -425,8 +425,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c11_r05.webp",
-      "bytes": 4758,
-      "sha256": "F3D2B336D3D0A644DC6C8C7ED88AC7ABA683212A794757CB95D84F680EF2A7AF"
+      "bytes": 87198,
+      "sha256": "C1AE7C2F05B9588F096C06AD2ABBFF2FDEB14BD0FCD3E5E0F23E3EFE95EA748C"
     },
     {
       "column": 12,
@@ -436,8 +436,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c12_r05.webp",
-      "bytes": 5254,
-      "sha256": "CB87C0112517693F8F62CADC6300B2B793BA5053EC66461616791F53383098F1"
+      "bytes": 80694,
+      "sha256": "19D2856395B39D4223E0B6A131E86DAA5AAF2656D018EE27A2A8A37655E5C24D"
     },
     {
       "column": 13,
@@ -447,8 +447,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c13_r05.webp",
-      "bytes": 4812,
-      "sha256": "550266689C21786ACE0ADD44B1A38E9BC33B0CBD5EDA48D840F8657C85918FFC"
+      "bytes": 75872,
+      "sha256": "E15D7A770C3623E2EE466F3EE6D78449AD4BD004C1DD807DE93686D0E100D495"
     },
     {
       "column": 14,
@@ -458,8 +458,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c14_r05.webp",
-      "bytes": 5564,
-      "sha256": "4F570F692745ECD52EC3DB0FE6D6FF518F9811935BAF31C76E41786379AF02ED"
+      "bytes": 70948,
+      "sha256": "285186EE5C98692748DDCFD4D8758CAFEB21401311762CC3912DF73C48153E75"
     },
     {
       "column": 15,
@@ -469,8 +469,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c15_r05.webp",
-      "bytes": 7282,
-      "sha256": "4C12FEEFC500FC7C4E57ED07913A680DA677391D1AC5E44682A6774C2A567665"
+      "bytes": 72028,
+      "sha256": "677388F9520BAFDD2FD96C520BC2A7FFFEE1A0BE8EA17AED4404E5017A7CD05F"
     },
     {
       "column": 16,
@@ -480,8 +480,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c16_r05.webp",
-      "bytes": 8540,
-      "sha256": "FC8362EE126B9370EC44CD44CF9DDFD2A6B4D1CF66FB36E8863A28A25601807F"
+      "bytes": 74716,
+      "sha256": "DABDA2941B7264AFE484D6357AC9B66065642655743D7B34E8DE9583998CE006"
     },
     {
       "column": 17,
@@ -491,8 +491,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c17_r05.webp",
-      "bytes": 10604,
-      "sha256": "981F06E88CFD7F79AF6F526EB4BFA2F76652927A11B6571F202EDDAC0931DEA0"
+      "bytes": 81462,
+      "sha256": "6009AB7B52A916D68E29686B8DBC457EA543043E0E27B8C8B4C807F1A10311CE"
     },
     {
       "column": 19,
@@ -502,8 +502,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c19_r05.webp",
-      "bytes": 14112,
-      "sha256": "3119BC87FA90BE07D5C0A0B2E34A62A7800D961942E53B2651884B444244FF24"
+      "bytes": 105202,
+      "sha256": "E4EFDA7EC695FA535385323B45CF939B15B1B03837264FE28191A2A62D51F526"
     },
     {
       "column": 20,
@@ -513,8 +513,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c20_r05.webp",
-      "bytes": 12750,
-      "sha256": "6C48D1E991C5D9C8BDEAD938B28749DC01683FAA229C6D0F901ACB07E16CFDC3"
+      "bytes": 83462,
+      "sha256": "F32631E3905300A0CBD0443E53701372E0854A8D411E1352E0A2677C483F70F7"
     },
     {
       "column": 21,
@@ -524,8 +524,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c21_r05.webp",
-      "bytes": 11278,
-      "sha256": "45D33657BC802166AC82B118FB04407C1D042389595D2409689285ACD5308843"
+      "bytes": 77810,
+      "sha256": "0216038BFC21F60E3B81A07D8541A7041417D90B977A44498CCEBD73E818F4C1"
     },
     {
       "column": 22,
@@ -535,8 +535,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c22_r05.webp",
-      "bytes": 9118,
-      "sha256": "41D2245606200618F480B90170CE541DFAFC19C3D356BD78107002B89121E007"
+      "bytes": 72434,
+      "sha256": "C5BFC4BC0CEED221BCB4C2AEED80D672C17E2B5DD756140B70C5C10F0EED60BD"
     },
     {
       "column": 23,
@@ -546,8 +546,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c23_r05.webp",
-      "bytes": 8428,
-      "sha256": "D473EBE6CB7F674D24AF767B5217A1AF1705EB70A4C5409A580A580465090099"
+      "bytes": 75846,
+      "sha256": "99A276707802B8EC374369FEC6C771C27C0063C067E758ECB080473AC3206861"
     },
     {
       "column": 24,
@@ -557,8 +557,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c24_r05.webp",
-      "bytes": 6346,
-      "sha256": "60BEE4790AED03776EC685E2BE628E1ABEFD2470A7C1850845E32137F15A5D26"
+      "bytes": 55632,
+      "sha256": "2B52B551924BFA20CAE763FF078024083741BA4E6D664611C761547379F6D398"
     },
     {
       "column": 25,
@@ -568,8 +568,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c25_r05.webp",
-      "bytes": 5656,
-      "sha256": "044F7E3556D76560DC8CC7261F509A45D6998262EE0E6369EBE01D48BD06C43F"
+      "bytes": 53182,
+      "sha256": "525F8B24A1C261E5CF4901CAE2D4CB2CEB74A7A4F46C3DB66AC58AE1A5C53708"
     },
     {
       "column": 8,
@@ -579,8 +579,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c08_r06.webp",
-      "bytes": 4756,
-      "sha256": "3FE14D3F1D8F3815B1FADBBE9B24A6D55BDBAD2D70ED009E3A997C7AD2DE88A0"
+      "bytes": 65624,
+      "sha256": "D007DA6FB6238F876D9999E582F6A55323EE03CA03AB9BB5419B0936E74835D5"
     },
     {
       "column": 9,
@@ -590,8 +590,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c09_r06.webp",
-      "bytes": 3810,
-      "sha256": "D0A330837F48B8659FAC80588373796DE9015B9DA76EF7ADAF1BE6C0BB79AFFE"
+      "bytes": 79116,
+      "sha256": "732F7BD6EB435DFA96BEE263B738797D934DB609A92CD6E92404BA20427F1F41"
     },
     {
       "column": 10,
@@ -601,8 +601,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c10_r06.webp",
-      "bytes": 5686,
-      "sha256": "7D357A99428F939C6D6378E77957E37C37961E9538BE7354160A88B9E2902ED8"
+      "bytes": 88084,
+      "sha256": "CAA51A50FCFCDE89E585C9BBFF3AD5B60E32A2152AB1CE821F66F92EE27BD385"
     },
     {
       "column": 11,
@@ -612,8 +612,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c11_r06.webp",
-      "bytes": 6474,
-      "sha256": "9BD752D05BBC1519572C0C990898A393485E0F6087C3F477BE8386C120E0A600"
+      "bytes": 89352,
+      "sha256": "3FC7F7F3B3E32777E83FE1F82E206124319BED37B8E91432CFD307092444599D"
     },
     {
       "column": 12,
@@ -623,8 +623,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c12_r06.webp",
-      "bytes": 6024,
-      "sha256": "ECC8516953A00F558511EA79157FE54ABB8820C5AE30E7977E444B944C71434E"
+      "bytes": 84546,
+      "sha256": "AAC9C2F045D5DCDDD4B7F2CD2480A5CDB28C57805006F74EFB7ED44935ECBA07"
     },
     {
       "column": 13,
@@ -634,8 +634,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c13_r06.webp",
-      "bytes": 6014,
-      "sha256": "660B30C40010185911C6F10461FE005F4D9A272CD1F40A77CDB2FED112DB2D2C"
+      "bytes": 80434,
+      "sha256": "59D7DD68B39813C6F406CDF386748213E6F69DF329F42F9BDE9838E0E9676D69"
     },
     {
       "column": 14,
@@ -645,8 +645,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c14_r06.webp",
-      "bytes": 5242,
-      "sha256": "F7AEB3CFF7A191B501E985169085B3E5DF0D6663CD342EA142769A16DED5B590"
+      "bytes": 81532,
+      "sha256": "E48A56F7D540760BA7AC77762C92230DCF206990AFFA6A846B31D90D3DAD8957"
     },
     {
       "column": 15,
@@ -656,8 +656,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c15_r06.webp",
-      "bytes": 5392,
-      "sha256": "44373131655470C0408859628A839E80690EB89BEF971813AB1B42D8AC3C3FDB"
+      "bytes": 78842,
+      "sha256": "A635460ED653256E8C9453DFDF331F2F536087996C36401102A30DAC536A67A7"
     },
     {
       "column": 16,
@@ -667,8 +667,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c16_r06.webp",
-      "bytes": 5066,
-      "sha256": "61E793E7F2F0E5F388613DA840B1954D711790AA5186D07C7057CFB496A2119B"
+      "bytes": 61550,
+      "sha256": "037582B86D55D824B7A7D1AF92BD0DF731B171ADF6EC4DE99822C5ABF9B37972"
     },
     {
       "column": 17,
@@ -678,8 +678,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c17_r06.webp",
-      "bytes": 5308,
-      "sha256": "D307704196F4DB30CCE3A3A89C435B7473530A4ABA3B5C8CB2C1167598C87F7C"
+      "bytes": 59258,
+      "sha256": "857DE164CE39AC9D4E8C2F3A42AC00B1CC61FE6241D5147809B5223183C6F770"
     },
     {
       "column": 18,
@@ -689,8 +689,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c18_r06.webp",
-      "bytes": 6094,
-      "sha256": "944B38D290EFB75A14A1C0CCECE616029875BB9143B0962C282E16A9859E976E"
+      "bytes": 61502,
+      "sha256": "03B0928F4938B7AF672BFDA5A0053065E270F3B95B7E90E8F6AFE257BA846C95"
     },
     {
       "column": 19,
@@ -700,8 +700,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c19_r06.webp",
-      "bytes": 6204,
-      "sha256": "5188048B5AB7FBE6EE1A999252E072711A93EEC0343FE5AF3D862CB2CDBCBB2C"
+      "bytes": 61458,
+      "sha256": "83C64AE3378FCFDC97CA146CC02BC423965458E0D0A5CF5415524458DCA4E489"
     },
     {
       "column": 20,
@@ -711,8 +711,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c20_r06.webp",
-      "bytes": 7410,
-      "sha256": "5435F4BF486C40DCCDF131817388C7D37AEA3EFA1191590E38C8C02B293D35C3"
+      "bytes": 67442,
+      "sha256": "A0B2999CED701BB3156B72120DC53D66351C273C10E17DB92D28A0507D663EFF"
     },
     {
       "column": 21,
@@ -722,8 +722,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c21_r06.webp",
-      "bytes": 7264,
-      "sha256": "43A1711812EB04DBE5BAD493530C4EEEDF48D7B3DF9CDC9EB6EAC2BAFFF667FE"
+      "bytes": 69416,
+      "sha256": "BD662E6DC4E48798F50FC4FAE0B001C4AAA24877FEFCAECA18F763C53829B979"
     },
     {
       "column": 22,
@@ -733,8 +733,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c22_r06.webp",
-      "bytes": 7364,
-      "sha256": "9374026277326B3630B0869E43A3706BBF19281575E098D8DCE7A9B8DF2F1CFC"
+      "bytes": 64330,
+      "sha256": "A6F95F1709DCAAA8E1737AEE723ED9B3C4A01CB12F0BFD72DAF12FB77D43E530"
     },
     {
       "column": 23,
@@ -744,8 +744,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c23_r06.webp",
-      "bytes": 8112,
-      "sha256": "A7A50D18C54F716722C84BBA01272BDD05B6A4EF4294E0A8E53F5BD8FC3970B5"
+      "bytes": 65066,
+      "sha256": "0F2C78BD8D4862A5F0664661B263566AD7EB400EE531C43CF8F6EC3B92C5CEEB"
     },
     {
       "column": 24,
@@ -755,8 +755,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c24_r06.webp",
-      "bytes": 6810,
-      "sha256": "A0007DC71EC6A5A1FB48FBA6584EF2E37352D898CF44939C58F8DE8B038A9746"
+      "bytes": 56902,
+      "sha256": "E757BA5A1138A052FF411C5618FE24725F52E5303BD63110397F4D55D664268A"
     },
     {
       "column": 6,
@@ -766,8 +766,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c06_r07.webp",
-      "bytes": 6950,
-      "sha256": "3C9454D55133DC20FA62AC96FE1BD63B25E540103185E1A03DAFB6D7D6F91512"
+      "bytes": 53214,
+      "sha256": "FBB5E1213E082902C0AFC94797CD0CA9D574E8CFA0BA01BB13A87A5A41E8ED4B"
     },
     {
       "column": 7,
@@ -777,8 +777,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c07_r07.webp",
-      "bytes": 7270,
-      "sha256": "8011356E06D5B88289ABB39DB928E4CB3B3BCEECB17CCFC8EBC3DEC27CF3993E"
+      "bytes": 88076,
+      "sha256": "EF3E65C67AD8DE8735041F1319865C6CA8770371FDF0AF1FAC181CB0C98321FC"
     },
     {
       "column": 8,
@@ -788,8 +788,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c08_r07.webp",
-      "bytes": 5956,
-      "sha256": "5D5A976C073DCFB3A0DC26E3CF7F447D5E7DA349AFD93694764D9F6DE0C96B71"
+      "bytes": 78172,
+      "sha256": "5B391E3969E4A5675608CB0BFD4E1D87134DBFC3E328E7EED65B07A9F2C833DC"
     },
     {
       "column": 9,
@@ -799,8 +799,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c09_r07.webp",
-      "bytes": 5774,
-      "sha256": "138472FA84A4BF05AE034BCE7A35B3853EF029F75FCD276DF5B0D786F97EF377"
+      "bytes": 93704,
+      "sha256": "B54FC08E55170681C2995533B77C0EC0965C30A562981E1F3E49F557D66D5F83"
     },
     {
       "column": 10,
@@ -810,8 +810,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c10_r07.webp",
-      "bytes": 6984,
-      "sha256": "EF2FCB2A2A5A14E83063F8CF5C8E8C6BF9A07688313BFA9BB2C51ED06C9C16A7"
+      "bytes": 83990,
+      "sha256": "16F058F3F77E6426462A49507E661CA8B22078AEEE4814755C16B4C96F8EBDAA"
     },
     {
       "column": 11,
@@ -821,8 +821,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c11_r07.webp",
-      "bytes": 6718,
-      "sha256": "B7A780D1E8A59A9BF84FAF838C3B3E669579F4D7EE0FE0308DD928B890AF6590"
+      "bytes": 78422,
+      "sha256": "815E22731115DB9B737417371DA26BFF5CB45074150E27E9322D5516D87C98AB"
     },
     {
       "column": 12,
@@ -832,8 +832,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c12_r07.webp",
-      "bytes": 5672,
-      "sha256": "F32986AB5785F8A8E8392AA55FD784E22181BED3FFB0C6FA977386CEB51696CD"
+      "bytes": 66612,
+      "sha256": "19A24B80845616D698FA659E39C7F42F25F185D5FD16F9C3E03FC54794CBB3FA"
     },
     {
       "column": 13,
@@ -843,8 +843,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c13_r07.webp",
-      "bytes": 6372,
-      "sha256": "7FEF797BBCE3DF60A91D89C6EEC253897BEFC77D13346DB1E74F91D77A8299F6"
+      "bytes": 76898,
+      "sha256": "CA8FA03102BA40ADFC82B9A9B151158940262FB636D7F6ACA3EDBBC020D59451"
     },
     {
       "column": 14,
@@ -854,8 +854,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c14_r07.webp",
-      "bytes": 6474,
-      "sha256": "240AB996E78CA58F541C7122E4849094FA65DD56A79040A1FB3F356563C792CA"
+      "bytes": 77096,
+      "sha256": "35205AD11A7157F16CCEE6808A8073363E179946F1B18D4D0A8539A9151C8B9C"
     },
     {
       "column": 15,
@@ -865,8 +865,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c15_r07.webp",
-      "bytes": 6812,
-      "sha256": "B5638868403AFE098447D9E1C6F326A214E1E90AC1AF0A86544C1F8C5B8AC6B3"
+      "bytes": 75442,
+      "sha256": "0299F61D3C54CCDB4BEA7DA06139775848C13A07294BD48EF0666CE9181937FB"
     },
     {
       "column": 16,
@@ -876,8 +876,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c16_r07.webp",
-      "bytes": 7092,
-      "sha256": "57E827E55AA2699BA6F95F891ECC6149B035AC67EBB53C8858EAEDB602430116"
+      "bytes": 74046,
+      "sha256": "7A1A6BFB5D35409B72CFC6B54C02288462E97F0B98E58A960234B3B011947EFE"
     },
     {
       "column": 17,
@@ -887,8 +887,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c17_r07.webp",
-      "bytes": 5886,
-      "sha256": "1D6EB521CEF11FAC6FE67479F29EBDCB7A16369DA929CEB1533F0E8F0A3D0716"
+      "bytes": 62684,
+      "sha256": "074CCCE678DE1CDA0648E05A768994383D8B1E67565FF85510A35746B0FD1317"
     },
     {
       "column": 18,
@@ -898,8 +898,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c18_r07.webp",
-      "bytes": 6126,
-      "sha256": "9BEC023E83A688087D95CDEDFA6A1D2E2D20690E0B330165137D12F69AEFA52F"
+      "bytes": 72526,
+      "sha256": "6E5D3918261C2F79DD40A90648F2F6DA358C81F772DC808469AAAB35CB8F344D"
     },
     {
       "column": 19,
@@ -909,8 +909,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c19_r07.webp",
-      "bytes": 6684,
-      "sha256": "7088B253B39B617E75A963EED9E279F47AA6DB46A3517A58C2EF882C7E86D5A4"
+      "bytes": 62312,
+      "sha256": "77F00E2F82E60A2B493591F0DF2D7EA8D7A6BD684628B1B27DFF401138BAFD53"
     },
     {
       "column": 20,
@@ -920,8 +920,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c20_r07.webp",
-      "bytes": 7796,
-      "sha256": "B0B6F6CD355ADDA251DF926FF8ED2246C0AD4181168023A0525978B9D40A9352"
+      "bytes": 58114,
+      "sha256": "0BD0079BD703385C6AAECA22F641809981BBFE853158BE4150ADDA422E7D71EE"
     },
     {
       "column": 21,
@@ -931,8 +931,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c21_r07.webp",
-      "bytes": 7994,
-      "sha256": "F620C7604705D240DCB8885155EB78BF39A5F6C4E1AA9621EC7576DCAA7A4BFA"
+      "bytes": 62794,
+      "sha256": "79979A11119A0A152F392BF4B7512711D1A44778D359430B9A612B62948652EA"
     },
     {
       "column": 22,
@@ -942,8 +942,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c22_r07.webp",
-      "bytes": 7426,
-      "sha256": "C29C4CDA5F009037575C60C731A23E4052A34F4DC1B0C6F7A0601DCB28BE080A"
+      "bytes": 63790,
+      "sha256": "BE0E2109C0FB2980D5E888C1E374C407F5FE9238CA8684493A052F1D1269FB02"
     },
     {
       "column": 23,
@@ -953,8 +953,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c23_r07.webp",
-      "bytes": 7732,
-      "sha256": "5038EC72DA86E456A99EEE8406112EA092B427C0C798A0AAC01D1556A29BC152"
+      "bytes": 69030,
+      "sha256": "2894C08E94BDAA3C9660C979D447F3D1B31261418AAD791C4546A1F130DD1057"
     },
     {
       "column": 6,
@@ -964,8 +964,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c06_r08.webp",
-      "bytes": 2430,
-      "sha256": "27D63E89F9FD35CF5598B730B78DA80C2A16490CEDB4F1CA6C3696B4F0B0E934"
+      "bytes": 2484,
+      "sha256": "10FA913F808A52F41C61EC7F430021886BD41F509C2D36B264EA454E03578AE1"
     },
     {
       "column": 7,
@@ -975,8 +975,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c07_r08.webp",
-      "bytes": 8252,
-      "sha256": "53883565B949231B4C8E63F4FAAA61A2EF14862F9A07AC36F27564ECD77F2E2B"
+      "bytes": 65616,
+      "sha256": "AFCE0F955321C510054B2F159D33374E94A8812337F95F742038B40320D5BF54"
     },
     {
       "column": 8,
@@ -986,8 +986,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c08_r08.webp",
-      "bytes": 7696,
-      "sha256": "BDE5940D3D42086F533B1EEC4B807CCFA88B5ECD7FAA48DBBDF350B1694350EA"
+      "bytes": 85168,
+      "sha256": "A87462CBCE7C7A3A5193C433C261EACF07FE717A78C19814074910CFC7E77864"
     },
     {
       "column": 9,
@@ -997,8 +997,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c09_r08.webp",
-      "bytes": 5802,
-      "sha256": "DFBE49F5F09360D63885B5DBB227FE20FC3C42AA8F65EE0E38CDA407172F623B"
+      "bytes": 85976,
+      "sha256": "4E4E20B636D40F693101FFFE5B9E24C033BDD06D51E944173BADDDAC3AD45D35"
     },
     {
       "column": 10,
@@ -1008,8 +1008,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c10_r08.webp",
-      "bytes": 5898,
-      "sha256": "5F1ECFC051C938DA5CF754A0732D88EB50E3CC8530FC7E3C7CCB6BFE682FD3AF"
+      "bytes": 74268,
+      "sha256": "34AB009223CD4B570C400813868EA1726BBFF0B43C11A29D621526350F7B5EB0"
     },
     {
       "column": 11,
@@ -1019,8 +1019,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c11_r08.webp",
-      "bytes": 5764,
-      "sha256": "8867A061DAE78A166D2A3C6A1E791F3D38810717AB5ADB0086D08726C0B616C7"
+      "bytes": 62490,
+      "sha256": "6C3280ED3CAF663AC655366A0E35CDA37FA148F991EF6218C308307F84330C1F"
     },
     {
       "column": 12,
@@ -1030,8 +1030,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c12_r08.webp",
-      "bytes": 5442,
-      "sha256": "438FBCB5AFAB0B9B77BB492920058BEF615A53AD63A91350A45BB3F90DF1A20B"
+      "bytes": 58206,
+      "sha256": "286B04E7A245F2DF24270CE1BB6BE8D51E0812216A343B48DC52C51DE200D2A6"
     },
     {
       "column": 13,
@@ -1041,8 +1041,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c13_r08.webp",
-      "bytes": 5410,
-      "sha256": "B031838A73BCE7E06037A8BDED14AF0C51351A32F87F7783041CD6CA9A30913F"
+      "bytes": 55446,
+      "sha256": "97A236337166796AA74182DE1BAD2F3B793694918897183125D307F5F6C58F4A"
     },
     {
       "column": 14,
@@ -1052,8 +1052,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c14_r08.webp",
-      "bytes": 6882,
-      "sha256": "46F81ADD9A635632C84F6D5A1B62BC47C07EE70399C0C1E99955E000105F24E2"
+      "bytes": 73272,
+      "sha256": "590BD0368E86B20A0D7ADCDDC8769A9FFF04BEB2B0D46A68508B48D3A81FDFFE"
     },
     {
       "column": 15,
@@ -1063,8 +1063,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c15_r08.webp",
-      "bytes": 7924,
-      "sha256": "32DBA00D649C2D390A911A46134C333DF989F05B9564B44C3B5037109D7C5501"
+      "bytes": 82194,
+      "sha256": "96FFAAC4AB01938B610E6A2FD551A9EA44B12B539D2074DD9416A5A05266FB81"
     },
     {
       "column": 16,
@@ -1074,8 +1074,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c16_r08.webp",
-      "bytes": 9928,
-      "sha256": "ADEE1B9014C0197E166C444BD8A5193C09DBF95DDCC5FD28358B5D43F0AE17C6"
+      "bytes": 81542,
+      "sha256": "9E2E54F2DF23E9B07610111D5798FEE9B501A4BDC5DE2AE8725A20852BAE71B4"
     },
     {
       "column": 17,
@@ -1085,8 +1085,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c17_r08.webp",
-      "bytes": 9182,
-      "sha256": "045AA0A2DFB9E7A22F2C99DE322C86565D3006DB790B930970294C2582062DA9"
+      "bytes": 82408,
+      "sha256": "7FD3C84BDBFA1E0B4BFE8309AA88059B8BCEACD3C1D8800A53B5C9FEEBE730DF"
     },
     {
       "column": 18,
@@ -1096,8 +1096,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c18_r08.webp",
-      "bytes": 7346,
-      "sha256": "DA316DF892261FD02AB29363E43140E8317E1B5F1D997C1FE964236F6D54003C"
+      "bytes": 67818,
+      "sha256": "A5F2DA17EC018B72A30EB0BAFA53FE35F917044C77688A5210A295681E4D4CBD"
     },
     {
       "column": 19,
@@ -1107,8 +1107,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c19_r08.webp",
-      "bytes": 6950,
-      "sha256": "110677A8FE7BD68A85AA488AE85797E7F537FA2097EEB2D9A3963485EF5744BC"
+      "bytes": 62752,
+      "sha256": "2E3F83EFAD784339793602F9AE52B826C2E21E1E5F16C72FA165CF338AC6C3B2"
     },
     {
       "column": 20,
@@ -1118,8 +1118,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c20_r08.webp",
-      "bytes": 6642,
-      "sha256": "4FF573214F183AD771121D977FF4AF289F03680D57290D9EE7134563A0B481B7"
+      "bytes": 59052,
+      "sha256": "FA56AB144DDB3B577ED67FDCA8607109DE6158BBD1DB3F1E8E9402D69DE3EB44"
     },
     {
       "column": 21,
@@ -1129,8 +1129,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c21_r08.webp",
-      "bytes": 7322,
-      "sha256": "009B972E1338C76F4BA2211BF569A461A7F2F82346BA4566CD82B11FAE716F71"
+      "bytes": 65920,
+      "sha256": "E7C80673852B1C2AD0FEE0FD98234DB4AADBA1DDF5EAAFFF7A95E639C6267BEB"
     },
     {
       "column": 22,
@@ -1140,8 +1140,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c22_r08.webp",
-      "bytes": 6222,
-      "sha256": "3D093609D698840F8FDE6287B3AB3B757302950EDB8F33DF5533779EE12660D2"
+      "bytes": 58584,
+      "sha256": "1D3013BBE2AD566DD7741A8D41210E9315779D21043D694AF3EDF418CE3CC5A9"
     },
     {
       "column": 23,
@@ -1151,8 +1151,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c23_r08.webp",
-      "bytes": 7182,
-      "sha256": "A4CB312EDA61DB4F1159E319A1AC9585C3ABFC76BCC58C62990D5AF80ACF82BF"
+      "bytes": 71274,
+      "sha256": "8E39D5DDA54EC41E78B1EFD38B3DD7227998F1E18A5B11DAC76AAAAF66C967A3"
     },
     {
       "column": 7,
@@ -1162,8 +1162,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c07_r09.webp",
-      "bytes": 4962,
-      "sha256": "F676A8EC750A7E04DFF9C1BC47A38E0AE5AAD65DD7C0BA480040DE6139447384"
+      "bytes": 31610,
+      "sha256": "3EB087A7B7E5DEDB50497D26BE5B9F988246B15379FCE66C09F76BB8136F0C3B"
     },
     {
       "column": 8,
@@ -1173,8 +1173,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c08_r09.webp",
-      "bytes": 7030,
-      "sha256": "5BB33B36D37D9EB71097AD037DA8D8DD600BB63E81FC4F2C086B7CAC7AA9F5F5"
+      "bytes": 72016,
+      "sha256": "38CF09B9130B860485623B87D8D573A7301E3E7EC9CCD2778B57A82244300D94"
     },
     {
       "column": 9,
@@ -1184,8 +1184,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c09_r09.webp",
-      "bytes": 6726,
-      "sha256": "42007C0210936DCE7DF1F8EFF1E6DEB5D90C6906421806FAAF792CA254619F65"
+      "bytes": 58198,
+      "sha256": "CC49B6BFF7ABA61AA37B0A3CBB53469ECC5029B94A26A01C435F79DFC8BE05DE"
     },
     {
       "column": 10,
@@ -1195,8 +1195,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c10_r09.webp",
-      "bytes": 6298,
-      "sha256": "28642E3AB170F38F4B781763A55CC0AF71511A8DCA82B87398E6D3529AF91099"
+      "bytes": 62042,
+      "sha256": "632AF13BEB5154E74833B5ED79B7E4D1F8A27CADEFAD4CD86ED4832AC5B5126F"
     },
     {
       "column": 11,
@@ -1206,8 +1206,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c11_r09.webp",
-      "bytes": 5322,
-      "sha256": "A407A7BEB0442C943A80674CF7B82AC1D7A3D4A27D471D0D47AADAD0E31F9305"
+      "bytes": 63802,
+      "sha256": "E5041922A418DC43BA210717A0D3D588CA6A343D141E42803E49E29FBDB47038"
     },
     {
       "column": 12,
@@ -1217,8 +1217,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c12_r09.webp",
-      "bytes": 5336,
-      "sha256": "ED876809CD893B763DA021DCE0F8F473065095A8DFBAD0B7112ED374A2D820A8"
+      "bytes": 54354,
+      "sha256": "24162532AF4E7A8DA8554D91255D842805527FAB43428BA252453517F05028FC"
     },
     {
       "column": 13,
@@ -1228,8 +1228,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c13_r09.webp",
-      "bytes": 5832,
-      "sha256": "540ABA889CD21FA12EDE7DE8FC035E7501BCEE6BD4EC8F3E07C467FF01888587"
+      "bytes": 64734,
+      "sha256": "5D39C2BF4C10725A7935B0D9FD21E99B7397846E5E89617CBE83B40EA9B34D33"
     },
     {
       "column": 14,
@@ -1239,8 +1239,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c14_r09.webp",
-      "bytes": 6744,
-      "sha256": "244A25528F9473FA8DFCEE1140EF901C9E95C2059F8518A9213D93306C82F999"
+      "bytes": 70048,
+      "sha256": "85A748AB37D0D1A156D76F046EB96E79D36E3F60393713DAD64245822559B85B"
     },
     {
       "column": 15,
@@ -1250,8 +1250,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c15_r09.webp",
-      "bytes": 6982,
-      "sha256": "CE34EA1DA8A2370F3886E2737BC99D18744DB324AF56FED64C7C920E062771CB"
+      "bytes": 66590,
+      "sha256": "12342422EB336FAAADA46C1840763DBBF7BEA4C5B92FE41136B8C68EAE3FEEA0"
     },
     {
       "column": 16,
@@ -1261,8 +1261,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c16_r09.webp",
-      "bytes": 8354,
-      "sha256": "1B99A2A77370A297182DC9BA8526569644506C09C843754EB5E644BD1BE2E0AB"
+      "bytes": 77088,
+      "sha256": "14799EC5C5755F3364457840984FD9C4F415A8B3EA2D6A2DED01DB59187A9CD9"
     },
     {
       "column": 17,
@@ -1272,8 +1272,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c17_r09.webp",
-      "bytes": 10208,
-      "sha256": "1248BBA223ABECBA14954FCFF2FF818377D4D9232F5C5B530DEB3B9601F641AB"
+      "bytes": 76600,
+      "sha256": "11F1FABF4FC3C7D3BDBFA8979F3131E69382570551287997B790E5687065C294"
     },
     {
       "column": 18,
@@ -1283,8 +1283,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c18_r09.webp",
-      "bytes": 8824,
-      "sha256": "3010D7254354BDD5C527ADA5AEB21DA559F4B9CDDE62E117B9C619CF648AD7BD"
+      "bytes": 70852,
+      "sha256": "99C3E4CE430E5983D68B91774F7F7C2589EF7C12BA4161A2251F4679DC1E1B3C"
     },
     {
       "column": 19,
@@ -1294,8 +1294,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c19_r09.webp",
-      "bytes": 7326,
-      "sha256": "820BCCE02016BF687C46C00C7E4FA499DBA4FE8D228F89B507162E0972CAB5D0"
+      "bytes": 43310,
+      "sha256": "DACC5602D84069D1F429CB591F8AB6121C646D1B43F4A2C30C36BA01822F9FC3"
     },
     {
       "column": 20,
@@ -1305,8 +1305,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c20_r09.webp",
-      "bytes": 8824,
-      "sha256": "1EB38CC605EEDCADE801B8B1B14C7D02A4934CB0AB330A04DD03EDC437C50D30"
+      "bytes": 30790,
+      "sha256": "FFBFE2A5BDDD6B62AE2E9CA34BA154442138350010394953173403ECC43C9089"
     },
     {
       "column": 22,
@@ -1316,8 +1316,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c22_r09.webp",
-      "bytes": 6398,
-      "sha256": "E0273F1F40A10C493A27C934EC4BE86F5080B010334B1605DCF87D7E53544A28"
+      "bytes": 39530,
+      "sha256": "A3330312E2DE0B1E71CA7477009147BBBB451FCAD717861646F7AAA441CCE2A5"
     },
     {
       "column": 8,
@@ -1327,8 +1327,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c08_r10.webp",
-      "bytes": 3666,
-      "sha256": "3E1B71F515106BD6D3E94E308D8FFD9785103EA9399F17DDB430A258EEB3B417"
+      "bytes": 11646,
+      "sha256": "0131422911EBEF48786F219ED7A4C56733F88C2CFCC01B590AE456ECE0E5BF90"
     },
     {
       "column": 9,
@@ -1338,8 +1338,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c09_r10.webp",
-      "bytes": 5254,
-      "sha256": "B71EBC77DA6573EAC5042A4DE52705B312062B3E074CEF03B99CC325B08463E3"
+      "bytes": 23160,
+      "sha256": "F5D16D847ACBC991D994E3210006FE9C839D4B62F896F8D496D24F8F16BE0D95"
     },
     {
       "column": 10,
@@ -1349,8 +1349,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c10_r10.webp",
-      "bytes": 6436,
-      "sha256": "E3AAA0C852F7B1B3E32D0759A519E91E49EA9F5B0AF1CBA0B1DA0A5CBDCC1893"
+      "bytes": 63120,
+      "sha256": "1F06EF5FC1562457649BDEA8B84A841641CCDE7C2D9F31BBE1D7EDE6646751BD"
     },
     {
       "column": 11,
@@ -1360,8 +1360,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c11_r10.webp",
-      "bytes": 6094,
-      "sha256": "0D6FCEAAFE1274389E96FAABFF098B80184777B1C1517BC4D5DC0F1292FA8D91"
+      "bytes": 56474,
+      "sha256": "7415FB24C76475ED9FF1EF744039BAF0B8E3EF24D0FEAE46AEA14E6026D5B929"
     },
     {
       "column": 12,
@@ -1371,8 +1371,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c12_r10.webp",
-      "bytes": 5760,
-      "sha256": "3C3A57DED4A820257743180E690335D762D5E457D939CD6A9DC537FCF8FAFAA1"
+      "bytes": 46902,
+      "sha256": "C63AF5985C84F4CCC601DA0CC413482F86483B94E8C53BDBD7439D82365625B0"
     },
     {
       "column": 13,
@@ -1382,8 +1382,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c13_r10.webp",
-      "bytes": 4946,
-      "sha256": "D1675362614DFDA90B9EAB1537B00C9A1068FEA63E4EE94B284FEA75F762528E"
+      "bytes": 48576,
+      "sha256": "6BA1BC404DC02997F5963DF46F14E156B9FD4B1D3974DD372FD405BEF0260186"
     },
     {
       "column": 14,
@@ -1393,8 +1393,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c14_r10.webp",
-      "bytes": 7196,
-      "sha256": "6788B9B251B22D8654010E5D9796D92F3E90CE720350B05B5D1CA25A048427E5"
+      "bytes": 69746,
+      "sha256": "6C6D7CCA956EC1EDFBB9BBE80BA3AB22C205CBF12C2AA4EDBBC2ECF531AB6E50"
     },
     {
       "column": 15,
@@ -1404,8 +1404,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c15_r10.webp",
-      "bytes": 7670,
-      "sha256": "4402D63DB861615A7C40BBF250CDB429D30434227BFBB26C43AB131E1742C146"
+      "bytes": 76902,
+      "sha256": "C0B5F2BE2C526585DD00780DA63E57DB102D2FAA2F3BDF01699AE6BAA099448A"
     },
     {
       "column": 16,
@@ -1415,8 +1415,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c16_r10.webp",
-      "bytes": 7404,
-      "sha256": "E6B686203DC6AD75C29D2F43C418EF1DA6A2C639BFC093944B9613B8836DBCA6"
+      "bytes": 76148,
+      "sha256": "8F15DE14999CBBE23424801DBD6F3443921915F48EDCFF88540B45E02987ACEA"
     },
     {
       "column": 17,
@@ -1426,8 +1426,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c17_r10.webp",
-      "bytes": 9426,
-      "sha256": "906350FBCDA51E342C53ACAA2ABFADA97C8724CFC937E3B22B9AA275D4DC5CF1"
+      "bytes": 69514,
+      "sha256": "2BD4494C295FFE72FCEC93215FC4AC318535AC7BD693406E22717E69B95B41A8"
     },
     {
       "column": 18,
@@ -1437,8 +1437,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c18_r10.webp",
-      "bytes": 8458,
-      "sha256": "228AA5FFAEDFEC11F78D5A14D325AC4487260D6CE81B24B625E0533ACEABD78A"
+      "bytes": 64978,
+      "sha256": "4378D2869091EA34ADBFDF786BF57FA5E58CCA86F3D57D7EFE4A56A6208D3267"
     },
     {
       "column": 19,
@@ -1448,8 +1448,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c19_r10.webp",
-      "bytes": 3120,
-      "sha256": "606C34D876A017F136BC3C59DF34E7CADAC2023455D43A404725582E425C5B96"
+      "bytes": 3972,
+      "sha256": "25F4EDEE7DAD9DB3E2133495D78354B6621350CA73CE79F8A89F9A5D3DF15A99"
     },
     {
       "column": 9,
@@ -1459,8 +1459,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c09_r11.webp",
-      "bytes": 5206,
-      "sha256": "8AE50006FD0590346F7BAE6F119D0ABDF01F8FDA07D16924506B35F3329E6966"
+      "bytes": 25456,
+      "sha256": "4DB31A7AE7E50E1EE696039E145B93760DC3D975AF84AB165FC72D6EF8DDF296"
     },
     {
       "column": 10,
@@ -1470,8 +1470,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c10_r11.webp",
-      "bytes": 7026,
-      "sha256": "C0405A338543E60525B0812776376DF0182FAAAD29D065A5B76D53EA0BA9634A"
+      "bytes": 69538,
+      "sha256": "AA6B5F7AEE0AC3F7629655E5CCAF1A5413C49A27201E38D49BC844B881CDAF82"
     },
     {
       "column": 11,
@@ -1481,8 +1481,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c11_r11.webp",
-      "bytes": 6004,
-      "sha256": "F4A306D33F99960A03351853C5CE662D12F6242297F8A237F16BBF3A3D1792B6"
+      "bytes": 52742,
+      "sha256": "ED5013C98961F7EA5886C68262E78C9404D43B042AD232148F556E1B1FDEE98B"
     },
     {
       "column": 12,
@@ -1492,8 +1492,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c12_r11.webp",
-      "bytes": 5008,
-      "sha256": "B36C6102382914F72341BED6741764517CEBF5482B767BE92E7487A48E03294E"
+      "bytes": 45842,
+      "sha256": "C42230DB46DEF001BFFCCBC3BAE0D7085663E7DB29B432ACF36F65DCF302F903"
     },
     {
       "column": 13,
@@ -1503,8 +1503,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c13_r11.webp",
-      "bytes": 5680,
-      "sha256": "73A28555681718CC1B873E8EE3F4C72AAF58A98C8FBFF907C96D0F96B840075E"
+      "bytes": 61278,
+      "sha256": "CE8979BC2A1DCBC05266610DB64EE29EFC7F4EB04450990A68512F945738CBA1"
     },
     {
       "column": 14,
@@ -1514,8 +1514,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c14_r11.webp",
-      "bytes": 7062,
-      "sha256": "C0116C78E2D2E141AA99E75CC572373B862633CA41865BD35E346D7B9CEBDF27"
+      "bytes": 66090,
+      "sha256": "6FBC34543D2B0B2F17F9471FB52D23D28695BFE904CE66034E11E908AA290CF6"
     },
     {
       "column": 15,
@@ -1525,8 +1525,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c15_r11.webp",
-      "bytes": 8642,
-      "sha256": "238E214968F0BEC85D61FA749653C7FE707C0B357BC929E08EFF2D65783638E5"
+      "bytes": 74792,
+      "sha256": "A0333A9983E9C3BC2527CFAA06325ABBB0F66F128D8BA02E1623A41E74D8644B"
     },
     {
       "column": 16,
@@ -1536,8 +1536,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c16_r11.webp",
-      "bytes": 7998,
-      "sha256": "4755101A3666FA9CB6214DD8E604CFE472BFC1F17CE7BBFF9074D4B3CE92ED46"
+      "bytes": 71972,
+      "sha256": "6237026E30591F23F9E70CEBCCB779F27C87923E867CA868375290BD1AE38A76"
     },
     {
       "column": 17,
@@ -1547,8 +1547,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c17_r11.webp",
-      "bytes": 7496,
-      "sha256": "12E80B623401D594828DE579B2B2F5A32D69B11CCE792469F427474DD4313C51"
+      "bytes": 49504,
+      "sha256": "8415FEC87A4E85760DA896476BF8E19B7CCC31FCAB4A751092C8ADA30CDEE501"
     },
     {
       "column": 18,
@@ -1558,8 +1558,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c18_r11.webp",
-      "bytes": 1824,
-      "sha256": "099CD8A109D0E2F0E7BD006AA5238C4C4C69880175EDA5D5AA443A0FD6F38CD6"
+      "bytes": 3548,
+      "sha256": "7CF6436C812B78875E7C7BC97DF6109F8B8622E03415EF6C7651CAB80BAB7030"
     },
     {
       "column": 9,
@@ -1569,8 +1569,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c09_r12.webp",
-      "bytes": 3344,
-      "sha256": "5A9AB15C9016D14C17BED71BB8DE1AF036E22AA3F752ABDFE9B0CCD55D35812F"
+      "bytes": 15422,
+      "sha256": "D4911AB0FC1D8E85013DFF384C1A303A31FF6227AE378667F4706AB3586B89EC"
     },
     {
       "column": 10,
@@ -1580,8 +1580,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c10_r12.webp",
-      "bytes": 7152,
-      "sha256": "CC38864726056391313631F110458F05DB6AA5C00EC8715B7F2928ADEFCC6D2D"
+      "bytes": 70310,
+      "sha256": "EF7DD2169D878DFD9F92D1FA0E3F2C617D34E3A330338854A972F98978CBE7E0"
     },
     {
       "column": 11,
@@ -1591,8 +1591,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c11_r12.webp",
-      "bytes": 6728,
-      "sha256": "EA61966116236FC03B8D4AF8D1A55D5420964999D80F2A28B1DDE9690978A58D"
+      "bytes": 62528,
+      "sha256": "EAD2AD8079395972E176B3D011AB88025E8E7FB3E44AB7038511E8E1107EA6A7"
     },
     {
       "column": 12,
@@ -1602,8 +1602,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c12_r12.webp",
-      "bytes": 5294,
-      "sha256": "8D05C2858EB4C9ADB1CC4E7DF9BC9ACAB75CF5FC064A15D74B9E818C16900FA3"
+      "bytes": 53512,
+      "sha256": "E2924749E38D4D39E241AF30E5FA98AC3CEFA2F5080DB44C774F5FA58DAEE120"
     },
     {
       "column": 13,
@@ -1613,8 +1613,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c13_r12.webp",
-      "bytes": 5792,
-      "sha256": "7F0A9444DD2C4FED1FEB44E96C22F54E5C84B2C977207381C09E2C68FFC3A265"
+      "bytes": 85978,
+      "sha256": "3216F0495BAEBF57F0FDFEFDEFB6DB6C9EFE0F0C2C8654051980C60962C0A9B5"
     },
     {
       "column": 14,
@@ -1624,8 +1624,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c14_r12.webp",
-      "bytes": 6402,
-      "sha256": "194ED1D1074EB15C22BF6BEB427362969096DC38CCDF629DACE2DF47DF6E233E"
+      "bytes": 72812,
+      "sha256": "5E3A1F9C6F03ECE96505E6EAE25706B656DA2E9E1C7D0FACE796FFEC90421C37"
     },
     {
       "column": 15,
@@ -1635,8 +1635,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c15_r12.webp",
-      "bytes": 7968,
-      "sha256": "3364B793E4ACF51A8F59EA417F790706CA1BAFC23B72702CBEB2F808690D17E2"
+      "bytes": 68902,
+      "sha256": "58F19611526A7E5E1706252A757C2E90D57CCE7B39BE147713031A77B196C72E"
     },
     {
       "column": 16,
@@ -1646,8 +1646,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c16_r12.webp",
-      "bytes": 7126,
-      "sha256": "D63C73FEDEC2B016AD6A006F6584F96F562EA7B0A2F269CA4998C18F2020221E"
+      "bytes": 49474,
+      "sha256": "1F597DAF9DACBA192B73D6FE6AD75DC63156B4505717FD76B2743481D4EE3149"
     },
     {
       "column": 17,
@@ -1657,8 +1657,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c17_r12.webp",
-      "bytes": 1850,
-      "sha256": "99B2E64731C7851EDB217BA640BB58BBBF4571B4FADEF561E600174902599943"
+      "bytes": 5468,
+      "sha256": "6BCEE752CD813062C2A59F7FD9884E596D9D83449EBFFA89A8C337A1C5D306B1"
     },
     {
       "column": 9,
@@ -1668,8 +1668,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c09_r13.webp",
-      "bytes": 2080,
-      "sha256": "6C6134804D1183CC179483B596A17395155B285889C57E9AFB22385F2AA18BA3"
+      "bytes": 7084,
+      "sha256": "1214B0BA0C2BD916E4C089BC7EF54BDF9C68764072D53E301083A586C6AE123C"
     },
     {
       "column": 10,
@@ -1679,8 +1679,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c10_r13.webp",
-      "bytes": 7664,
-      "sha256": "E653FDD61FFEF83C62FE8BAA08D8F82EFAD9CAFEBD8FCA7934DEE99D7469F06C"
+      "bytes": 60500,
+      "sha256": "C3A7B1F65931E1B54E5630CDAD35E0630E99030FF275D523CFC5E2960882F570"
     },
     {
       "column": 11,
@@ -1690,8 +1690,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c11_r13.webp",
-      "bytes": 7024,
-      "sha256": "3FD238D37AA9F1CAA26E5197881D7107C47F74CDCFF0F90662259E967A21E762"
+      "bytes": 71396,
+      "sha256": "D83F70678BE9610BE7E413D6AF1B2196DDE7DB2B465E3BF701B849EE41725DD3"
     },
     {
       "column": 12,
@@ -1701,8 +1701,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c12_r13.webp",
-      "bytes": 7040,
-      "sha256": "C86F5E93336A5949D5DCCAC162CBF89F255EEE6931C8681A3F5C9E36161BE6B2"
+      "bytes": 80032,
+      "sha256": "D1233BB2B824F06D9C31EAEA1E67B5689881B095D1E2C10E2983C5365FA556D7"
     },
     {
       "column": 13,
@@ -1712,8 +1712,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c13_r13.webp",
-      "bytes": 6174,
-      "sha256": "98088A9AFC9826B84257962C06138BE3FFAFE7FE70B3CCCF6728AF104B003BDB"
+      "bytes": 83284,
+      "sha256": "675E19269851BCABB832C036BBA5064B7EE386F722CDD1AEBC2CB89C2FFA9BCD"
     },
     {
       "column": 14,
@@ -1723,8 +1723,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c14_r13.webp",
-      "bytes": 6742,
-      "sha256": "D6462FF2FE31B1C72D11B2581FE4DB43DE7DBF504B7938E360F192CAFED46F06"
+      "bytes": 70702,
+      "sha256": "2D335AD5DAD9943888F84A05D58C1C1E628FD0C5F9ABD7B5D1A6A18ED227D554"
     },
     {
       "column": 15,
@@ -1734,8 +1734,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c15_r13.webp",
-      "bytes": 6690,
-      "sha256": "ABA8EAF35A41F109B804B13F55894DCFBD5E90E5546C50F7BB05594A65D70F3B"
+      "bytes": 44694,
+      "sha256": "295643282440CBBC8C6B57A46A2185C2B17384C4EDA8FDC4F137CADE2F0B4334"
     },
     {
       "column": 16,
@@ -1745,8 +1745,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c16_r13.webp",
-      "bytes": 1606,
-      "sha256": "7C94090FFDB6A167F6EF4D5F828E161B2551E10E24832075D98C11A88A6B690E"
+      "bytes": 3456,
+      "sha256": "42A93E9FC8FC28BC53E3A2C9BB426F7CA5EB60C8F2B4D97311EF512C7FCCD206"
     },
     {
       "column": 10,
@@ -1756,8 +1756,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c10_r14.webp",
-      "bytes": 6528,
-      "sha256": "3E560D20262A4E8BEBD5F7138B01E68CBEEF11A3B1610243BF3D53E907496066"
+      "bytes": 40166,
+      "sha256": "FA7D01482A89211F0000DBF83F59BF6032BEB45CEC0F306CF517660465FFDEFD"
     },
     {
       "column": 11,
@@ -1767,8 +1767,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c11_r14.webp",
-      "bytes": 7002,
-      "sha256": "9F9F61A9338B50C65690219274DDF33B3BB100D196DC74409702F6296D2D8032"
+      "bytes": 78142,
+      "sha256": "24F004E193D083D2B14BBF2FC023BABAB060390EA293EB6E4FF3762687896A8F"
     },
     {
       "column": 12,
@@ -1778,8 +1778,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c12_r14.webp",
-      "bytes": 6874,
-      "sha256": "F4561314BE27009C40E5E7B505B53B600DAC357102289EA31381FADE6C58BEB3"
+      "bytes": 86428,
+      "sha256": "4A07C215DB356EF8407615D41AE0AA8BB8D1D55CCAC197002427AAB4A43CB6D8"
     },
     {
       "column": 13,
@@ -1789,8 +1789,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c13_r14.webp",
-      "bytes": 7352,
-      "sha256": "7770C76E81417051D2A06E41A0CADBBC9FA66343960A70A27697332B33199619"
+      "bytes": 74936,
+      "sha256": "FA07DB02890C64EBAADA6E1BD17FCDA84D1F36529B0D4410AC66AF3AE1EB97FF"
     },
     {
       "column": 14,
@@ -1800,8 +1800,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c14_r14.webp",
-      "bytes": 5426,
-      "sha256": "2F1B15F7DCDA7B8D974934BEC59C1E8FDBE4F5150CF007BEEF0B852B92C95410"
+      "bytes": 45062,
+      "sha256": "239D89907A6AC0E61D0A90E3C4B68E6FDA0D2C76CCBD05AF2F18D946C3B01628"
     },
     {
       "column": 15,
@@ -1811,8 +1811,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c15_r14.webp",
-      "bytes": 956,
-      "sha256": "EE86026846A00311D4D899348695391AE35CB194E40BB0C4649983AE02CCE384"
+      "bytes": 1228,
+      "sha256": "6217B13260802BEB4CE49587064F64D792CB5E56B3891062BA236E1D4681857B"
     },
     {
       "column": 10,
@@ -1822,8 +1822,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c10_r15.webp",
-      "bytes": 4192,
-      "sha256": "EE79C002BE99C93329A68AE37A7C4E0A8D273F2E96A70CDB88E783A06C14D126"
+      "bytes": 23472,
+      "sha256": "624374EAFD52C6ECCDB81313A1AD523D6D1DCF9207BE83657F911C56DE87F0DB"
     },
     {
       "column": 11,
@@ -1833,8 +1833,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c11_r15.webp",
-      "bytes": 8326,
-      "sha256": "9B4C98BC38BC26C031E86F696755ABF3A9E9A31E2E983A31FDC6B52BAE1C74AB"
+      "bytes": 81310,
+      "sha256": "5560B55ADE487C40D846AADD6F3E9E3D8AD250D40BFC6115BB199880328BABB6"
     },
     {
       "column": 12,
@@ -1844,8 +1844,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c12_r15.webp",
-      "bytes": 6948,
-      "sha256": "E33010DC5D2964C7DF3A3B2011C3A95C080F7C2E808CD1B378A5ED5F4C969F49"
+      "bytes": 99236,
+      "sha256": "7F6D8CC8266E55BD39C5882A0E9BFCD59E10019E1C152C29143378C1110BF32F"
     },
     {
       "column": 13,
@@ -1855,8 +1855,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c13_r15.webp",
-      "bytes": 7224,
-      "sha256": "99B1F11768BDC31200D8E38D84EF8742F88F3CED31C26ABDBBF7C4AF9532F2BA"
+      "bytes": 92268,
+      "sha256": "78459500DD086BDB2639E4E756200AB59526B10E88FE775057406AAA2638567D"
     },
     {
       "column": 14,
@@ -1866,8 +1866,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c14_r15.webp",
-      "bytes": 6392,
-      "sha256": "63F53AD6ACB00B31B41B20317A46DA8DECFF321572C7959F862DBD95E9589D7D"
+      "bytes": 53546,
+      "sha256": "76F0579F6B9D6B7C88AA952074DEEA97484E891433D0EB6DB1F384AE9D8BD456"
     },
     {
       "column": 23,
@@ -1877,8 +1877,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c23_r15.webp",
-      "bytes": 3032,
-      "sha256": "C14C4B3C74C4D583627F765A8BDAF2722DE408EBAE05A364A3FC750005B297CE"
+      "bytes": 11786,
+      "sha256": "2AB1C4886FA644D0F27F89094A54638E31C8873DD4A769AB20DEF45A79CA89F3"
     },
     {
       "column": 10,
@@ -1888,8 +1888,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c10_r16.webp",
-      "bytes": 2012,
-      "sha256": "78D49AC95BE4157BB3EFADE3B99AB9912262821C0DC68D8F6F216D50E1B42194"
+      "bytes": 7106,
+      "sha256": "9C38588832AFE909B05C790082416069DCDCD977993962D81CAEAC165B253E6A"
     },
     {
       "column": 11,
@@ -1899,8 +1899,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c11_r16.webp",
-      "bytes": 6138,
-      "sha256": "C6C4F822B3801457455E88F9EF6EC2285EA3951CC9DBC1A4ABF0FC8EE603B764"
+      "bytes": 61624,
+      "sha256": "DDAFC29F2B04B0750CF4F2F7D2A5AA5559BBD5B77A9D1C1C339A7CAB344FDF22"
     },
     {
       "column": 12,
@@ -1910,8 +1910,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c12_r16.webp",
-      "bytes": 8316,
-      "sha256": "D78908D1486CBE9FD52491F9A8B575831B41E02B18514EA5CF18A9DB27EF30EC"
+      "bytes": 86076,
+      "sha256": "9863AA383EB7ADFE76E0517F0190EB6B9D33E346F644331EC3BD3875802054A5"
     },
     {
       "column": 13,
@@ -1921,8 +1921,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c13_r16.webp",
-      "bytes": 8478,
-      "sha256": "513DB7F22B4EEC34E55502598B657AD5288A5261C4CD0E39C9ED16229C7D28B2"
+      "bytes": 78332,
+      "sha256": "8B838936AEB24757A8B2C861B40AD4153ABFFB7225C2D14B0B082096A4B3A2C7"
     },
     {
       "column": 14,
@@ -1932,8 +1932,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c14_r16.webp",
-      "bytes": 4864,
-      "sha256": "0859C1E951537BEF76BDFF47797770FE3A625BAA59B39BF4F17583B6E59166E2"
+      "bytes": 42306,
+      "sha256": "7E15AE20E5B48464CFE913D800A59DA032F7108B491EF1DA97297BCA2D473165"
     },
     {
       "column": 23,
@@ -1943,8 +1943,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c23_r16.webp",
-      "bytes": 2998,
-      "sha256": "9E41F99AD9D6B2FF40CE9757649C613C8BBB20568D8487E3F73883BD727DD943"
+      "bytes": 12620,
+      "sha256": "DD8633D8971390BEEF30D8FD1B7DD69FD942C1F5DB79E12D31CB9BE3ED0A48D9"
     },
     {
       "column": 11,
@@ -1954,8 +1954,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c11_r17.webp",
-      "bytes": 4302,
-      "sha256": "DD4E9AE5EB00ACB0CAF563CD9B01F83A19F7ACDDE74BE1235DB27F4C09D27C1E"
+      "bytes": 33492,
+      "sha256": "993BF262D01DA0D7F4EADA35518AA2C0BC9DB7018755227B26F4EBF9CFAB125A"
     },
     {
       "column": 12,
@@ -1965,8 +1965,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c12_r17.webp",
-      "bytes": 6948,
-      "sha256": "FD0B589C7F54983619CD2D56B414A98F443397CC3CFCBBDD037AC526B9FF7E96"
+      "bytes": 87572,
+      "sha256": "3E35DB5853266D437CB55C831153812AF7BD4D1A3D418603D85BA307F17D91AF"
     },
     {
       "column": 13,
@@ -1976,8 +1976,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c13_r17.webp",
-      "bytes": 6764,
-      "sha256": "F1B6EFA16E29A0C3100467437B861CBEBB6C8A544E169CB7C35CA19A05FA9A1F"
+      "bytes": 87522,
+      "sha256": "384129E5631676B7B90A7D1BF259DCCDEA67BE94F3EB700F462C993864942BA2"
     },
     {
       "column": 14,
@@ -1987,8 +1987,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c14_r17.webp",
-      "bytes": 3626,
-      "sha256": "2C0B5293BE8A3777AB3AC8CE15CEB0C783CD17ABD9E1D7A398CB5A6926D84894"
+      "bytes": 27060,
+      "sha256": "68F7531AAC40EF8673FBBC263CE6D5E69F90C42870A540F2B40B89643E3CD5ED"
     },
     {
       "column": 23,
@@ -1998,8 +1998,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c23_r17.webp",
-      "bytes": 1470,
-      "sha256": "05C21C0407DA93D2AF4610022B6ACB37BA5264044168B14D7C14C3995F37AFAF"
+      "bytes": 4154,
+      "sha256": "96B72356B639CF5D868998DC1DA8323DA6924F29EAD598A921A4DB11AD6D61B5"
     },
     {
       "column": 11,
@@ -2009,8 +2009,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c11_r18.webp",
-      "bytes": 2692,
-      "sha256": "6E49D8D4260078B3888B34239D16468AB33C3301F0EE19BCD44A296D6A6CA699"
+      "bytes": 17118,
+      "sha256": "93006FD643EDF726A513CB9E8CD4AADDA1A1BB3DC26DA7DD43381FA4353CD77C"
     },
     {
       "column": 12,
@@ -2020,8 +2020,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c12_r18.webp",
-      "bytes": 6900,
-      "sha256": "4C8F8D1DC09828F1B3A3C9DCA7CA3D0C70ECFA8ACE0CDA1B1D1D506E40726E52"
+      "bytes": 71950,
+      "sha256": "1BB40149C303BFE7F8DD94321D8441A02263E90B48E2008D930A9F2640F16147"
     },
     {
       "column": 13,
@@ -2031,8 +2031,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c13_r18.webp",
-      "bytes": 7500,
-      "sha256": "353BDB4DABB419338A3A989357EFAD6C719D8D6A93B714AD10E5F0A4DEDBE548"
+      "bytes": 67262,
+      "sha256": "CE4611DCF797D088063BFED4634A547A9EBACB182BAE1DE75FEC05CFEA014182"
     },
     {
       "column": 14,
@@ -2042,8 +2042,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c14_r18.webp",
-      "bytes": 6880,
-      "sha256": "894F06C78A23A89642430E4393500AA4033B8BDC950BD8B81A017BA8C1C5699B"
+      "bytes": 27050,
+      "sha256": "682E2DD678D257374CAC609EFE2393A524F531D18A7F6FD147679C2F6345DB81"
     },
     {
       "column": 23,
@@ -2053,8 +2053,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c23_r18.webp",
-      "bytes": 910,
-      "sha256": "895F8A3BFD0C678F852D6E75A7B1A717AB4F01B8CA13323930368CBEFAF4B7DE"
+      "bytes": 2534,
+      "sha256": "2F23633BC017BF01FA652092C0283FF3FFD0F47ED848299E66BFF4B7E1ED9DB3"
     },
     {
       "column": 24,
@@ -2064,8 +2064,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c24_r18.webp",
-      "bytes": 1226,
-      "sha256": "392960F589864F9524D2C61019B9382B5541D65A706933512F71C0D45B6F7703"
+      "bytes": 4136,
+      "sha256": "B140ACEC3B228637C76EEBFCFF42D5C2B1A4134CB594C8807D57F744BB27378E"
     },
     {
       "column": 11,
@@ -2075,8 +2075,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c11_r19.webp",
-      "bytes": 1006,
-      "sha256": "E921C15960F7899366DC182353F233AB845FB0662EF69E0E3038DD536B4435E2"
+      "bytes": 1536,
+      "sha256": "EAE4ED7E1A69325F0EA71F3D58CE7EDF7D5D3D5C10A189CF00DE1405960853BB"
     },
     {
       "column": 12,
@@ -2086,8 +2086,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c12_r19.webp",
-      "bytes": 4934,
-      "sha256": "2BEE7B069192B9400A0391F06CAE98E1FCC5515BA69E1E77EBEB82264399031D"
+      "bytes": 36632,
+      "sha256": "C004E06FED8925C6700B1DC231D79CF19CC4577452978493D0098405F0EB5E49"
     },
     {
       "column": 13,
@@ -2097,8 +2097,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c13_r19.webp",
-      "bytes": 1822,
-      "sha256": "8ED1140A4B0895D43BFC42BD69AAB0263E59AD250EC3CB623FB987303A74491B"
+      "bytes": 5464,
+      "sha256": "02412762ECD03ABBC2FEB2C8C64B05F7959D103A0B013AFCE3E5597C3B2E6E6D"
     },
     {
       "column": 24,
@@ -2108,8 +2108,8 @@
       "width": 512,
       "height": 512,
       "file": "india_ultra_c24_r19.webp",
-      "bytes": 2322,
-      "sha256": "DCD3305795D9D5636AC765CA811672A72B55C80555A7937179D8155FDD982EF2"
+      "bytes": 9682,
+      "sha256": "7B0ECE42CD9BB7C4D029D73DBEA937963A8D4D799013043AFDC2E98EF49A6BD9"
     }
   ]
 }

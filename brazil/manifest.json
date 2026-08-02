@@ -1,12 +1,14 @@
 {
   "schemaVersion": 1,
   "quiz": "brazil",
-  "generatedAtUtc": "2026-08-01T23:53:31.402Z",
+  "generatedAtUtc": "2026-08-02T10:25:59.515Z",
+  "source": "ESA WorldCover Sentinel-2 median L2A RGB composite (2021, 10 m)",
+  "sourceUrl": "https://esa-worldcover.org/en/data-access",
   "sourceBounds": [
-    -180,
-    -90,
-    180,
-    90
+    -75,
+    -35,
+    -33,
+    7
   ],
   "width": 16384,
   "height": 10240,
@@ -17,7 +19,7 @@
   "minScale": 6,
   "preloadRadius": 0,
   "sharpenSigma": 0.4,
-  "totalBytes": 1686246,
+  "totalBytes": 13039288,
   "tiles": [
     {
       "column": 10,
@@ -27,8 +29,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c10_r00.webp",
-      "bytes": 5836,
-      "sha256": "AA7BA60CB302ABF8816042D17EF913B1E0A4825ECEF9FEFF96EB254F9113290B"
+      "bytes": 48158,
+      "sha256": "FC3AD6768100C859A30B894D65219BFF3375DC3338CFCA49852E11A53486198A"
     },
     {
       "column": 11,
@@ -38,8 +40,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c11_r00.webp",
-      "bytes": 4970,
-      "sha256": "2A0B4E424340E7FCB66423E93D908C82D63594376E23E7C463F62CBC84F9C04A"
+      "bytes": 55942,
+      "sha256": "F5B87FAC449F3C784A87C084DE233CCDD1BF48F1A8497D3F97F56F1EB026617F"
     },
     {
       "column": 12,
@@ -49,8 +51,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c12_r00.webp",
-      "bytes": 8566,
-      "sha256": "6688536D381C0065824B6E05596D47D184D58906619CA049E41E31E8C807674B"
+      "bytes": 52306,
+      "sha256": "3B79ED4C8F4674BF1477E5D4B3B63037DEED797C899034E2F02EAC9A2C009F3A"
     },
     {
       "column": 13,
@@ -60,8 +62,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c13_r00.webp",
-      "bytes": 10404,
-      "sha256": "C7CEE47BE43AC141232236E3BAE7E1104C6311A844C96B3966AAAA97CC079C46"
+      "bytes": 76432,
+      "sha256": "3185123C0BE8C7CFD0B688601CA73B7FDDC566AAC22DFC6956479F2C094FF70D"
     },
     {
       "column": 17,
@@ -71,8 +73,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c17_r00.webp",
-      "bytes": 6080,
-      "sha256": "5D4786B9542C79C336D8971BC182218134B6F6597D12DBC359697FAFDE5957EE"
+      "bytes": 24360,
+      "sha256": "4BB61323872416B04F038F2EA3EF0D62175C57DB13575E1F4FA7CB8798BE42DA"
     },
     {
       "column": 18,
@@ -82,8 +84,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c18_r00.webp",
-      "bytes": 1596,
-      "sha256": "1322E1A6630F448D8A596C19AB6A3386D33B57A807BEB4081565FFF5FC79C866"
+      "bytes": 1010,
+      "sha256": "41D67B1BE30C17E17DD7EA7445432DA89BCD26E5AB3CF01ADD0A1B99D77B1BAF"
     },
     {
       "column": 8,
@@ -93,8 +95,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c08_r01.webp",
-      "bytes": 4382,
-      "sha256": "871DD4C137B2C58ACCE5F4D6AAB19F8685FFEE1AF3BA88EADB50FA74FCA65EAA"
+      "bytes": 36946,
+      "sha256": "0AF5BF5B795E686F552B676A5DB0BE524C00D0942D429A842875EC079BD1FB31"
     },
     {
       "column": 9,
@@ -104,8 +106,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c09_r01.webp",
-      "bytes": 4054,
-      "sha256": "838F1090E47812F52A07F5C06F6AC35AC4D0503C9B5701EB18B6292832FBB300"
+      "bytes": 46532,
+      "sha256": "C279202140A64D9966C8A157FABB7D27E09115A14A989438B6EDE5091EB37B50"
     },
     {
       "column": 10,
@@ -115,8 +117,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c10_r01.webp",
-      "bytes": 4174,
-      "sha256": "AC28530B932E1DD514716830B590424974B2848A2C1813F4FA73A499247B904E"
+      "bytes": 43110,
+      "sha256": "EE47DD6F6966DA1FB856DE9F315361CF2542FCA5B980901D426CE77272686601"
     },
     {
       "column": 11,
@@ -126,8 +128,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c11_r01.webp",
-      "bytes": 5912,
-      "sha256": "130836ADBA4CAA38A5762D248F191DB080BBAECED8B42268972DD038DCFC1898"
+      "bytes": 43188,
+      "sha256": "4CE11E727633A69DC0FBF531FB904A6087E165CABBEB02F317BAB0F66DF1C21E"
     },
     {
       "column": 12,
@@ -137,8 +139,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c12_r01.webp",
-      "bytes": 7586,
-      "sha256": "FB7DCFA47203C49F882E6DBC28C927C3BF1EB485D85B8601E28E2F3F5FEED94A"
+      "bytes": 54870,
+      "sha256": "CB4046DC8E0B664AE20BF08F2C2D67989914B8099B50A70BC468C7E35F2E48EE"
     },
     {
       "column": 13,
@@ -148,8 +150,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c13_r01.webp",
-      "bytes": 9222,
-      "sha256": "6A714EBF4B9876227A3E2418EBCEC1154815FF0585BCDC3E99837B053586531F"
+      "bytes": 71462,
+      "sha256": "3D063FDB688A2920860A11E9664E78927CDE8EE838F7ADFE6C9993BD8D8D4772"
     },
     {
       "column": 14,
@@ -159,8 +161,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c14_r01.webp",
-      "bytes": 5044,
-      "sha256": "871FBFE8E1C58D4642D4C5015EFEB3A28B7ABABAE97761DE4585AE3D75C717CE"
+      "bytes": 62418,
+      "sha256": "00887BB8DCB10141DD5B22F13B16040296D9C111264CB6B8F871FBB70E2F8E8F"
     },
     {
       "column": 15,
@@ -170,8 +172,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c15_r01.webp",
-      "bytes": 5306,
-      "sha256": "3AF80CCD77F760624A0CDF0AFECD8E01B00402AA6B6A154FDEEAE023B86997F8"
+      "bytes": 38828,
+      "sha256": "E4AA2CD67CFF0FC27FAB0D322F375CEBF8A40CEC0F02198C57112C9AEABE0961"
     },
     {
       "column": 16,
@@ -181,8 +183,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c16_r01.webp",
-      "bytes": 4424,
-      "sha256": "F464BDD18EE4904F426EBBB8550F71112265CD29F43BBFD00FEC69A3EAF8E8C3"
+      "bytes": 36046,
+      "sha256": "1B1B9C23B0EB1E3EB4282C7504DE42CFD450872A0EFC3865307AF2D2D5B93993"
     },
     {
       "column": 17,
@@ -192,8 +194,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c17_r01.webp",
-      "bytes": 5044,
-      "sha256": "E2485497000BC5FB2E317325E9084567252B069EE796E5576A58389E5891A5D7"
+      "bytes": 34740,
+      "sha256": "29FEDA69BC707C4E1ACE5E80CCE8E2CF5B7CFEFD5F74DEF204A0BB3259493608"
     },
     {
       "column": 18,
@@ -203,8 +205,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c18_r01.webp",
-      "bytes": 5854,
-      "sha256": "BB6ED20C6B699560BBF14A54183E83DD65600439D794A4CA1FAC06C0D0A17AA9"
+      "bytes": 9180,
+      "sha256": "C8EC2EA7CF6C0C0ADB89C701D514C66EFFD33ACAED841E52C9D494BA4B543AA9"
     },
     {
       "column": 8,
@@ -214,8 +216,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c08_r02.webp",
-      "bytes": 3920,
-      "sha256": "5503A2F1F497EEDB1690E5ACC74754F7892CAFAD1F80D237BB00532887425C3D"
+      "bytes": 46632,
+      "sha256": "ACC8FC00A4CBE6958A261F4556D902B893D90334EF9D490ED7738AC6B740D009"
     },
     {
       "column": 9,
@@ -225,8 +227,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c09_r02.webp",
-      "bytes": 4008,
-      "sha256": "04B791D9BB656E32CB5A3CC7F1A28D1E09FD4BF6B74BF666806CF45FE1FE247B"
+      "bytes": 45418,
+      "sha256": "AE9B110B38238A2B2B190581F748DE9463369532AB423B1EDDF272383F43FE0A"
     },
     {
       "column": 10,
@@ -236,8 +238,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c10_r02.webp",
-      "bytes": 5026,
-      "sha256": "760B797DA6EEE408CE007547ABAAA1384A4A9AA5DF64DAB1E01275A42D7980D5"
+      "bytes": 38684,
+      "sha256": "3D62E56E24AE6F60D9BD05FF8FB79D5FE6036B39712547850B827CE98450FB85"
     },
     {
       "column": 11,
@@ -247,8 +249,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c11_r02.webp",
-      "bytes": 6114,
-      "sha256": "973061132EF8B6497D43563F90A41076EA1EE412F96A88F35EB23F2AC4E67358"
+      "bytes": 40290,
+      "sha256": "DAB63D4DB15F339421A5DDD7C05D7A34E9E507B904FB01D62CD2D992F513174D"
     },
     {
       "column": 12,
@@ -258,8 +260,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c12_r02.webp",
-      "bytes": 5716,
-      "sha256": "D279442ED6C14442DC457305DCDB14C000D0544B636AE83D644CF32BD3931A88"
+      "bytes": 35964,
+      "sha256": "39B9304DEFCBD8FF6D3A3F21EEF2D2D99DFD68753880D27019A3F4CCF685758D"
     },
     {
       "column": 13,
@@ -269,8 +271,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c13_r02.webp",
-      "bytes": 6152,
-      "sha256": "C44E1126E03099798F283B41894D4D00CD74C78BC953E047928BD778323AD616"
+      "bytes": 45514,
+      "sha256": "AF64B1AC6AD7FD35907CFB3E6165711E02DABF5F503423373C9515C9D4220DC2"
     },
     {
       "column": 14,
@@ -280,8 +282,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c14_r02.webp",
-      "bytes": 4220,
-      "sha256": "36FE165DCABEA36D10717C52B843573F2931223AA54DC2F33C023E947C7592FC"
+      "bytes": 56526,
+      "sha256": "1F6D825E7B3F191F738D88623B7AFF51B0E11B58D954882EF4472A2E9542E96B"
     },
     {
       "column": 15,
@@ -291,8 +293,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c15_r02.webp",
-      "bytes": 4794,
-      "sha256": "F13E7421036FB4432F3E20883A01992E1F4D39A9249F517ECFB72295799C62FC"
+      "bytes": 28772,
+      "sha256": "55AB1A14258F1BAF2BE6BFC85501FF54B7585DF6D71C5F85474D4856741282A6"
     },
     {
       "column": 16,
@@ -302,8 +304,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c16_r02.webp",
-      "bytes": 4928,
-      "sha256": "BF465DCCF5DA20B8A53F0B9FCB8134B9217B36746605163A4A9C065DA7397C81"
+      "bytes": 36248,
+      "sha256": "9B78AABB2C681696745B9BCB85A8C0299FC3F883D74DD5B538303868F397C4A8"
     },
     {
       "column": 17,
@@ -313,8 +315,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c17_r02.webp",
-      "bytes": 5690,
-      "sha256": "28BB5208DE0D6A279267F10045047479F864F338626DDCF08E022E3C4961C68F"
+      "bytes": 38602,
+      "sha256": "E260EB85BB887A7B8041E21A30EF0F75B83931D96B7D0F936F08912E33319C7E"
     },
     {
       "column": 18,
@@ -324,8 +326,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c18_r02.webp",
-      "bytes": 8380,
-      "sha256": "EFA586CCFCFE912DFA83ED719338E294A9A53E2A1F14F22A0A25B6BAC2807DA3"
+      "bytes": 37142,
+      "sha256": "022188239619862C6F6D1DFC90AC7744CDB1C0C2E191A990BC08A3346AAB90DC"
     },
     {
       "column": 8,
@@ -335,8 +337,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c08_r03.webp",
-      "bytes": 4710,
-      "sha256": "9950F017FCA921B632E95327F2824EC7034B5046BDE4F80E9CB05087119A8FC1"
+      "bytes": 42678,
+      "sha256": "D92447674DE79ED6F637E5F494781710CBF499D9E7251C9DA865376F723CA15D"
     },
     {
       "column": 9,
@@ -346,8 +348,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c09_r03.webp",
-      "bytes": 5526,
-      "sha256": "75EB59AE624CA7C4915A96CDC3085AB51AEF52784197FD36FB85334205BABB9E"
+      "bytes": 46882,
+      "sha256": "60E083F42E8315BCBC52B47EA20A6D4B0A65C2DDBBC8D6D0ACE1D6BED5491570"
     },
     {
       "column": 10,
@@ -357,8 +359,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c10_r03.webp",
-      "bytes": 5908,
-      "sha256": "89F25417A2C8EB96EF311585458E9C9C0263EDFFE36A96823D14AB12397BA3E0"
+      "bytes": 41560,
+      "sha256": "3582B7616783D32009C10D57EB7786210FD0CD0ECD96545E3BAAE56243D28805"
     },
     {
       "column": 11,
@@ -368,8 +370,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c11_r03.webp",
-      "bytes": 4516,
-      "sha256": "58219BED66E460AEBB3EFF5B848C332BAB7E210FBC5BC2102E614E0B25D576FD"
+      "bytes": 35734,
+      "sha256": "C72B951AA6811C1065BBBFBB3DE9E8AD7D19B320AFD82E6EFC27068427EBE869"
     },
     {
       "column": 12,
@@ -379,8 +381,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c12_r03.webp",
-      "bytes": 5336,
-      "sha256": "D1B3F975DE28C2E7888C8535F34E28F56E5C1CDD6CC1DC4CCABC95C8175DBD4D"
+      "bytes": 25380,
+      "sha256": "E718B537E88AEB1F9F96138CEA57C1FF85E893DCFC5771CF63109BDF3BA5A16A"
     },
     {
       "column": 13,
@@ -390,8 +392,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c13_r03.webp",
-      "bytes": 5610,
-      "sha256": "12A0A282742AE0B85CD300A50F3406890013509F1B1BB0271610C460807F8C76"
+      "bytes": 31716,
+      "sha256": "D8CD39177AAEFC3ADEB01DBFDD60BA98E5E89657C09C3F9C00A36983841B632C"
     },
     {
       "column": 14,
@@ -401,8 +403,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c14_r03.webp",
-      "bytes": 4942,
-      "sha256": "30D531430BE5873F199793F8ACD95CF872D0FA7BCFBB74851898FE78939A079B"
+      "bytes": 37556,
+      "sha256": "0225FF85DDBDBF4704693332D8311BF4B52DFC8B30FCACE15D96BEA18DC5FA61"
     },
     {
       "column": 15,
@@ -412,8 +414,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c15_r03.webp",
-      "bytes": 7170,
-      "sha256": "CB6DAAD83029AD0EDC52ACECD02639F21A44EF2EF381B24B26CAE8FE61052430"
+      "bytes": 38584,
+      "sha256": "03FEF0C67C3A6DAB022DC6B8A4657A85CA5A1AB4B6F5461F32E2DB9FEDB4D73B"
     },
     {
       "column": 16,
@@ -423,8 +425,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c16_r03.webp",
-      "bytes": 7474,
-      "sha256": "0257F1DA4F0036753AF5D41EE1C3EB755526362BB21D5747F764843AF31355C5"
+      "bytes": 47164,
+      "sha256": "92700463AFA45F56F7FA3767F3579F586617D4BB0AC38E0C900D02F43DA17CF1"
     },
     {
       "column": 17,
@@ -434,8 +436,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c17_r03.webp",
-      "bytes": 9104,
-      "sha256": "D12A921E98463E28A1463F7C5DB5A70D5D4AB9A60974E9C25942A2E1FE2DBF2B"
+      "bytes": 45842,
+      "sha256": "25DF333394622D8DA4BB4B2A77F4FBB9CDA40A399DC61F619D7D6E0AE6A6CDBD"
     },
     {
       "column": 18,
@@ -445,8 +447,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c18_r03.webp",
-      "bytes": 7810,
-      "sha256": "5C0145E600D90F53373908F982667E1388C41EDE82BEABAA305DE34B28E5023E"
+      "bytes": 41100,
+      "sha256": "CF64DBC6B23CC97E78A9E6A76A4DAC042D497BF4E7145F1572EF235BB0056FFE"
     },
     {
       "column": 19,
@@ -456,8 +458,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c19_r03.webp",
-      "bytes": 7848,
-      "sha256": "6802CE319999A4967AD0D1FB4BD4CEB1346F067FF0ECD3E962F0FC30EE14BEAF"
+      "bytes": 45192,
+      "sha256": "D3EAB848C0D78505257E96FB48DE290CE62D5FCD4AAC5766C4C5CB12A7EEFC10"
     },
     {
       "column": 20,
@@ -467,8 +469,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c20_r03.webp",
-      "bytes": 5168,
-      "sha256": "3601D61313FD0AFA68DE7618F7F914E92AF5A2A1B036A32A036C3072237333B3"
+      "bytes": 22624,
+      "sha256": "582B52B92C28E92A6CDF4A53EEFCF0D563D3A6CFD5CA076B771BEC498B60C9E6"
     },
     {
       "column": 21,
@@ -478,8 +480,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c21_r03.webp",
-      "bytes": 1478,
-      "sha256": "DADE103F7347B867579934CD96D08ADF489477D2E789E14B35C892F80BB9D14B"
+      "bytes": 1918,
+      "sha256": "6A320AC642DB02F046C534FE2AF377CF35A46ED12EF937D3EA34A04F8056ACA5"
     },
     {
       "column": 7,
@@ -489,8 +491,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c07_r04.webp",
-      "bytes": 5102,
-      "sha256": "078CE1ECC3CB6D96862869D0BF7BBD271741C6B290D48AC1A60588AD6F1B8E63"
+      "bytes": 28274,
+      "sha256": "004A818D8F88800873AEFA4ED2C83C730531923DE51BD8C50A775114A5DFE2B7"
     },
     {
       "column": 8,
@@ -500,8 +502,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c08_r04.webp",
-      "bytes": 5696,
-      "sha256": "BE2B94EB15B9D3ECE486847CA4118E234636C75DD6A00D6A4E4CFF38268251F4"
+      "bytes": 41878,
+      "sha256": "B4815F34A958A7F8925A64221D8C5812773CB834747122CB5BBBC4FD905EEAAD"
     },
     {
       "column": 9,
@@ -511,8 +513,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c09_r04.webp",
-      "bytes": 5700,
-      "sha256": "F093C09A90078853980F61FD43A792CAE82B1CA5EFECC358205999F81223BB72"
+      "bytes": 42534,
+      "sha256": "ED1A5AF80BDDBE6ADC7D71DEEC790BC63A0A88F1C6FFB55883ADB7677260C103"
     },
     {
       "column": 10,
@@ -522,8 +524,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c10_r04.webp",
-      "bytes": 6538,
-      "sha256": "B255DD4694ECED6D706D3B873D3FA969820D767341D962742279FE106FF41928"
+      "bytes": 43652,
+      "sha256": "41D24F136C4F1961BD6E9C074885AEB640FEB17B87F9762F18638B66514880CF"
     },
     {
       "column": 11,
@@ -533,8 +535,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c11_r04.webp",
-      "bytes": 5948,
-      "sha256": "572C32D5826EF55DD792CCD3013F1065BA1B4BFD4ABB9B8E7D02FBB89EEEB3F1"
+      "bytes": 34640,
+      "sha256": "DCB7F9D801CF80104159EDA458C0ECD6CBDCF3CA0274A23254E9F96EF20A118C"
     },
     {
       "column": 12,
@@ -544,8 +546,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c12_r04.webp",
-      "bytes": 6070,
-      "sha256": "73C6EAF0E5D12D2C59B157779F724EB98FCD3D52E199F0C6DA7CDDC6F3B3074E"
+      "bytes": 34122,
+      "sha256": "E3FB56AA0890D8B2B7CAEE36AEF536770F8FA359B4F3409E97911A542504B68A"
     },
     {
       "column": 13,
@@ -555,8 +557,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c13_r04.webp",
-      "bytes": 7704,
-      "sha256": "7368472C1F89CA2669510528BCA321D6516856A954D3DDE1A3E69453BECE04D2"
+      "bytes": 45672,
+      "sha256": "120AAE1791529D954CA35DCE0FC8E9C8C7C98D6A27334C0E8CDA69D0ADC07E1E"
     },
     {
       "column": 14,
@@ -566,8 +568,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c14_r04.webp",
-      "bytes": 7274,
-      "sha256": "0550E35E93DD02BAC61D783A607A0C65AB239201426A9B731C8F385631A2EBB2"
+      "bytes": 45166,
+      "sha256": "9B296490641E12D5FE70BD6D8094D158DDDB11ACABEA38F80C153695F5571F9D"
     },
     {
       "column": 15,
@@ -577,8 +579,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c15_r04.webp",
-      "bytes": 6364,
-      "sha256": "B785DE1126490AC569AD4C1AC6A0B4CA170B8846FC86ADD3E3205A96D8BDFF1D"
+      "bytes": 51310,
+      "sha256": "3A64BD578CCEFA17556D9F3BC6AC0669A102153C9BE89104200F5C903FF36CCB"
     },
     {
       "column": 16,
@@ -588,8 +590,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c16_r04.webp",
-      "bytes": 6160,
-      "sha256": "276337F0FC7D883701FC2BC75B101382BEB5CFB3E84E4CE5C9B0A0E20C44F1D1"
+      "bytes": 61390,
+      "sha256": "8624AF88FB7F480446EC3153A8E2DBD27659D4271B2E4B1AA689675386AAAC1F"
     },
     {
       "column": 17,
@@ -599,8 +601,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c17_r04.webp",
-      "bytes": 6624,
-      "sha256": "9AA688AF6716932D6E19BA2566AFCB00CFF242F5C8F540CEDA3D6E66CB976144"
+      "bytes": 61042,
+      "sha256": "2B39FBCB79215A53AB52827406A053F994927F0A3B11E98DF63CEE5EE38283AE"
     },
     {
       "column": 18,
@@ -610,8 +612,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c18_r04.webp",
-      "bytes": 6512,
-      "sha256": "B08AA94AE16EB502D73995DB80AF682147E2A30CD8315A67210F5A88BAD154D2"
+      "bytes": 56736,
+      "sha256": "5E5A3067AA3A197A078D4DF9B9D24BA0BA75A0D2AFF6F750FD8F7851B80720D9"
     },
     {
       "column": 19,
@@ -621,8 +623,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c19_r04.webp",
-      "bytes": 8226,
-      "sha256": "05C706CF2B5356E7C79737F428D00D896F22E0EA5BCDF78050BD2F1929FC3334"
+      "bytes": 64972,
+      "sha256": "47F7ABA81B0666E6D7EC8CCF1EC6584F71E9F07BC0AD61C812F7255D319B556C"
     },
     {
       "column": 20,
@@ -632,8 +634,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c20_r04.webp",
-      "bytes": 7078,
-      "sha256": "61A1DBC52E297F20B2A2E42EDB1B383283D40EE99453862FE6ADA8413D4D1E14"
+      "bytes": 54794,
+      "sha256": "0FF53088D11433D08A9DA5A85C9257D0D7017872A2414A0EC48A0D96709011A6"
     },
     {
       "column": 21,
@@ -643,8 +645,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c21_r04.webp",
-      "bytes": 7706,
-      "sha256": "FAF56D22232458138BD5B5AE9C1683EAECBB46BBC68533300FC43C3ABECB8E5B"
+      "bytes": 45826,
+      "sha256": "72C7DEDE580300C148381AD2BD31F6BF641139242ADCAED96D59B43206B50EF1"
     },
     {
       "column": 22,
@@ -654,8 +656,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c22_r04.webp",
-      "bytes": 4662,
-      "sha256": "36A524434D8BD179BAFAD5108B7173F9F28C0762CBAA9C7633393CDCA5AAEDE1"
+      "bytes": 19646,
+      "sha256": "B2BCB33FAF1E345C432A64764889466714A59546660E5DD22AB5B13861025FC4"
     },
     {
       "column": 23,
@@ -665,8 +667,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c23_r04.webp",
-      "bytes": 2504,
-      "sha256": "EFEC310335C4EB0578A6014F6780A58EDC3278A5A33FFCF995F38E4F50B41E86"
+      "bytes": 8590,
+      "sha256": "33C558302E11D3D88C097B2986195B7DEB6AE7F08D7427576F8936ABBBB336C7"
     },
     {
       "column": 6,
@@ -676,8 +678,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c06_r05.webp",
-      "bytes": 5228,
-      "sha256": "01F49805F65B97A2BB8250C42752087FA7EAA37F8EABC4EE686EFE69D8D9D0AB"
+      "bytes": 36052,
+      "sha256": "6769B75633717B0112FC6C02F9A6545AC77EDCC8DF31FBDBAC647109C93D72D1"
     },
     {
       "column": 7,
@@ -687,8 +689,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c07_r05.webp",
-      "bytes": 4502,
-      "sha256": "3AB8AE2BED0832309B500D8B7AFF8EBD7F102A37810CB410948680F530C1D514"
+      "bytes": 24358,
+      "sha256": "CC8038508E6B23722A500842B2ACA95465B4F65280C9DBC63E839BB151D33BDA"
     },
     {
       "column": 8,
@@ -698,8 +700,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c08_r05.webp",
-      "bytes": 4668,
-      "sha256": "5BA5BF4D48A6EFFBA0567F125CB7EB42E8F53541DDDDAFD54A065C01F54AE465"
+      "bytes": 37020,
+      "sha256": "956E4C523903CC8AE6676EACF3AACD4A4521D3F21D6065D7DCED11D4A385D989"
     },
     {
       "column": 9,
@@ -709,8 +711,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c09_r05.webp",
-      "bytes": 4712,
-      "sha256": "3FE4FD81EFA6B14D66854FA80235FD3283EB3ABECE81E161A1C42DCA645ADBC0"
+      "bytes": 32596,
+      "sha256": "EAC56B6084B571D1FF8DCE51DF7465F2E912AAD2006C7B782DE72148D4072030"
     },
     {
       "column": 10,
@@ -720,8 +722,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c10_r05.webp",
-      "bytes": 4278,
-      "sha256": "CC71C1AACBBC9D3620FF194ABADC4502B07F5EA6AC9C888A9F1E2947B9E74D8C"
+      "bytes": 30786,
+      "sha256": "DD9B1DDEB33CBAA4BEFD94F634ED9B84EB76F7AF88A6078CDF824871480771AE"
     },
     {
       "column": 11,
@@ -731,8 +733,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c11_r05.webp",
-      "bytes": 5864,
-      "sha256": "C0BCC648FC0C3DB704ACF8A5EA693BB4B4A6594143C1F5FC3AA636682599CED7"
+      "bytes": 25742,
+      "sha256": "1DD49941DC2D737C9F11C4943CF195FBC8E8E5B4A51D4FC7955963891BAA8510"
     },
     {
       "column": 12,
@@ -742,8 +744,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c12_r05.webp",
-      "bytes": 5972,
-      "sha256": "B3875F7C3ABA462BF97C635BF8EE9D5A40B67C9CB13A9D120C77A61CBE3C2439"
+      "bytes": 23278,
+      "sha256": "C648D6332EBDCF9E25E20526D03B0C339B600C745BD9801D1EFEF85BAB9AA6D7"
     },
     {
       "column": 13,
@@ -753,8 +755,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c13_r05.webp",
-      "bytes": 4424,
-      "sha256": "52CE4DD587C6A8254D9CB578775FFE2A6966ACB62F8B955C3A9E118536D89FF8"
+      "bytes": 18808,
+      "sha256": "E7D8763C88F3AFEC2DD65C16B31526457A0C68ADAF69AB64E7A358D670FCEBD2"
     },
     {
       "column": 14,
@@ -764,8 +766,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c14_r05.webp",
-      "bytes": 4038,
-      "sha256": "B45B743905D79B60FBDEE7BA7C305E3E884FC6099C64E8CB0F079CD70F3EC54A"
+      "bytes": 39612,
+      "sha256": "1C2C8E92C83F78BE5062EB540638DEA66E119D4F6BF303BEC5BFBFD816C4573B"
     },
     {
       "column": 15,
@@ -775,8 +777,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c15_r05.webp",
-      "bytes": 3842,
-      "sha256": "D5FFC5B992BF785ED9592A509BAC59F225A6C027315D924184502D3441DB987C"
+      "bytes": 53228,
+      "sha256": "B3A55F62224CF550D71A0347CF099F4179A10960A2BFBEF566ACA607F91E4309"
     },
     {
       "column": 16,
@@ -786,8 +788,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c16_r05.webp",
-      "bytes": 3752,
-      "sha256": "5C75D32BD31D2BBE0336BD10B3592BA7FB5E90B4248DF2DB4AE6F1D50DEFD1D6"
+      "bytes": 47242,
+      "sha256": "3DAF69F00F6336BE0312356DFDA6C247DAE1F65104ADE313A101971AA65417D7"
     },
     {
       "column": 17,
@@ -797,8 +799,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c17_r05.webp",
-      "bytes": 5214,
-      "sha256": "A92B2960121239C21752BF2389B9945E21F8ED3769E60DBCA9BBB0A8D5AEB9B8"
+      "bytes": 49974,
+      "sha256": "16D5A7B2229F4BC21FF227DE525955F63AB69596BF0ABD4EF8B9BFB67070174A"
     },
     {
       "column": 18,
@@ -808,8 +810,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c18_r05.webp",
-      "bytes": 8202,
-      "sha256": "B31B164D52E96DAA1726DBE9922DED9A2312BB63495A7F957681F1174ADACC01"
+      "bytes": 73602,
+      "sha256": "6320DCF4B565E3D51717FDE351E0B37F9C7346C1F17007D5B3E31EB3D213631E"
     },
     {
       "column": 19,
@@ -819,8 +821,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c19_r05.webp",
-      "bytes": 8900,
-      "sha256": "433FE2A862BF7902104B45DD3F2DA591B28F8A0E110241C40AB3F667E4555BEE"
+      "bytes": 80894,
+      "sha256": "F7407E8FEA58BD1F61C707A89A664C9296CA04BA43F1081D5277E1615328B014"
     },
     {
       "column": 20,
@@ -830,8 +832,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c20_r05.webp",
-      "bytes": 6870,
-      "sha256": "D23F4FFDF6B80BE67372533E71F683AA733ED1C023F32BD902E96D145C71EF19"
+      "bytes": 66622,
+      "sha256": "5E9524F5358BA492AE6A21DE99A2B3054B540306C486A1BE300CAB8594BDA15A"
     },
     {
       "column": 21,
@@ -841,8 +843,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c21_r05.webp",
-      "bytes": 6056,
-      "sha256": "B7616D91F305872CDB5F2932F842F0B2532783BC51DDC4AD17DED4FB97CA7FF0"
+      "bytes": 65204,
+      "sha256": "9FEE596DAB10C83D50FD401D1F73C471A9EF581B22545A3CAFEA363C35175356"
     },
     {
       "column": 22,
@@ -852,8 +854,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c22_r05.webp",
-      "bytes": 7452,
-      "sha256": "820C7C0078EB85122DBBC8FA6C9493BAF1E33C936E372B0720649B8D825CF01B"
+      "bytes": 75802,
+      "sha256": "EB2740900573C1CAFEA411381FEB031B45E6501EAE80BFA3C25CF48F59510C3A"
     },
     {
       "column": 23,
@@ -863,8 +865,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c23_r05.webp",
-      "bytes": 7970,
-      "sha256": "4B950C9013D4CA7DFDEB49CEA5EB14D3AEA1B7440BA4AE811B1E893ACD671E90"
+      "bytes": 76368,
+      "sha256": "29561305FCDAB41ACB9F8FD4F40C084B82323FAB079AAC4A71E0E108A0B5B4F1"
     },
     {
       "column": 24,
@@ -874,8 +876,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c24_r05.webp",
-      "bytes": 4980,
-      "sha256": "E3DC82D3EC034DF11984D28E5F7816860D7DBBE452AC659360FBBF620BD6AEAB"
+      "bytes": 22624,
+      "sha256": "7D392EFF551746AD585EC2EDE31ADC5F5B5BD3AE4FDB98E00521E5A68E085CBE"
     },
     {
       "column": 6,
@@ -885,8 +887,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c06_r06.webp",
-      "bytes": 4652,
-      "sha256": "FA00864067F689A2F730C928C61C55D9E8A01203A2E8FE75A413AC5452E38B8A"
+      "bytes": 32008,
+      "sha256": "8460DE20BD89D1E39CEBE6CDA990D4F9BFC7047381A56E919139C704D20964B0"
     },
     {
       "column": 7,
@@ -896,8 +898,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c07_r06.webp",
-      "bytes": 5136,
-      "sha256": "AED2D0D10E60549B3D4C2F3593BD3D495D603411D7CB29E330EA5E5B799F9899"
+      "bytes": 36714,
+      "sha256": "02E5BB378410AA8EEB1537C69FB0E81414DC5AD84246D94D0CA1547A04ECBF4B"
     },
     {
       "column": 8,
@@ -907,8 +909,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c08_r06.webp",
-      "bytes": 4498,
-      "sha256": "E934E93EF2507D9B95F1C68712874753EBF7746EC951F5C7AACBC173F2F617D6"
+      "bytes": 31306,
+      "sha256": "18E3CD26719336093896E7FC660EB2ED51663CC3D0B92026D8592634355214BC"
     },
     {
       "column": 9,
@@ -918,8 +920,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c09_r06.webp",
-      "bytes": 3918,
-      "sha256": "608271CC52317D5DCFE182AEA693E4CFCFF628CFD180136395995BFDC91501BB"
+      "bytes": 25308,
+      "sha256": "7FA68F6353F50A5DA67EA7BF963B3770F3A658B9406CA838BC8D7670E4738B90"
     },
     {
       "column": 10,
@@ -929,8 +931,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c10_r06.webp",
-      "bytes": 4482,
-      "sha256": "31F76BA3160F4B6A4EF6DCDF448B9C8732147AE0DB43EC9901EF4FD3419EDC09"
+      "bytes": 32376,
+      "sha256": "0758B554CB094E57CB4B0E46D238C22C6ED5FBF0136D9BF73431C5A6DF93A142"
     },
     {
       "column": 11,
@@ -940,8 +942,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c11_r06.webp",
-      "bytes": 5042,
-      "sha256": "2EE700747E1B3B8C5BC72F9A0DF342810AD101A8A74EFC55DC766AF235DB551C"
+      "bytes": 30874,
+      "sha256": "A3D5645842981D5BFBFDA72541C467066F183A2EDE142DFB4F2D97989D6F0B18"
     },
     {
       "column": 12,
@@ -951,8 +953,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c12_r06.webp",
-      "bytes": 4200,
-      "sha256": "04C91B1C8A5928565E289940EF0F1A3580C52F9FADDE4AFC4245F48DBB189B63"
+      "bytes": 24190,
+      "sha256": "2A335F01743364AD4ADECB6610293E7BE993D0B43FECC16FB72D714D3E89F6A3"
     },
     {
       "column": 13,
@@ -962,8 +964,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c13_r06.webp",
-      "bytes": 3916,
-      "sha256": "24E963C1408FA5D4B9C9409DAFF0D5750615B7CBF6862C3135C65CA1F33FC715"
+      "bytes": 34390,
+      "sha256": "C83162F383DB09045EE7E1ABEA9D71DC9B270DDC35564D5DD25146EC004B0A03"
     },
     {
       "column": 14,
@@ -973,8 +975,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c14_r06.webp",
-      "bytes": 4114,
-      "sha256": "393BD311A256AE9F24E300EA275EE4A5C42558CFE7A058A112062367F5168A02"
+      "bytes": 33460,
+      "sha256": "97C603F9E3FB9740A9F0940E906DD9AA82D291EF9D11C4FA98976D10E5D5467F"
     },
     {
       "column": 15,
@@ -984,8 +986,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c15_r06.webp",
-      "bytes": 4570,
-      "sha256": "49F4B6EE97EE31CA3ACA9BEF8CAD2BD59519E8C876ABF45135C1C127011030FD"
+      "bytes": 49348,
+      "sha256": "68A7354B64516AEB7B68F77E8BCAB307C9E4965323FC8F34B33B41EEB9A63C49"
     },
     {
       "column": 16,
@@ -995,8 +997,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c16_r06.webp",
-      "bytes": 4426,
-      "sha256": "A6DE6C0F70FB4CFFFEB8E8A313A0E9C6BB462A4738A2D4CB14737EB390460949"
+      "bytes": 31736,
+      "sha256": "B5B7A5B3ABC7D0478B0B87DA8A6F3D41FE98440F39BE38C222B47B44E481F84D"
     },
     {
       "column": 17,
@@ -1006,8 +1008,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c17_r06.webp",
-      "bytes": 6542,
-      "sha256": "ED51EBA5EEC1BCE2BCB90A1254E1B2FC8DB6A4146D3C8EF6A2EF6A75617DE9F6"
+      "bytes": 48482,
+      "sha256": "D4E261D9DEA023ABCEDBCF014DB936BF681ACB77C17DA4DC0BF00EEB960B282F"
     },
     {
       "column": 18,
@@ -1017,8 +1019,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c18_r06.webp",
-      "bytes": 8446,
-      "sha256": "AB65A0DDF96D767EA5BB5B581AA9E4369B0093277ADD6C692625B1CB221BBB67"
+      "bytes": 75120,
+      "sha256": "6BA8ACF09A20AC773E5B7DF464B064213F350E755989DA49F8818B8ED364A9FF"
     },
     {
       "column": 19,
@@ -1028,8 +1030,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c19_r06.webp",
-      "bytes": 8892,
-      "sha256": "EB1AD0740264C11886B363A2D24E7E454BDA1C37A2EDAD6C5831E69BB6DA3130"
+      "bytes": 77948,
+      "sha256": "17E58B9D740D62E5EAFD55861E64403B7F84AEA0597A273EDDD6A4FC277B0055"
     },
     {
       "column": 20,
@@ -1039,8 +1041,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c20_r06.webp",
-      "bytes": 8536,
-      "sha256": "32D9874E4D17FCF7550B0E82CB35586D3FA5CE3FF3E2294C44AA02EFD232EFBA"
+      "bytes": 75024,
+      "sha256": "E1C9E2181C088B5CBFDDD060D9C59F47025E6C784DF5ABDCB9CF4EF147A30718"
     },
     {
       "column": 21,
@@ -1050,8 +1052,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c21_r06.webp",
-      "bytes": 6584,
-      "sha256": "F1951E4E184E8341EB9B9C5766EFF02FBF48AA48A14D400E13B589F42765499E"
+      "bytes": 72272,
+      "sha256": "64B409002CDE8BB6535420EF58CE5B3DEDF057219BE46C0923A3811279849A18"
     },
     {
       "column": 22,
@@ -1061,8 +1063,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c22_r06.webp",
-      "bytes": 8234,
-      "sha256": "57AEDC45D9D2DB650E93E5F0555D23CEB0B82A5088D671F5B3D2E620784CA0A5"
+      "bytes": 76394,
+      "sha256": "71EBC353D4D5016B929DC01C3EE24497013DC18119EEF0D1A2446CD9608EB891"
     },
     {
       "column": 23,
@@ -1072,8 +1074,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c23_r06.webp",
-      "bytes": 7766,
-      "sha256": "CCD6D44F3BE5B36182E1376948A29F3CE90B4E6BD3B7ADF1336288F6F8C4E66E"
+      "bytes": 93308,
+      "sha256": "E6B0B6E69E5B1BF3F1E08D0DA1D8A1D76EB38D4468EF3B5C032F073A12573AEC"
     },
     {
       "column": 24,
@@ -1083,8 +1085,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c24_r06.webp",
-      "bytes": 11506,
-      "sha256": "32A59C4C8B81BD6D593E7CD9AB8188703CCA2B3B715CFCDC5CA7CA4C88B6040B"
+      "bytes": 98274,
+      "sha256": "1D5777C39833F23A3D9003CE64F6F311FF2617BD3B9FAC924D54E04DC4CC4966"
     },
     {
       "column": 25,
@@ -1094,8 +1096,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c25_r06.webp",
-      "bytes": 7830,
-      "sha256": "4897983B9868FDA2A0CA434A7168DDF18D6F49C7B5DD41F109033F1E99446034"
+      "bytes": 47854,
+      "sha256": "9EAE0C7957965BC9560D6296297A29774E1ADF3CDF3004A31A01D75B7AB78013"
     },
     {
       "column": 6,
@@ -1105,8 +1107,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c06_r07.webp",
-      "bytes": 4996,
-      "sha256": "A1CAE2F08B30B55172DC6D8F9C011164E753D529421CF4AF606EB527E6B6BC8D"
+      "bytes": 34556,
+      "sha256": "A9196FF295075C1E1E7FDCDF959D2D56FD1DAA557ED863708EE871DBD1DD8049"
     },
     {
       "column": 7,
@@ -1116,8 +1118,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c07_r07.webp",
-      "bytes": 3600,
-      "sha256": "F84393F398D8FB66E9FAC327106AF2D070CE390EF6559E06A7FBFDA03CAD1A1B"
+      "bytes": 38450,
+      "sha256": "CB42DAD498FF6CF5C8A0F27EF8CAAB26348D32B99B1E8F80DC05400950EB441D"
     },
     {
       "column": 8,
@@ -1127,8 +1129,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c08_r07.webp",
-      "bytes": 4052,
-      "sha256": "CA243E5723F65EA0699252F5B02513095D060ADC48A694BC0C63049687429EC6"
+      "bytes": 33116,
+      "sha256": "7E7B02E23F85634607385C2AFD42CE3EEEEF3AE0EEF409E7E81D6F2945A37640"
     },
     {
       "column": 9,
@@ -1138,8 +1140,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c09_r07.webp",
-      "bytes": 6776,
-      "sha256": "9FA32A2040A7B0C36A65F88C3A9D2F49C60D5B3EF3C5149FDF557DEC6F4AA98D"
+      "bytes": 56574,
+      "sha256": "A414AFA535C2658BCE8A5AA74BC3AB2CFCF948ACE283F3685CEDDC00A333E870"
     },
     {
       "column": 10,
@@ -1149,8 +1151,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c10_r07.webp",
-      "bytes": 5174,
-      "sha256": "AE05EE3767428F1930B0521F4851E472BE7E16F4CDCBC3D1EEC07AAA78E2C3C6"
+      "bytes": 52494,
+      "sha256": "B7876E54793E981A53F8CF4B4F8D541592D8FE651FEA6FC0EBB901F4AF17EB87"
     },
     {
       "column": 11,
@@ -1160,8 +1162,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c11_r07.webp",
-      "bytes": 7486,
-      "sha256": "6FAE08706EC3E7007727D9C8538363FC44BA10917DDD2FDBC6A6229EE7AFCCE3"
+      "bytes": 77184,
+      "sha256": "518EC4D1765CDB7616FC0D5303818B3C488DFC60F8BFD61243763085545B98A4"
     },
     {
       "column": 12,
@@ -1171,8 +1173,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c12_r07.webp",
-      "bytes": 5706,
-      "sha256": "C56B8D3D60B69646B3FAB3B5AB5F3C8BBACA1D2FD6D5670237E7015B60E8BF6B"
+      "bytes": 43678,
+      "sha256": "C955863A65FFC596947CA960566A1537365D90B6092FF756E417A5C0E48485F9"
     },
     {
       "column": 13,
@@ -1182,8 +1184,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c13_r07.webp",
-      "bytes": 5148,
-      "sha256": "1AC9F31928B8FE91322E903BC954245AF22299430F1C84CB06AE0D04510CE2A0"
+      "bytes": 39796,
+      "sha256": "4C280EE23D433A0DA0E3E2471A9E829EAABD3CDDA4A715BEE185D441DDCFA490"
     },
     {
       "column": 14,
@@ -1193,8 +1195,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c14_r07.webp",
-      "bytes": 6484,
-      "sha256": "8948426336B60D3A54E59E328995CBFF085587CDB7D1F4D254B3A3C35C8A8335"
+      "bytes": 47126,
+      "sha256": "1ADDB5868A03E5B1234565F85DCB574C983D1FED421F5C664768605D7B4A15B1"
     },
     {
       "column": 15,
@@ -1204,8 +1206,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c15_r07.webp",
-      "bytes": 6996,
-      "sha256": "F502FBEC4374B9205946AB0690DC06300FE4DAC837754D130AEF7BCCDD768121"
+      "bytes": 54342,
+      "sha256": "DC1F21BC70A2D9EF5393B1E4145F280A2E3E74391BA6FE7D9F5FAF303BEAA695"
     },
     {
       "column": 16,
@@ -1215,8 +1217,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c16_r07.webp",
-      "bytes": 3908,
-      "sha256": "DB6FDE4A5AD79CB04EE23F3ECFC9F65D921851AB66E145568160FAF09417FFCD"
+      "bytes": 19478,
+      "sha256": "77128DB34F44AF5A229A4D93F8FBB84D1D89FF9388AAE596B111159D99883EB7"
     },
     {
       "column": 17,
@@ -1226,8 +1228,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c17_r07.webp",
-      "bytes": 8118,
-      "sha256": "1A33D99E7537CFF9C25F198FE4ECB45D0AAF42DE311170CFB37FCE6750E2A454"
+      "bytes": 58050,
+      "sha256": "BB5DB56E88D556E334564491204446C37342E5AE7F6298CEC775558C3C7E061D"
     },
     {
       "column": 18,
@@ -1237,8 +1239,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c18_r07.webp",
-      "bytes": 8956,
-      "sha256": "11B5C56AC10DF443907E2999C29A4480649A602464AAA6D16E1FB4C9EE9E9B81"
+      "bytes": 84326,
+      "sha256": "EF8416C2F239F5A2B7805CF8BE220954472A4006CF290222461DEF720D42EFA3"
     },
     {
       "column": 19,
@@ -1248,8 +1250,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c19_r07.webp",
-      "bytes": 10180,
-      "sha256": "730D351F6D47F7B902AC263E65D14EF16CE8E6297890EB91A7D2BEB943E578E2"
+      "bytes": 85386,
+      "sha256": "3FA83AB6C89A4BE5B1E0E238085834368CF2EF6A028760546ABBD86DCE841AAF"
     },
     {
       "column": 20,
@@ -1259,8 +1261,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c20_r07.webp",
-      "bytes": 10376,
-      "sha256": "4D269D1FCBFF2F6B50F5B2D0B80A582056637AC21A36D4B9C10B1B67BDD09685"
+      "bytes": 77810,
+      "sha256": "40E83F4456031B61892B553AB4C5DE4B874FF1AC8613C41F2377FA3C93816ABE"
     },
     {
       "column": 21,
@@ -1270,8 +1272,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c21_r07.webp",
-      "bytes": 6756,
-      "sha256": "00514DD4F64616653CF93FDC44026722097FB4060BBE263634907A4735CCEBAB"
+      "bytes": 58564,
+      "sha256": "2FF408FCEC67032D66F27D289497A8EE399F8A71D09EB1DB2DD8F65E37089902"
     },
     {
       "column": 22,
@@ -1281,8 +1283,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c22_r07.webp",
-      "bytes": 9374,
-      "sha256": "DED451208FE7CB91E9D41F8214E87A4669D6E7BF1EAEF2D1EF8AC76E1D3C7A78"
+      "bytes": 95966,
+      "sha256": "62161F4C9B25313CDBA1BEDF8E834A63951BEEC8743A62175B453316220A2206"
     },
     {
       "column": 23,
@@ -1292,8 +1294,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c23_r07.webp",
-      "bytes": 10660,
-      "sha256": "D4269C7132C9D09DE8D3194F28B4EC1053FC5FA224A2DA94B8B20A2CA2E5C84E"
+      "bytes": 94462,
+      "sha256": "FB74CCE7CA44275C2D9CDFBE2E627443DAE7F201B1BB1D90B2F4A59B637E983F"
     },
     {
       "column": 24,
@@ -1303,8 +1305,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c24_r07.webp",
-      "bytes": 12776,
-      "sha256": "20E9F1A6A047C328A1F08D88C1F79C6B104ABEF0F595DE54F5A45C4FFECDE8D6"
+      "bytes": 95700,
+      "sha256": "46CA487DC5D6F4B0D967FC63391B45DE3B4F87A048A8E3D92C09E4106D3D02A7"
     },
     {
       "column": 25,
@@ -1314,8 +1316,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c25_r07.webp",
-      "bytes": 8152,
-      "sha256": "81E9C315BD3BE6BB5D5D967238F8FF742CC482FC54EE325C7EFE211BD6BED605"
+      "bytes": 64668,
+      "sha256": "7DC63F6C02BAAF9D4A5BB84360C3326209FAF29F90643AE20FBF6CFE7AB4018F"
     },
     {
       "column": 7,
@@ -1325,8 +1327,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c07_r08.webp",
-      "bytes": 4904,
-      "sha256": "BB0E6C7F846224336BC251416058262ACD76B8AC14CFFA473E6A3574EC62012E"
+      "bytes": 41130,
+      "sha256": "2A1FFF4F27CF28997DD8F9E6AA708BF28BE880C91EA68013A44113475D8E9C7C"
     },
     {
       "column": 8,
@@ -1336,8 +1338,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c08_r08.webp",
-      "bytes": 4862,
-      "sha256": "B00A533245B0A7426D1061B27EBB73FAA6197CDA5BC00ADDCA256AD1872D1664"
+      "bytes": 36438,
+      "sha256": "646BE87F0F7E5EE2911F8344C9B439B3826B34261291B028029FF7A808E2D9C4"
     },
     {
       "column": 9,
@@ -1347,8 +1349,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c09_r08.webp",
-      "bytes": 5438,
-      "sha256": "3C7ECA040384F8A2A826294EFD61CC0BCCA693389362DF6580D827CCFA9ADEC8"
+      "bytes": 28690,
+      "sha256": "A5BCF42D604734516078D15304646DF6E2E4CAB2B01CC13ACD17A38F8501B64A"
     },
     {
       "column": 10,
@@ -1358,8 +1360,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c10_r08.webp",
-      "bytes": 5898,
-      "sha256": "513CA8F5375C9E5CFDC201B8BE26E673AF9478BCD071CFB63A4DEA69EE5561B7"
+      "bytes": 40270,
+      "sha256": "E625937B7DFF380B339C5A5D8D055D131331899F75736E35842D00C72416D590"
     },
     {
       "column": 11,
@@ -1369,8 +1371,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c11_r08.webp",
-      "bytes": 5616,
-      "sha256": "10237CAFF53868F7CEF40D5AC75283CCDCCDD4C67A753E302AA46E712A3B2C34"
+      "bytes": 41846,
+      "sha256": "C6F1B77E95319FA036E47050C61AE557AA26C90FD27D02FC6AAF446A61FE749A"
     },
     {
       "column": 12,
@@ -1380,8 +1382,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c12_r08.webp",
-      "bytes": 7718,
-      "sha256": "1016852CB7FE5D22FE1AD29B57A5185A3F395708EB5730F8982D41BE896D0D3B"
+      "bytes": 68586,
+      "sha256": "754AAAFFFF754E01492A5059831EC30110F1A2780A8560317048922E16FCAB5F"
     },
     {
       "column": 13,
@@ -1391,8 +1393,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c13_r08.webp",
-      "bytes": 5910,
-      "sha256": "26ACB40129D6B5287D3352EBCFA771980DB1C28084046800C174CF1BFA2E9D13"
+      "bytes": 40050,
+      "sha256": "38BD9071BC452F2C3697990E05FCC303F875F9CC9AA7CB1B9E33EA2D33D5BC06"
     },
     {
       "column": 14,
@@ -1402,8 +1404,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c14_r08.webp",
-      "bytes": 9404,
-      "sha256": "E63665189E77336486B630A0CBEE99CB018B5838300C9E5097DF6DF0C416DAA8"
+      "bytes": 67036,
+      "sha256": "1A587B37113AE18401D7612CCB2FA02E05774CCDD0FF15F3042A9283394418EA"
     },
     {
       "column": 15,
@@ -1413,8 +1415,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c15_r08.webp",
-      "bytes": 12476,
-      "sha256": "7FBE7CC42650F17332994343F6F8D013ED59E7D8C0E929345DBDB19B605C70FD"
+      "bytes": 80394,
+      "sha256": "12B8EA5A87F13F763471F210456130DCA30A13D1BE39C551D4BABDC71E8EBF93"
     },
     {
       "column": 16,
@@ -1424,8 +1426,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c16_r08.webp",
-      "bytes": 7480,
-      "sha256": "CEB1DA4ECAB043123032793DAE33882B130AFD8C8F3E2101BA4ADDE26AFE7556"
+      "bytes": 46256,
+      "sha256": "207D57C3A5E656B1EA01A00691CAB3985ABCA3590D062B54410E12FD6F7BF170"
     },
     {
       "column": 17,
@@ -1435,8 +1437,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c17_r08.webp",
-      "bytes": 8800,
-      "sha256": "1AA6929D288F35A2FA404D171F78D641CD0282D71E27166C5D68270B9F58D6F5"
+      "bytes": 66084,
+      "sha256": "5942D960195C9FA52B9F4C5B0923AD62D1DDA972B6269A55246E46256F1A86EB"
     },
     {
       "column": 18,
@@ -1446,8 +1448,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c18_r08.webp",
-      "bytes": 9264,
-      "sha256": "18199473A8480C5DD2B017F2508E530C20C0527114CECF71927F5CFA4504941F"
+      "bytes": 83832,
+      "sha256": "0DB1C3B289438F97A08589C6183AD6CD0C88B891084AF0CA7FEB6B09769D9568"
     },
     {
       "column": 19,
@@ -1457,8 +1459,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c19_r08.webp",
-      "bytes": 11694,
-      "sha256": "72798D4E8C8EF4191C94137AD5E326A8CB11589F645243FEB8EC3A23048E1EB9"
+      "bytes": 89636,
+      "sha256": "D424FBAAE50C3AD0A322A57DC44E39378B5A376660ACF47EDFBE29450B8ACE38"
     },
     {
       "column": 20,
@@ -1468,8 +1470,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c20_r08.webp",
-      "bytes": 9964,
-      "sha256": "A2B9B6A61B2865ECC6E23C46C600F677A7C4A312B3C14166B9998A6B57EFAE8C"
+      "bytes": 71546,
+      "sha256": "A81CC36728F473CA225E11274F2CD60479F02743B78FC52BA2AB22913DF8A19B"
     },
     {
       "column": 21,
@@ -1479,8 +1481,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c21_r08.webp",
-      "bytes": 9504,
-      "sha256": "3CF5DC40BC0ED5ADA3279B1AA6AE7E52310156D4AC9B8EB698D1F3AC5CE64CD5"
+      "bytes": 77398,
+      "sha256": "D2E1C76511BD0440D5B8A1A52871DFE7678C133E6D4DD910DC01164A4D54C439"
     },
     {
       "column": 22,
@@ -1490,8 +1492,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c22_r08.webp",
-      "bytes": 11290,
-      "sha256": "C6F6C309922A450887EA520D7C13BC5C3DA44B084EC1061BE6637B13102599F0"
+      "bytes": 92328,
+      "sha256": "55829BC2B22B55EC4DF9BC2F4FD841B75F0CBD8C7FC3B5047B15AF9DAFC40BC0"
     },
     {
       "column": 23,
@@ -1501,8 +1503,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c23_r08.webp",
-      "bytes": 12804,
-      "sha256": "32F6DBC1DC39426EF44A1AA8020095532F5B46CD6B2D7D5B3E131D1FD00C2962"
+      "bytes": 89304,
+      "sha256": "5C2C41D288C86A959C09554BB601BDBDC428CDDAC9E1A56EF1B1735E7D0636A4"
     },
     {
       "column": 24,
@@ -1512,8 +1514,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c24_r08.webp",
-      "bytes": 14006,
-      "sha256": "EAA1812534BC4F474035FF7926B5E6B7DCEBF12742E20F222B8B53D9B8B6730E"
+      "bytes": 87874,
+      "sha256": "5202B605B2D808549F127E3E791A9202E24EEBDAACED8E17165AAF6F06BDF995"
     },
     {
       "column": 25,
@@ -1523,8 +1525,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c25_r08.webp",
-      "bytes": 3532,
-      "sha256": "B2FF942FE8369E010E4131D8B5F776B9BD122C3D7696A834227DEA585432257D"
+      "bytes": 18952,
+      "sha256": "42F49314BB7357BFA46D34437EE45C0E1241CC773EB7FC19A1C64DA6493133DD"
     },
     {
       "column": 11,
@@ -1534,8 +1536,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c11_r09.webp",
-      "bytes": 5836,
-      "sha256": "96BE03357439E751D1DFE05FA03E95A42AE0F7893723D0FB290AA61986FB0FB1"
+      "bytes": 31764,
+      "sha256": "A0D39BAF42EA4266053F76542534402613BA49E6C8CC9C82272FADBD9FF4E94F"
     },
     {
       "column": 12,
@@ -1545,8 +1547,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c12_r09.webp",
-      "bytes": 7090,
-      "sha256": "EA6F44861AF31EFF7B46CF32AE1F3DFF477426D9641683ECB6B90704000C1C33"
+      "bytes": 50698,
+      "sha256": "B507A2E0407210EB31546602E468233C47B9CEEBCCB5D9C9EBE3026DA87E5B49"
     },
     {
       "column": 13,
@@ -1556,8 +1558,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c13_r09.webp",
-      "bytes": 10496,
-      "sha256": "0E76DFB6E38A1FBF7C5C96B88E4E848E626E169F9DEAF6F77047C9730C819BA6"
+      "bytes": 52256,
+      "sha256": "D7358AE73BA1F1B2A92054F884FBBF1C84C6A7C90ED333112DB4C1F3BDA53C51"
     },
     {
       "column": 14,
@@ -1567,8 +1569,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c14_r09.webp",
-      "bytes": 14380,
-      "sha256": "7E726C0FE33A64A7CE983DA5F90DBB494308C58385A1459291D20A948E98F088"
+      "bytes": 71958,
+      "sha256": "2F1BB701B5D3E227AB871AB04B542A63254E2E538D303E4AF7E852681AB3FD6A"
     },
     {
       "column": 15,
@@ -1578,8 +1580,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c15_r09.webp",
-      "bytes": 13900,
-      "sha256": "ECC1D72BA9C67F434744DF2164F854075E75C5D5AB542F156B2D4B819E660817"
+      "bytes": 79754,
+      "sha256": "B34653753151EB60EEE9C978A77279A341C7C8129CCC1FC97B819931861B77A7"
     },
     {
       "column": 16,
@@ -1589,8 +1591,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c16_r09.webp",
-      "bytes": 10792,
-      "sha256": "3C75941E4F4C1223350811D199C09B792693BAF237B076327AB60373B2375887"
+      "bytes": 73728,
+      "sha256": "E2B5A724AEC95CE574A1CFA5651EC0EEBCE683D69EBD3C084F8E93BEF42FB62B"
     },
     {
       "column": 17,
@@ -1600,8 +1602,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c17_r09.webp",
-      "bytes": 9570,
-      "sha256": "7A865AE58977592B5F4D097F1E2B181A153CEBA6ABE2B245442A58BBE9D597E9"
+      "bytes": 70620,
+      "sha256": "AEAA213AE48A4D624989E576D1CE576D70CE0D3C6C86CB3DDF5AB2518D4A144C"
     },
     {
       "column": 18,
@@ -1611,8 +1613,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c18_r09.webp",
-      "bytes": 9186,
-      "sha256": "AA0A6BA1DBEF274CAB04B895EDC615D4A1FD67BF1B7BCA4265909B17A20B7BC1"
+      "bytes": 92968,
+      "sha256": "5391EF3CB7BA27A72BF4DF235687743CEF66E20D70D6C8ABADCEBDDBAF2F2217"
     },
     {
       "column": 19,
@@ -1622,8 +1624,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c19_r09.webp",
-      "bytes": 9794,
-      "sha256": "64EE2BABF4A64C3B0A3F3510E7A796301E300CC0B1AB5DCC5CE1D6EE71C737C1"
+      "bytes": 83652,
+      "sha256": "4936BD5A0D9C8947462F459EFDD21A9E9DF6FBDE9F93836CCDFB7FF735AAAFD3"
     },
     {
       "column": 20,
@@ -1633,8 +1635,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c20_r09.webp",
-      "bytes": 10992,
-      "sha256": "5E5B6DA2EACDF73D03020358C2B252B73FEB344A576D00C698E0737BE0735F8A"
+      "bytes": 80428,
+      "sha256": "70C5720F9CC53D369A2173BC96618C14A14AB2F17E78BC67BA8D0AFF323F3CE5"
     },
     {
       "column": 21,
@@ -1644,8 +1646,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c21_r09.webp",
-      "bytes": 9084,
-      "sha256": "87FC339C860E0A836D50898D9F069307671FEC25351450B24B29E1ADC1205226"
+      "bytes": 82550,
+      "sha256": "7E962A29317BA71A1A52B0EA01F84FC709DF87B9724DD7061786C1CBF5C2BD86"
     },
     {
       "column": 22,
@@ -1655,8 +1657,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c22_r09.webp",
-      "bytes": 10358,
-      "sha256": "C1BD9BEB3F17C075EA9DBA05C42620C49AD47F2CEBB6AFB6C9EE289AA09871D4"
+      "bytes": 91648,
+      "sha256": "4C271E4C7C04A9F4E75843228740A06A23DB7B7A8C095B97083924A7A5206E01"
     },
     {
       "column": 23,
@@ -1666,8 +1668,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c23_r09.webp",
-      "bytes": 12124,
-      "sha256": "8A97D3AECB328638E2898BBAAA5BD7F797ACDD8036799C6C7F40C4080040FC36"
+      "bytes": 82286,
+      "sha256": "4C1688F31C65536804BD8EAF31FDBA3C410360E0FECA697C9C071BF8363CB55A"
     },
     {
       "column": 24,
@@ -1677,8 +1679,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c24_r09.webp",
-      "bytes": 3190,
-      "sha256": "EAA2FF3B8C522DD75B5D9EB27D2D1E6A8AC8BA493318FEF1DEFCAC68CBFA4737"
+      "bytes": 15210,
+      "sha256": "B7748C727A00CC9715E67F97EB3433FDC225222C78F6CB58221A0ACAB8683D11"
     },
     {
       "column": 12,
@@ -1688,8 +1690,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c12_r10.webp",
-      "bytes": 5026,
-      "sha256": "23A2A2CCD5D9E9C8CADD90D12105FA08962DDAA8A2367A5DAA466623692F65AD"
+      "bytes": 47040,
+      "sha256": "C18D57207884E1165FC9AB4322F1C2F1783E386A9412F6C9DB97746888AF4570"
     },
     {
       "column": 13,
@@ -1699,8 +1701,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c13_r10.webp",
-      "bytes": 10690,
-      "sha256": "8F5CC1D5E71D14F955C089F60C106E05078EE621F75A76857CB874E636968617"
+      "bytes": 74276,
+      "sha256": "0BEF846B6F66B93F3E702AA92F4F8FDDC527514612E40ADBD8068477E9460FE0"
     },
     {
       "column": 14,
@@ -1710,8 +1712,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c14_r10.webp",
-      "bytes": 11722,
-      "sha256": "FA0B0C89715D399A3D0689DC30FC6AFD6280611FF95580828E92AE0E162C87C4"
+      "bytes": 87572,
+      "sha256": "8477A9F09DFC3C1B1309537877DB8D57BB1CADE7483D2248F57E22DBDD56C01E"
     },
     {
       "column": 15,
@@ -1721,8 +1723,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c15_r10.webp",
-      "bytes": 12694,
-      "sha256": "66C0738D11A80EF33D4ACDB64FD38B9034A2129CAEE9EC92965E3FDA0F53F6AA"
+      "bytes": 88442,
+      "sha256": "104629484FCE49B1F8BB4B14AA4ADD8C806843489956F2AD1BC4256C1154F6FE"
     },
     {
       "column": 16,
@@ -1732,8 +1734,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c16_r10.webp",
-      "bytes": 11938,
-      "sha256": "0E5BA6995ACB2F8AE7C2566A697A2E139F8E87BA07B64460709C21926545B692"
+      "bytes": 90212,
+      "sha256": "DEB5D69D6EC7F0C344A932CB9D7C0AF6844ED1548B24B19201B00227CA6A2600"
     },
     {
       "column": 17,
@@ -1743,8 +1745,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c17_r10.webp",
-      "bytes": 10074,
-      "sha256": "55687E137C81BB529E5214E69BD550FC092238AAABD189A350028DC759A86A14"
+      "bytes": 92622,
+      "sha256": "20AF1B1C7556BB830CF4334429AAE50C634949F99164F432C0E4BCE659003EA6"
     },
     {
       "column": 18,
@@ -1754,8 +1756,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c18_r10.webp",
-      "bytes": 9942,
-      "sha256": "F0629DB969452EFA563A350D084B6A2F015C1627C3BB3E996400A232981F2B09"
+      "bytes": 95632,
+      "sha256": "96359A613DA926C723E4C632F09FA3729385704ABEDBF6318D067374729E28E2"
     },
     {
       "column": 19,
@@ -1765,8 +1767,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c19_r10.webp",
-      "bytes": 11522,
-      "sha256": "B4B879A4993ECA6E905E3EF2A06E44A9FD980E8253E931897385736F8069A8BA"
+      "bytes": 93568,
+      "sha256": "65FA1D918301F19ECEEE1FFDB4F86A4BF185CF4D2AB4DC535AA37E1FF88A1009"
     },
     {
       "column": 20,
@@ -1776,8 +1778,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c20_r10.webp",
-      "bytes": 10316,
-      "sha256": "A3CB46C6CB2C0A86E74F81E86D709B1B2B6B616D0CBC62F91D87DAD09B9999EE"
+      "bytes": 79630,
+      "sha256": "B02F944A85BE6BCA6D23B85A7D747E011F3C787690A6870E104737F7DFDEC117"
     },
     {
       "column": 21,
@@ -1787,8 +1789,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c21_r10.webp",
-      "bytes": 9598,
-      "sha256": "462E3456419831B38B3947F2838F031EADBB3C3CA4B6CD5C9C5DE8B4DFCF2230"
+      "bytes": 95332,
+      "sha256": "94512BD09BDC469F65FCA58B55E8EAA1509BA7062786826BF08E31FA069457C0"
     },
     {
       "column": 22,
@@ -1798,8 +1800,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c22_r10.webp",
-      "bytes": 9530,
-      "sha256": "2827BA379288DA777772D79D37CDCDEA0A51CF47DDE0A28F2D9A86CA8827BFB2"
+      "bytes": 90892,
+      "sha256": "D27C9DD20F32E0E9098E95B76C680770ECD5E51DCEAD876D2ED10F750CEEF8BA"
     },
     {
       "column": 23,
@@ -1809,8 +1811,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c23_r10.webp",
-      "bytes": 3544,
-      "sha256": "E38C8627C3B709088AF1B7BBD73BF943737EA8BB9F0F3ECC21DC2A8AA56F6371"
+      "bytes": 21778,
+      "sha256": "CFCDDE148FD9D7FA3A86DABF75812C53BC387BA5A72B41DA1044F37AAB526962"
     },
     {
       "column": 13,
@@ -1820,8 +1822,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c13_r11.webp",
-      "bytes": 4816,
-      "sha256": "4807FC9860935C3AF37C77BE22ADA6D455B504DDC865066A2AB156E971E1AB7B"
+      "bytes": 27436,
+      "sha256": "9659A38C5CC783667B70419F50FA1862B2EB789B0E524A85D8F56162578FDD87"
     },
     {
       "column": 14,
@@ -1831,8 +1833,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c14_r11.webp",
-      "bytes": 7154,
-      "sha256": "D4F10FF56BD304CA51DBCC9A7B7B7E3ABA8E7FE0FC36B0B42A7071991F31EC40"
+      "bytes": 53414,
+      "sha256": "6F0FB861991A6F62B7304CB2DCD7FD07FEB75DC86A60E64D6E779CCE7970C185"
     },
     {
       "column": 15,
@@ -1842,8 +1844,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c15_r11.webp",
-      "bytes": 11422,
-      "sha256": "021BFB0E4BA2AAE974CF7B2A009E3A5E0E78B9AB2A37F7DAE52E29C9CC30C57B"
+      "bytes": 84244,
+      "sha256": "04EF636ED115F20010E32BC81153E9CC7AC777CA5F79DEA4230650D6AAA8379C"
     },
     {
       "column": 16,
@@ -1853,8 +1855,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c16_r11.webp",
-      "bytes": 12712,
-      "sha256": "D6B7F8E78F38C97D464EB0B4FA3A7059E087A419CD3068EA6286ABADE91E9273"
+      "bytes": 96572,
+      "sha256": "E55224DE6780832A655251D03A7B00853DC4E5C10F82D347BC9875BC9CE82751"
     },
     {
       "column": 17,
@@ -1864,8 +1866,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c17_r11.webp",
-      "bytes": 10672,
-      "sha256": "49AA59793F98771D09B8FAF4F1A1D481D992AD90B150441B5EA9EF291A1C0133"
+      "bytes": 94776,
+      "sha256": "B6912F2B9448BCF67ECE32628F1F144AD1004BAF73E206465A529305467603B3"
     },
     {
       "column": 18,
@@ -1875,8 +1877,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c18_r11.webp",
-      "bytes": 11084,
-      "sha256": "B717931AE10C1F386416EA687E20C401791C93E8000741828C9AC890F5CA8600"
+      "bytes": 100850,
+      "sha256": "E5430B627791C781C9A5BD3D48C81E5FA012703B5F0F1FE05949FCD258207681"
     },
     {
       "column": 19,
@@ -1886,8 +1888,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c19_r11.webp",
-      "bytes": 12416,
-      "sha256": "D6DAD0FC3C745CE75242B0246D2BD1A35999A281DA44540AA168E68B9969BBA2"
+      "bytes": 100980,
+      "sha256": "B9354AD8C7AFC18C98E5D9563D0744A242074BCA6DCF664D7F672E8BECA2DC8C"
     },
     {
       "column": 20,
@@ -1897,8 +1899,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c20_r11.webp",
-      "bytes": 10672,
-      "sha256": "92CE7E85F1C66A48B8B9E619FD026313E3A8294C7138B47AF6D8EE1884B74FE6"
+      "bytes": 96128,
+      "sha256": "6B8EF21F0E6D31622164DC490EFC591208F90CD97725CA9E28C1648B597E1965"
     },
     {
       "column": 21,
@@ -1908,8 +1910,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c21_r11.webp",
-      "bytes": 8100,
-      "sha256": "DCCEC958DF9A748AD9543793FB109761DA4DBED3A78B34FA629F09D57FC2B000"
+      "bytes": 90238,
+      "sha256": "9B1F70498751B3BA927BAF8FC9911CE5217A293823665EC8E434010C3906BD9E"
     },
     {
       "column": 22,
@@ -1919,8 +1921,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c22_r11.webp",
-      "bytes": 8136,
-      "sha256": "F92B82BD91E60F0D055869B17E3878CC88E09039EBE8CB29A51701184AB7562B"
+      "bytes": 86730,
+      "sha256": "ACCEBA8C67D11C4AB85DA2F6CB03EF7ECF8010F48A2CBFA355C0703630334678"
     },
     {
       "column": 23,
@@ -1930,8 +1932,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c23_r11.webp",
-      "bytes": 3102,
-      "sha256": "5219BA7D650274713F2E63B3659C5FC03383D211C3AB5E3C387D48270FF32165"
+      "bytes": 14080,
+      "sha256": "37DDF079A0E157D06FA78911F7B636114BF5B376B4BCB3F8B8B8BEF7132973AF"
     },
     {
       "column": 13,
@@ -1941,8 +1943,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c13_r12.webp",
-      "bytes": 4490,
-      "sha256": "F83B7A52B6F2C44463A5EC5EF55990614CB892AACBFA471FE2476F23D0E5DC07"
+      "bytes": 29050,
+      "sha256": "76BFCE7D0B27809CB6ECBE94C694D3BBD14D8D29157287A1A43450F2F1A728E0"
     },
     {
       "column": 14,
@@ -1952,8 +1954,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c14_r12.webp",
-      "bytes": 8332,
-      "sha256": "3B4AC8531548899720EE28FA9935AF834B3C9904BF7033BAA88FFBB988F64A70"
+      "bytes": 61980,
+      "sha256": "888BDB81C754D072869553091DCEFF1B9EB6E290AF8A06E784BA1BDFF1FEC1A6"
     },
     {
       "column": 15,
@@ -1963,8 +1965,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c15_r12.webp",
-      "bytes": 11528,
-      "sha256": "5CC92C6671FFC632145950E9AC5B42D4262B9E4FBE5E248238C29BB9284F7675"
+      "bytes": 90516,
+      "sha256": "DBDCD637445B289822014CB7EF5251FC36E9E7BA7F6961CEB65D5023856DE816"
     },
     {
       "column": 16,
@@ -1974,8 +1976,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c16_r12.webp",
-      "bytes": 13256,
-      "sha256": "7BEEA8B8888A45F218EB90B95A2C4EAE1B82101573A5B8F5B7FB74289B7A1A41"
+      "bytes": 91196,
+      "sha256": "3DC58D50A9E2D0024DB81DD3879C5053D584162DB542423F4ADAC89A47C9C68D"
     },
     {
       "column": 17,
@@ -1985,8 +1987,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c17_r12.webp",
-      "bytes": 9098,
-      "sha256": "BF8567B1207DEE36E72251928012A7D877CC4143EBE8BF8D30840B82F3DC7325"
+      "bytes": 87780,
+      "sha256": "669B06F3163AA117F580EDBB661BA10576FBB48E37C33A00060585D60F5F1F0A"
     },
     {
       "column": 18,
@@ -1996,8 +1998,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c18_r12.webp",
-      "bytes": 11316,
-      "sha256": "CEE5E9D52F538891E8E31FD73DF3F1F4F6653B94BFB00820C2CA2BAE2783B4AF"
+      "bytes": 96028,
+      "sha256": "DAF2DFA9AC886783C365F808AEFED8F21FDDB047CE33CAD04F3F184AD3E13DE9"
     },
     {
       "column": 19,
@@ -2007,8 +2009,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c19_r12.webp",
-      "bytes": 10970,
-      "sha256": "7881A2E07052393EC6EA0708A25B43142547E5636D3BC727284AC101BFFC18A7"
+      "bytes": 107428,
+      "sha256": "F078D81B86B39DA8141B6FA527A50B745DFE85C5C58E020565306DD640E76946"
     },
     {
       "column": 20,
@@ -2018,8 +2020,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c20_r12.webp",
-      "bytes": 10794,
-      "sha256": "28A005E72ACA34A1C18AB2318E30393A79BFEF5A3CEE4924F3C5239E73B66B0D"
+      "bytes": 100736,
+      "sha256": "673FF5B0994161E3B00DC257EF832BA95819511B0ECD477161248645DDD6F2EF"
     },
     {
       "column": 21,
@@ -2029,8 +2031,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c21_r12.webp",
-      "bytes": 6748,
-      "sha256": "FD243CC8B613274EEDAE8F3652118757061D7A59F8D380149B04A7CF91E6E15C"
+      "bytes": 86754,
+      "sha256": "B887DC0B916D7279F3A4A72A46807CD0FFC0B56B643A703BFBD13E06914DC02E"
     },
     {
       "column": 22,
@@ -2040,8 +2042,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c22_r12.webp",
-      "bytes": 9244,
-      "sha256": "D13DDC87504F92896E8A5CD8608114D35843144B8B35A0D1EFB6E9218FF9617F"
+      "bytes": 75960,
+      "sha256": "8BE69B19578281123BA3EB8951ADC6CC487BFA029DF14603F20859C4FC89AEE4"
     },
     {
       "column": 23,
@@ -2051,8 +2053,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c23_r12.webp",
-      "bytes": 1658,
-      "sha256": "F077386F31A856C6E8F5238BF7D8DE5520D7B5F6EF907E1E2FC6A2E5FDE84805"
+      "bytes": 1936,
+      "sha256": "066D8F47253FCC6392ECB6E2CDD55C3947B1446DEC22948393ED1AD5CE4EF69D"
     },
     {
       "column": 13,
@@ -2062,8 +2064,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c13_r13.webp",
-      "bytes": 8094,
-      "sha256": "CBEED57918BE1EEB3514C1DA7C18BAACF6EE9C8EF6952D286605862BE62EA264"
+      "bytes": 65900,
+      "sha256": "07342F7E1A041E76EE9ADC8542ED9A7FB9A935F6082D72D6584FAD465E85D753"
     },
     {
       "column": 14,
@@ -2073,8 +2075,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c14_r13.webp",
-      "bytes": 10048,
-      "sha256": "61A5D0F8A25DBB7871E0EB32304C1249D211607C3DD85F153C5A7B39A01E4D07"
+      "bytes": 75184,
+      "sha256": "45E81B96AF3BEC8F7D54C7AE047C403AC77693BDB529BBAB86E8BCCB3660E12A"
     },
     {
       "column": 15,
@@ -2084,8 +2086,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c15_r13.webp",
-      "bytes": 11534,
-      "sha256": "C622BE382CAC1C2AAC63F5DB0A79AF6F0590B6978E11CDCC7EAAFC65E3096C01"
+      "bytes": 85702,
+      "sha256": "96DEC68CC3170EFD48E844E98111A67AFC8A03BB665AE6D058D24A8903C7A330"
     },
     {
       "column": 16,
@@ -2095,8 +2097,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c16_r13.webp",
-      "bytes": 12596,
-      "sha256": "CE4B8D4AEEA4BF5E080E2043C7EBE783A437B1663D522D0D8D9DBF280AA6075B"
+      "bytes": 83866,
+      "sha256": "03F69F8413B88EF09A145B0DAD5C3AD8D2D83F530777B11852A142E946796FF7"
     },
     {
       "column": 17,
@@ -2106,8 +2108,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c17_r13.webp",
-      "bytes": 10248,
-      "sha256": "FF63CD776BB3B08C1B542B1713FEAF0F2151E19FAF99102E10D09CB765A9CA96"
+      "bytes": 98582,
+      "sha256": "3DD1EE40DD9925DF287212B4F461845C7B30BCFF26AC31F3D0D98CF7F850A188"
     },
     {
       "column": 18,
@@ -2117,8 +2119,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c18_r13.webp",
-      "bytes": 10474,
-      "sha256": "5AF485AE5FA232C57BA6B4B7C4F06415B84920F1A6626D6D162A945CA83D477A"
+      "bytes": 96508,
+      "sha256": "F2047500EDC2FA5CF13C20582134D487C0F2D423E54E85C92B882AB0B94E8F2D"
     },
     {
       "column": 19,
@@ -2128,8 +2130,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c19_r13.webp",
-      "bytes": 9082,
-      "sha256": "012E2FA212DA18BB4F3C0137FB1EA63F5E587F7222C1D560C54A31449677BB96"
+      "bytes": 101440,
+      "sha256": "D69318152355FC0CA4F43526C94270433F90718AA4778786B07A8DD441871C0C"
     },
     {
       "column": 20,
@@ -2139,8 +2141,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c20_r13.webp",
-      "bytes": 7820,
-      "sha256": "44AC6857755F4C363ABFE994F858260F6CEBE02AAAFFBBE1D0EE79BF3CE0A954"
+      "bytes": 98186,
+      "sha256": "3954446C11AE73D7CA451CC9B6D6BCA42A703C72D6D06AA9237A542C972E9F47"
     },
     {
       "column": 21,
@@ -2150,8 +2152,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c21_r13.webp",
-      "bytes": 7562,
-      "sha256": "372353DC95CD9FBFF5E7D07298FADA97E3DEAE8513E75F3BCEAC21DC07C9DED7"
+      "bytes": 93828,
+      "sha256": "A52B2D0D90485E6EFD0F62854CF5A877B716A3388CC223DFBD917C06DA420278"
     },
     {
       "column": 22,
@@ -2161,8 +2163,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c22_r13.webp",
-      "bytes": 5250,
-      "sha256": "88EE9E1440A409EDB3BE72338208C51380D6186AB869C5177A8635892BBA4F54"
+      "bytes": 34122,
+      "sha256": "CBF3128D970386C399CDA27BFAEB8B47790F5027EBFD1DEDFD93B1DD35F623D5"
     },
     {
       "column": 14,
@@ -2172,8 +2174,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c14_r14.webp",
-      "bytes": 10324,
-      "sha256": "80FFA737DAB0D45F9DEE8FE4F22C5F306EBF965FB8C533C9438419058F5C95A7"
+      "bytes": 74796,
+      "sha256": "FDF05067FFAC07AADC0E8B4F5B374943604D00A586153D629713F03B5052D8C3"
     },
     {
       "column": 15,
@@ -2183,8 +2185,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c15_r14.webp",
-      "bytes": 12164,
-      "sha256": "0E577DCFC654AE3EDE164047DD50C964752E7E69B7DC91A8C144AAAFE100EE5C"
+      "bytes": 82500,
+      "sha256": "31AA99629B68885D7CEA020FDCD21F8403F2A1DA7635879A0BFA8AC5D8E9291D"
     },
     {
       "column": 16,
@@ -2194,8 +2196,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c16_r14.webp",
-      "bytes": 11142,
-      "sha256": "E895C7E2DA02A8173D796273DBE07582DD5224EE3CA924F48F83963C8856F98A"
+      "bytes": 89540,
+      "sha256": "9EDB717CCE1D91344790D6E3F7E87D4B94CDBA3CED69DE1A34E55651A9D8AE81"
     },
     {
       "column": 17,
@@ -2205,8 +2207,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c17_r14.webp",
-      "bytes": 10608,
-      "sha256": "5A94D36609FEBB2D55D211B573D2FDAE819CE6F52D435C275E0F3C9178071D03"
+      "bytes": 90412,
+      "sha256": "EF42CB4C015C7BA16BBB8AA4D80567A83CBAE8E1C80AECEAB9BACCC0B3FCD388"
     },
     {
       "column": 18,
@@ -2216,8 +2218,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c18_r14.webp",
-      "bytes": 12204,
-      "sha256": "7F4F9AC0B1F52484ABFD72D94D2EAB103FA7CEE89F79502034983178DEDD4FB9"
+      "bytes": 100162,
+      "sha256": "ACD63431DF4C1D1CEFE27ADB3B4DFF2BD0A84F2AB040FB36397F4D23AB424CF3"
     },
     {
       "column": 19,
@@ -2227,8 +2229,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c19_r14.webp",
-      "bytes": 9970,
-      "sha256": "5FB3D73053FFEAB9DB4ED08C62ACB5CF5DA63F57A3A587237C1D6E0764350067"
+      "bytes": 96876,
+      "sha256": "97C9F600A20E75303CB44F0109FE7C38B136FE14068BDD0D7E2A762EC9C399EA"
     },
     {
       "column": 20,
@@ -2238,8 +2240,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c20_r14.webp",
-      "bytes": 7972,
-      "sha256": "FF96C4844481F1E9DF03000EF15BCFA67637811856BC2C0F4A93CACC6AB36A42"
+      "bytes": 68358,
+      "sha256": "63256A7BDED30DAFB96616032F4A68771BEF58F06F06734A0A13F5FD8F51D0CA"
     },
     {
       "column": 21,
@@ -2249,8 +2251,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c21_r14.webp",
-      "bytes": 7086,
-      "sha256": "39EF0B97DECEDDD7846BBAC11E4C7AC26D197165C32CBCE86C540B7A04B83B63"
+      "bytes": 49166,
+      "sha256": "D7BFA93EE34F73354ACB59B1418C63BA3066F5B9FFE1C16612E541A6FFD0E9B5"
     },
     {
       "column": 15,
@@ -2260,8 +2262,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c15_r15.webp",
-      "bytes": 12994,
-      "sha256": "8ED95894CD4412CB5E2AF80151F769A89DB479E595CA3AD8F3EA0075CBF76DD7"
+      "bytes": 74148,
+      "sha256": "E7C4549DF54C994A8505CC40F8F7F4B22BA4987BE9EFAF196E4CB086868A22A0"
     },
     {
       "column": 16,
@@ -2271,8 +2273,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c16_r15.webp",
-      "bytes": 10750,
-      "sha256": "5999A4281A2E855D51E126033EA83167C493D773C0152D1E97DE4591A6F61A62"
+      "bytes": 85050,
+      "sha256": "7B35A9F94D9D4ACF8C8A143BC9B39E29660E3B7DA8BF6DF72AEF84E062F38F57"
     },
     {
       "column": 17,
@@ -2282,8 +2284,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c17_r15.webp",
-      "bytes": 11004,
-      "sha256": "DBBB6BD465CB5671F92CB44A81133F530F1F6DAED4BA06EFF1D07AE0F5E8125E"
+      "bytes": 86442,
+      "sha256": "2A34FA9042DB9F07540A631C45DB38056927780A05BB085478E85FAF61012CCF"
     },
     {
       "column": 18,
@@ -2293,8 +2295,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c18_r15.webp",
-      "bytes": 6846,
-      "sha256": "FEEA990529B66D0CF62A3CA01AB2CEB77833A86046FE68047CF437C812215928"
+      "bytes": 37754,
+      "sha256": "F2E47303B26BD729DF91BCDA240071CED34EF7DF6825E5DA85A7FB151A017E0B"
     },
     {
       "column": 19,
@@ -2304,8 +2306,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c19_r15.webp",
-      "bytes": 2776,
-      "sha256": "DDB296E0B9CBC109F283AB50E1C21631F636A0E685ADF3D353128ACFB9AD7C18"
+      "bytes": 10908,
+      "sha256": "042C4D43887E0ECB3FFD8EF04F7E28502B5F9D84DAE64DDE0EE35F5700F420F7"
     },
     {
       "column": 14,
@@ -2315,8 +2317,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c14_r16.webp",
-      "bytes": 8878,
-      "sha256": "973C75B3898E829A6C7D719DA5460E95E054F2F1F837BEBBFAC858E09EB8B83A"
+      "bytes": 59294,
+      "sha256": "FABE739E6ED64944B1E9F76308F96ADABCB316356C2414D75CA0AC453479A9C6"
     },
     {
       "column": 15,
@@ -2326,8 +2328,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c15_r16.webp",
-      "bytes": 7990,
-      "sha256": "830864BE1F44BE6DFBDBEA3827B39BAAF984ECE642CC33244A307A9B92DD93F8"
+      "bytes": 67372,
+      "sha256": "0625163FB89FE171162C8A24C3F6221241E273D591ECF64025ED34E8289BEC96"
     },
     {
       "column": 16,
@@ -2337,8 +2339,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c16_r16.webp",
-      "bytes": 8932,
-      "sha256": "BF2133945EF9E03E568D01B6DD7FADB951F4A745BC4757E054FB62D34BE37FEA"
+      "bytes": 81396,
+      "sha256": "4DC235A4822C1C2A48F54D02F1AAC5322DB3D5223CC9CABF44DE1198BEDE2A30"
     },
     {
       "column": 17,
@@ -2348,8 +2350,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c17_r16.webp",
-      "bytes": 8800,
-      "sha256": "42602E11B163964774E5952DD8F2CBBD08709384C13887CE1C7197A0F68C3735"
+      "bytes": 78460,
+      "sha256": "FA53D05C952149AC86B4EFBBB7246E839C831195D7D6DBEA1DA0DC630C90780A"
     },
     {
       "column": 18,
@@ -2359,8 +2361,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c18_r16.webp",
-      "bytes": 3506,
-      "sha256": "EF566A6A08E0DAC6D197419F8BB091E31571317C394357B1E5C4D34B4020B75A"
+      "bytes": 15686,
+      "sha256": "66352C7042D7C9D0527319AE20CE251508EE2ED427B138615089A78584489108"
     },
     {
       "column": 13,
@@ -2370,8 +2372,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c13_r17.webp",
-      "bytes": 8564,
-      "sha256": "4DEE1C893F411889E2CCF0933FD3B59101ECD2A831AECD0E45493323F455A7B8"
+      "bytes": 63856,
+      "sha256": "93BA4389F4FFC0CA8EE2714A8175525F993A9610D4A3E291FD24539630CC38FC"
     },
     {
       "column": 14,
@@ -2381,8 +2383,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c14_r17.webp",
-      "bytes": 8090,
-      "sha256": "F0ACDA28D80046A576FD97E956111F413F9E300AB92D05081DCB223C94B8C5A6"
+      "bytes": 53494,
+      "sha256": "FC02C1E52D107BA8B36422E74DA83F2C9F4547D0F88A751F3B5DB035C12CFA7B"
     },
     {
       "column": 15,
@@ -2392,8 +2394,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c15_r17.webp",
-      "bytes": 8892,
-      "sha256": "8BC98CB312DA9E22D685B3495193787965FC2E40D77DDCED71211FCE91BF3EFE"
+      "bytes": 73752,
+      "sha256": "66AA0D8B80C7015E5C6277156C9688DDD1E7E31B6AAF683E06EC2DF56B1B4256"
     },
     {
       "column": 16,
@@ -2403,8 +2405,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c16_r17.webp",
-      "bytes": 9124,
-      "sha256": "08A42BDA9BE72A2615BE17D1B70780AE55CFF3AEDE9EF742195137388DA868FF"
+      "bytes": 83402,
+      "sha256": "00B21F1D0E4C31A2CB05CB1C4D9A5227FCCF1B702F733C203DA4BF76C408BFE9"
     },
     {
       "column": 17,
@@ -2414,8 +2416,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c17_r17.webp",
-      "bytes": 8054,
-      "sha256": "6B084967BBA85F809B570E145DE17F374F0293D56EB74FF4B3CE7F0D9C8A8F08"
+      "bytes": 55766,
+      "sha256": "3BBDD5FDAA9A80F754899AA950185022EBBAF3DFDF27ED2A4FFB8C53E0C30A28"
     },
     {
       "column": 18,
@@ -2425,8 +2427,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c18_r17.webp",
-      "bytes": 1844,
-      "sha256": "50C3DA1477C24C1B48D7781B053C99AEC2B3A158FEA3D9EE7D4421C03BAD4A45"
+      "bytes": 3916,
+      "sha256": "533F6EB0301892A584347FBA7F5A01DE4D64DA4D4C772159EBAB339CCF0DE68C"
     },
     {
       "column": 13,
@@ -2436,8 +2438,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c13_r18.webp",
-      "bytes": 8194,
-      "sha256": "9D12FF71A2B65BC590FAEC4B58BA6CC74E1D4FD499C564A6A9094BCA7AA3C0FE"
+      "bytes": 63102,
+      "sha256": "0343E0131AAAE391A5D1F268DFBE1538F496A3EDA8933803C7D738773422FA49"
     },
     {
       "column": 14,
@@ -2447,8 +2449,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c14_r18.webp",
-      "bytes": 7386,
-      "sha256": "D8649869242E9D5EFD42D4CD3241BB4AF6C2ABDAC83097E9607FC60B08EAC6CB"
+      "bytes": 42432,
+      "sha256": "AE341FFFC41238E71E8439E6ECA9A29AFF6FCFDA14E6A602EF368D104A6D54DD"
     },
     {
       "column": 15,
@@ -2458,8 +2460,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c15_r18.webp",
-      "bytes": 7794,
-      "sha256": "1E86CCA269FA3B12CB91B80C05E5ED1D7BD04190E10C03F7CC09F26D1F67E2E1"
+      "bytes": 62632,
+      "sha256": "F7F230A3C605EAF3D364C82AE5453938E61436FCF7411162E26324DAE6BC1C12"
     },
     {
       "column": 16,
@@ -2469,8 +2471,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c16_r18.webp",
-      "bytes": 10176,
-      "sha256": "6A53640EBB45C5C07509320DB7A05321F2D25F140D6E0B5308924DB7A8D9E102"
+      "bytes": 66726,
+      "sha256": "1693E7D13BA6827AA3B17DB6240F59CD2F512505E39A6F871FD74C45DC747455"
     },
     {
       "column": 17,
@@ -2480,8 +2482,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c17_r18.webp",
-      "bytes": 3870,
-      "sha256": "07B8B6FF960F36291FD5224524A734AC0C4BC37BE715EDCF7A2F7DCE29BBBBBE"
+      "bytes": 13068,
+      "sha256": "05ABE6A056F58888C5190552AE1A846B69B4BFC084AA50E87D501C5C0447471D"
     },
     {
       "column": 15,
@@ -2491,8 +2493,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c15_r19.webp",
-      "bytes": 9046,
-      "sha256": "B87E529A02DA19CA1301EE6592E060032284300EA01D4166C58E1019B84F816C"
+      "bytes": 53738,
+      "sha256": "8ECF046685DD7415BE23AA5C20D5E7B714D2DEA73204C01D1A82D2EA83018B09"
     },
     {
       "column": 16,
@@ -2502,10 +2504,8 @@
       "width": 512,
       "height": 512,
       "file": "brazil_ultra_c16_r19.webp",
-      "bytes": 5128,
-      "sha256": "5063E3C51574CD18EC89990BCC2114B1356E905E1729802B3BD10C1A4CFFC42F"
+      "bytes": 15370,
+      "sha256": "7BD7BA8F7890BD75DF24719597553726F26471519C727C63B9563CBFE3F4AFD5"
     }
-  ],
-  "source": "NASA Blue Marble Next Generation (April 2004)",
-  "sourceUrl": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/bmng/bmng-base/april/world.200404.3x21600x10800_geo.tif"
+  ]
 }

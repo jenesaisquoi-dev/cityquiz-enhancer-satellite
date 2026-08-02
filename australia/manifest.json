@@ -1,12 +1,14 @@
 {
   "schemaVersion": 1,
   "quiz": "australia",
-  "generatedAtUtc": "2026-08-01T23:52:18.379Z",
+  "generatedAtUtc": "2026-08-02T10:18:14.977Z",
+  "source": "ESA WorldCover Sentinel-2 median L2A RGB composite (2021, 10 m)",
+  "sourceUrl": "https://esa-worldcover.org/en/data-access",
   "sourceBounds": [
-    -180,
-    -90,
-    180,
-    90
+    111,
+    -45,
+    155,
+    -9
   ],
   "width": 16384,
   "height": 10240,
@@ -17,7 +19,7 @@
   "minScale": 6,
   "preloadRadius": 0,
   "sharpenSigma": 0.4,
-  "totalBytes": 2267952,
+  "totalBytes": 19260534,
   "tiles": [
     {
       "column": 14,
@@ -27,8 +29,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c14_r00.webp",
-      "bytes": 4448,
-      "sha256": "1B6EC8F743D8BCDAED4A44D318927BAF06A97460AAC7D8FE1F4D10C82BB6DA90"
+      "bytes": 15114,
+      "sha256": "4C7A15CE576116C8487A4DEB3B73FC0BAAA506138411E965F612C4ECE0AD934D"
     },
     {
       "column": 15,
@@ -38,8 +40,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c15_r00.webp",
-      "bytes": 5048,
-      "sha256": "F637239389E177BF6DD6A3C8C3F1CF1D2E79072500FF50930AD04D5D82821F54"
+      "bytes": 17954,
+      "sha256": "CCAFE8310B2E87408CE8E7B7CE625FF6A9AFE29A5FC3B8ACA50015D2CB4B029D"
     },
     {
       "column": 16,
@@ -49,8 +51,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c16_r00.webp",
-      "bytes": 2594,
-      "sha256": "4CC8F52F0DDA370AAC0C207F6359F1A8C586A12AD59F252FE79E1C742B5F1082"
+      "bytes": 3670,
+      "sha256": "70C9818A5EC531840E965B6E4B6E13E89E6A95ED6221CB31BCD4CF9981C1EBF1"
     },
     {
       "column": 21,
@@ -60,8 +62,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c21_r00.webp",
-      "bytes": 6650,
-      "sha256": "8597E74AFF8A67010AB37FF55327109BAC9505B5740BB2FB11B5CA19EA26DD74"
+      "bytes": 29838,
+      "sha256": "544950582B5B2E1F8F0D1D3C0B87A38C007723C1553E973A7726E51D284053E7"
     },
     {
       "column": 14,
@@ -71,8 +73,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c14_r01.webp",
-      "bytes": 7288,
-      "sha256": "0D7FE6B360B632AF214DF21014E1D93F680E8B95BAD2A7A1892DAA1213AF52A2"
+      "bytes": 38316,
+      "sha256": "081B130E89D30455B4F2529196C6075EF83336E3B402B27C433F6706A1B08D49"
     },
     {
       "column": 15,
@@ -82,8 +84,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c15_r01.webp",
-      "bytes": 7316,
-      "sha256": "6C3414D6E6BBE863821451941C277918EAA3564AC83A2AEB021AE1A8F2010187"
+      "bytes": 54642,
+      "sha256": "6490BB57174872044004A0AF0ADF9F3919D70342761B18AEFD5D0A0EBE890105"
     },
     {
       "column": 16,
@@ -93,8 +95,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c16_r01.webp",
-      "bytes": 7046,
-      "sha256": "716840818148B821681F73312C13AE5C3D8AE219AA6EDEAD87281C4DD404AE24"
+      "bytes": 59608,
+      "sha256": "F7787FD19B850A924FB9BBE221C63C3894F017CC785D2C458F50F3A069B87A37"
     },
     {
       "column": 17,
@@ -104,8 +106,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c17_r01.webp",
-      "bytes": 8556,
-      "sha256": "AE355F7DAE044A79DAC7F5D40BD53BD4794BF49EF5FE94989CD2796D10907CAF"
+      "bytes": 49922,
+      "sha256": "18888093433BF907F94C11FF98A47BC54432B9EC673AEFDF5365B019AB8FA563"
     },
     {
       "column": 18,
@@ -115,8 +117,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c18_r01.webp",
-      "bytes": 2176,
-      "sha256": "9CB3BF9E35A50791EBD49940FC60B706D0ACCCADE4C91ECCA9661E7D6DA83B8E"
+      "bytes": 6072,
+      "sha256": "0E6BE082EF2E2064CAB7F6500920E65649C0AA88B594C8176C7178E8B882E75C"
     },
     {
       "column": 20,
@@ -126,8 +128,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c20_r01.webp",
-      "bytes": 1674,
-      "sha256": "1A74F643DF715FBAF281D1357BCC23C9699FFC1C736266AA67EF6D8D83B74620"
+      "bytes": 2638,
+      "sha256": "02C352B5EA3BD75FED4A7E5FBCEFB04DFDD2D1466ED292FFD2B64AD8946498E3"
     },
     {
       "column": 21,
@@ -137,8 +139,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c21_r01.webp",
-      "bytes": 6016,
-      "sha256": "877EF216C76E34006976AB3973C497FEB223AD2DAEFB3C0BC1A1B3DC9DE5D3A8"
+      "bytes": 43454,
+      "sha256": "921472779ABDDAED1FD556F97D8BB29CB08D9D4C459BE74D7C48D5D4D2F7487A"
     },
     {
       "column": 22,
@@ -148,8 +150,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c22_r01.webp",
-      "bytes": 2634,
-      "sha256": "AB53348F02B7272A1E043E9C229C4DCA52BC4D491048CAFFDBBDDB759FB52EF0"
+      "bytes": 8078,
+      "sha256": "7A611D1A1B127D4D7E95A96CA99D3E9933DAC135C9E68E962FBFE597D9AE0F61"
     },
     {
       "column": 10,
@@ -159,8 +161,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c10_r02.webp",
-      "bytes": 1168,
-      "sha256": "E20CA78E0E5693355201E97941C1EC91B1714FCF978994EA34AB5C5643DBFED1"
+      "bytes": 2752,
+      "sha256": "C7D9AD26018E2BE8D11CB259BFF85ED1BDDAD8D28A4AD80A1870FDEDA55D9916"
     },
     {
       "column": 11,
@@ -170,8 +172,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c11_r02.webp",
-      "bytes": 8066,
-      "sha256": "D92E6EB0578AFCF51B83C435BCA8C2A60888846C42869D90CC219DF1A430222F"
+      "bytes": 43238,
+      "sha256": "701E103FA6E0DEF7803E3CEC5983A1AA8073C62C836929101BA527779BB7E4BE"
     },
     {
       "column": 12,
@@ -181,8 +183,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c12_r02.webp",
-      "bytes": 6362,
-      "sha256": "3619D6458B0DBB09DBD61A6597C094B824F06E2B3F067F2E0CECB69EBC5B7BBD"
+      "bytes": 46782,
+      "sha256": "8AA7B95C77B20186F0AD2B0C446864F5FCA93A566817277CB3A3701306E236BD"
     },
     {
       "column": 13,
@@ -192,8 +194,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c13_r02.webp",
-      "bytes": 6532,
-      "sha256": "C705C22F16224BC23079871C8FCE4CCD8A6AA406B573DF4C45CDDE9EA68E06ED"
+      "bytes": 26294,
+      "sha256": "60A3FA9AD14146FD5C382A14F036AE5BF5A2EEF5959AE27E2911A8CE13FF3BEA"
     },
     {
       "column": 14,
@@ -203,8 +205,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c14_r02.webp",
-      "bytes": 5726,
-      "sha256": "3572493D5F82F37FAA539EDD474E0CD2893499AC0F58A0366EAD6DEEC8D86084"
+      "bytes": 52040,
+      "sha256": "FE3FDF702B5882244DB26FD2D2B5F6B0A9AF10A144C8D75B99215AAEBE4B04F0"
     },
     {
       "column": 15,
@@ -214,8 +216,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c15_r02.webp",
-      "bytes": 5430,
-      "sha256": "86C144CFD2E99D76432A5E05190D265EC09FC26BBC5DAAAB81E4E37530AFDBDC"
+      "bytes": 59288,
+      "sha256": "A29DCBB16AD4C4AC18177873C4AB09B33B0D0C7ED9BDE47D98282BBA03DC6147"
     },
     {
       "column": 16,
@@ -225,8 +227,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c16_r02.webp",
-      "bytes": 5748,
-      "sha256": "C847BA080A3D6A322C4D65BA0273F01419F06B06C4F5D9DB6E99B12BEB5F2B9E"
+      "bytes": 58782,
+      "sha256": "0F40E945A021FF09CEF004F2CDCD88A2E294ED9B0B4211411AA0D8EA96A3ECEF"
     },
     {
       "column": 17,
@@ -236,8 +238,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c17_r02.webp",
-      "bytes": 7686,
-      "sha256": "6B95CDDEC35E6D5A326DEAC75DBFED618F8F2A1891D138C60992FF055391E374"
+      "bytes": 39330,
+      "sha256": "74BFBAE83E4877E581FB69707C99EF9AD112D925323C8D2D4E38F213B13EBE65"
     },
     {
       "column": 18,
@@ -247,8 +249,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c18_r02.webp",
-      "bytes": 2478,
-      "sha256": "677A0274FA7C7CF447C98ED76F81F2548A57C0DF64725539F99A6CA2EF07DB19"
+      "bytes": 7304,
+      "sha256": "E48C007373F68C02A1692A689F07CBD6E77CB4EAB55B908613F1DAC5B6CF2FB6"
     },
     {
       "column": 20,
@@ -258,8 +260,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c20_r02.webp",
-      "bytes": 2834,
-      "sha256": "9E82AE62C36C8D156FB023E0603D646D6D8F31420845987D8CF5B0011CBD2779"
+      "bytes": 6590,
+      "sha256": "F11703A6DDE735A8DC2EDADABDD2D8C22B775406D3A213743A69FEF6F037FB79"
     },
     {
       "column": 21,
@@ -269,8 +271,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c21_r02.webp",
-      "bytes": 5644,
-      "sha256": "EA7CCA6F4A76378FCAB24004839D7A989144538588011387599CD3423D1EA49F"
+      "bytes": 46076,
+      "sha256": "A61FB5385C730BDFBB4CA790EAFE735E0BB4E174AD8E92A22EE94033D8092048"
     },
     {
       "column": 22,
@@ -280,8 +282,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c22_r02.webp",
-      "bytes": 6964,
-      "sha256": "4558E98E7DAB78CDE61FE7347C073496B1984A2202A63738CC24910E0C0641F4"
+      "bytes": 38522,
+      "sha256": "0EA2ED2DB8B037181D58439D3DD9B2F02EAA715C2B00299F57B8A777F820318B"
     },
     {
       "column": 23,
@@ -291,8 +293,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c23_r02.webp",
-      "bytes": 1920,
-      "sha256": "D3AE4E83A4D468BC40E3770EFDB646EE53C10F2BFA8D15E4A67B5D3C66E7BFAB"
+      "bytes": 6324,
+      "sha256": "9A840EC47BBD3E3DA6AD961DDBA2CF8C1DED0D2AEF3B4732003BA468FEEB0610"
     },
     {
       "column": 9,
@@ -302,8 +304,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c09_r03.webp",
-      "bytes": 2604,
-      "sha256": "65D8907834966DA6A5FF0F26F2E045F950A37A3D4155068558C09D1FCBD514FC"
+      "bytes": 7042,
+      "sha256": "FED17DA3CE713BDFBF061E37937A1F9F14265F71F05FAA4B8042B5107D7D75C2"
     },
     {
       "column": 10,
@@ -313,8 +315,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c10_r03.webp",
-      "bytes": 8862,
-      "sha256": "ACB9C237D60082CCF50FEF57E39978060FAB3A45B1F2E91636EFCD57A9D139BB"
+      "bytes": 44102,
+      "sha256": "F996B8D27E8E4EDB9146CFF74B900678E83A3355A873350EC5C5E87024CB934F"
     },
     {
       "column": 11,
@@ -324,8 +326,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c11_r03.webp",
-      "bytes": 6356,
-      "sha256": "4E913D0ED48D95E9FAAB4977D5B8947035BCEADBB0B6A8D68602E090BD774998"
+      "bytes": 67776,
+      "sha256": "6286EB83081FB777132086C0152852DA7B93B1E4356DF4E7F30DF2A4FD9AB9F5"
     },
     {
       "column": 12,
@@ -335,8 +337,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c12_r03.webp",
-      "bytes": 7402,
-      "sha256": "781C265605154D939EC26F19D94522762DF23CC5C7C09DA77EF97435AFEE96AB"
+      "bytes": 76756,
+      "sha256": "A9A7822E4E0CCA6201D68032D617621C0083388BBBDAB7455FBCEB945B8F812E"
     },
     {
       "column": 13,
@@ -346,8 +348,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c13_r03.webp",
-      "bytes": 8042,
-      "sha256": "130B99503F75E41D9DC8D56ADEF294624C42FCC03E3BED5918E823A943914241"
+      "bytes": 81076,
+      "sha256": "56D4023265D09E583036319770EC9AEABCAB4CE39DEFFB9D39DE8EA22491C827"
     },
     {
       "column": 14,
@@ -357,8 +359,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c14_r03.webp",
-      "bytes": 5830,
-      "sha256": "C9B38A951EA87D4A96CFF6EE486953C9CCB5EDFCCED94329783054DD925649B4"
+      "bytes": 73532,
+      "sha256": "1DCAEB71C3EAB1D4F7B2303B3C93798C3094CFE8F33082E0C86CCA66DFF23C66"
     },
     {
       "column": 15,
@@ -368,8 +370,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c15_r03.webp",
-      "bytes": 4942,
-      "sha256": "452964797030EB0CC8ACB61359E5FD99BC5E214EAEA766ACE7BE71FFE54FAB98"
+      "bytes": 54956,
+      "sha256": "98C9533C7323F6856163598492383BC66A918633AF375C9A35599C43B3BA3156"
     },
     {
       "column": 16,
@@ -379,8 +381,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c16_r03.webp",
-      "bytes": 6280,
-      "sha256": "10F4F685FE76D769D9FD4BD85085FE45DFF487FB49E815123D2B4793AD4402D9"
+      "bytes": 63938,
+      "sha256": "018E49018F3B67A74E8701C529FAE2AFE0CEB35D0750E90B5B2AAE24C4AC753F"
     },
     {
       "column": 17,
@@ -390,8 +392,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c17_r03.webp",
-      "bytes": 7472,
-      "sha256": "1BCFE3ED1B0125A01ED81384F11A2E35695C435AAAB9A7EB4793C1E52BA455E4"
+      "bytes": 66070,
+      "sha256": "0519FB13530C46D60DF5D104CE819D8F3D82861060C492D408A71619F9535446"
     },
     {
       "column": 18,
@@ -401,8 +403,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c18_r03.webp",
-      "bytes": 5464,
-      "sha256": "5BFD89F61BF28993FA9452A3D160E01D1565B3374C172AA241ABA69071EC6FCC"
+      "bytes": 28820,
+      "sha256": "7645AAB808C0D314C3644426F0652FA6509CE4C47046799C155643411A9E8C13"
     },
     {
       "column": 19,
@@ -412,8 +414,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c19_r03.webp",
-      "bytes": 3628,
-      "sha256": "75CF181AF5CFC32B94BD995F389818CB2FE48455A1998C6F7E6047448E7DD102"
+      "bytes": 9082,
+      "sha256": "FF80041879EDF74D63AC99C5E32B5EFE7453FEE6FFB57F647C2ECDED2912671E"
     },
     {
       "column": 20,
@@ -423,8 +425,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c20_r03.webp",
-      "bytes": 4752,
-      "sha256": "6113775C7597AA2AC21825615D488B28119197CB76821F2E79DF7A8C0684A28E"
+      "bytes": 16516,
+      "sha256": "225B8448B5B268048DD1936D1E885B78C3D4D5C2F8C98B3C327248F1700E9D28"
     },
     {
       "column": 21,
@@ -434,8 +436,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c21_r03.webp",
-      "bytes": 5412,
-      "sha256": "606B1D84B1AD22EC5778302EEA82CD661985425DA19C08AA0F74F800C8EACCAE"
+      "bytes": 58196,
+      "sha256": "9DC241BECB5E834937ABEE9A95586E7FB84914EE873D2871103A2BEBEB8FAEC1"
     },
     {
       "column": 22,
@@ -445,8 +447,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c22_r03.webp",
-      "bytes": 5800,
-      "sha256": "25B7297C5CE8007C227671219EA0365D1BB5310A450A495CAFC81A281BC6EF5F"
+      "bytes": 50932,
+      "sha256": "75E1867819472252ED8CD458967ED2E8A73CC5081572B12DC0C7405EA063C4BF"
     },
     {
       "column": 23,
@@ -456,8 +458,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c23_r03.webp",
-      "bytes": 3882,
-      "sha256": "C966D9D987CC418FB20B9394C4538E8C4E779EE84D8C6CA04420886EDC231F92"
+      "bytes": 15312,
+      "sha256": "8C2DC2A5704EC4701461E3709468E296C49BD992E7FF5ECD3B1EF5486CF4107E"
     },
     {
       "column": 9,
@@ -467,8 +469,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c09_r04.webp",
-      "bytes": 6294,
-      "sha256": "D77AAEFCA0D0653A54234F7C67C9E326ABBF312892A1272EA79C1B770AACF3C2"
+      "bytes": 31000,
+      "sha256": "52824CB9230EADA04331D3DDEAECE2D738457E958A262B5B8EC963A6F581682E"
     },
     {
       "column": 10,
@@ -478,8 +480,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c10_r04.webp",
-      "bytes": 7986,
-      "sha256": "90CDC7488EFC3D48A8297A7ADCEFE52C0B5AD08A25E412A4D7A481F62A8649AB"
+      "bytes": 68082,
+      "sha256": "4C8AD6EB767FCF25DEE494E9D53F7F725FBC112B4EBED06B1CB40AEC215AE22A"
     },
     {
       "column": 11,
@@ -489,8 +491,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c11_r04.webp",
-      "bytes": 6890,
-      "sha256": "5CB75D4AACDCB39252092182CC730D5FF087756EEC14A21D86698BA63C61450F"
+      "bytes": 80138,
+      "sha256": "00391D3592923391C24CF9CEA6D12DB67D583CDDA987EDE5D67FD150C3973AFB"
     },
     {
       "column": 12,
@@ -500,8 +502,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c12_r04.webp",
-      "bytes": 6470,
-      "sha256": "2C96872B967A549E99E2FC44203993657197CC70E3983C69171AD4E26EC07143"
+      "bytes": 77192,
+      "sha256": "6A42DD1F01196E239264E6E5CFFC72F62C5B63B8BE445BF2BE66246D552F21CD"
     },
     {
       "column": 13,
@@ -511,8 +513,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c13_r04.webp",
-      "bytes": 6866,
-      "sha256": "E353E1E07BAF86CE1D627D0162855AC7B37997B5B29946513D0030008E4E63FF"
+      "bytes": 72702,
+      "sha256": "01CC6F576F29DF2E976926810B6FDF1CCD1356DE3C06438A1994BB1147A4AF17"
     },
     {
       "column": 14,
@@ -522,8 +524,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c14_r04.webp",
-      "bytes": 5786,
-      "sha256": "38CF606C9173447C04556CDC8123E3C1B98E1CC81A6FD100D639E60BC5A593AF"
+      "bytes": 66526,
+      "sha256": "518986DD47E05DB9597009560F70572B3AA0E27FFB743C44206E809242E5B759"
     },
     {
       "column": 15,
@@ -533,8 +535,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c15_r04.webp",
-      "bytes": 6302,
-      "sha256": "F2AEF8BE093B464825651241871BC8A1B88D0D44961AE64B11D7C3E161DBE709"
+      "bytes": 66760,
+      "sha256": "B07AC33BB8AB424C8FFAEF3CF85AA393984BB63A2EF19F02F37FC54984A3706E"
     },
     {
       "column": 16,
@@ -544,8 +546,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c16_r04.webp",
-      "bytes": 8306,
-      "sha256": "0FAFA56D522DB21339F7BE67491F2A647BB126F7D1BFD31D12825E3491F515AA"
+      "bytes": 71124,
+      "sha256": "9834ECD42C9568B98B8ECBF7E724CECCB3EDECBE54F5C694BA3337ED59F93B3F"
     },
     {
       "column": 17,
@@ -555,8 +557,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c17_r04.webp",
-      "bytes": 6390,
-      "sha256": "DB8006193FBF76525E75C826605588FC8F4B0FA262ACC745754B9225FA186D23"
+      "bytes": 64048,
+      "sha256": "E444D69CF762ECEEE9396E524ABC2399F6F7C2184658D5A0A853112F9D7C4D25"
     },
     {
       "column": 18,
@@ -566,8 +568,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c18_r04.webp",
-      "bytes": 6826,
-      "sha256": "D5D35164E3146F54622079D6DBCB47FE8921E212CA74BB6BD5287571A2CFC88B"
+      "bytes": 70796,
+      "sha256": "39ABA9D007850913F14D21D8CBFA8F69F55DDF6104AE0AF8137AE308D1DC9544"
     },
     {
       "column": 19,
@@ -577,8 +579,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c19_r04.webp",
-      "bytes": 7656,
-      "sha256": "B6FAC15D1D98F9B867AC1A3B3F95802A2EE3D8B54AF09670DAF66AD769379BF1"
+      "bytes": 60934,
+      "sha256": "E16E20F8312B3848F534B668C498366ECD8D73F7EDAECEE3F9E914915E61B376"
     },
     {
       "column": 20,
@@ -588,8 +590,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c20_r04.webp",
-      "bytes": 7554,
-      "sha256": "2041651CE77416E771E2B0861513B5E7045C618CEF358E19E74316EE494057CC"
+      "bytes": 61610,
+      "sha256": "4451B48716A92B8FDC340FE75A91A6B209A8EE75821DBE2EFB2CEE435E08E4FC"
     },
     {
       "column": 21,
@@ -599,8 +601,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c21_r04.webp",
-      "bytes": 5924,
-      "sha256": "DB79377F280A395E1833D031565CA44B7B8D8129DAD471B28AFF67D91385CF05"
+      "bytes": 67000,
+      "sha256": "DA65A3DA9E3FCFA56FA818CB008FE2A3C2EF453212ED2C7775F69F4826378274"
     },
     {
       "column": 22,
@@ -610,8 +612,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c22_r04.webp",
-      "bytes": 7692,
-      "sha256": "B839DF9D1D2F69804A396C106D69AA603C3CE420C3C0D2147D6C6E6192589D4F"
+      "bytes": 68586,
+      "sha256": "756E661B9364F820A2D76E604D9461FA961FA7D6F87B81F2A5A59821758F96D0"
     },
     {
       "column": 23,
@@ -621,8 +623,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c23_r04.webp",
-      "bytes": 6080,
-      "sha256": "2E6B808D3DEDDE85872C23925E01AB3770F6447479901D26FA8B11DBC7C7178C"
+      "bytes": 32838,
+      "sha256": "1B9965E407F5E64EF3D3BC623F3C21AFEEC466E0A5C78C6A6F4A755DEF833E5B"
     },
     {
       "column": 7,
@@ -632,8 +634,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c07_r05.webp",
-      "bytes": 2554,
-      "sha256": "12911FE2B2A4795E17677963ABB5ACFAA7D65631A338C4CDBBE14C08AB737034"
+      "bytes": 8350,
+      "sha256": "83A4FB7A09E8ACEE7C727445D57975542EE896CE721D40D7ABAE620BB7437950"
     },
     {
       "column": 8,
@@ -643,8 +645,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c08_r05.webp",
-      "bytes": 5198,
-      "sha256": "0D9167557EDC65CAFEBF9AF2012D6400708699D2C89251D1D1350A6AC78621B2"
+      "bytes": 21504,
+      "sha256": "FFCE8079F016AB3DE7DDC03B1F9D2B82EBEDBDA377A12D8D6F386BD72B9284DD"
     },
     {
       "column": 9,
@@ -654,8 +656,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c09_r05.webp",
-      "bytes": 7210,
-      "sha256": "BC4F841424BEB2E0DC3BDF99F722D02A5157FBF94351A4ECD8C52E066B054D45"
+      "bytes": 71186,
+      "sha256": "D5444024155A3DEAF6F552FDCE74A2D816F8D3539153FDC2F62EC6BB2AE133EA"
     },
     {
       "column": 10,
@@ -665,8 +667,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c10_r05.webp",
-      "bytes": 6616,
-      "sha256": "1EDB460D7DC2C0D6659E8B3BE7385818A63143CA062F8EAB43EA0602706942D8"
+      "bytes": 76660,
+      "sha256": "A40A99361407D742BE89BF79E56C91DC4808CDB4269202B58F466168EA792267"
     },
     {
       "column": 11,
@@ -676,8 +678,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c11_r05.webp",
-      "bytes": 7036,
-      "sha256": "007A0E3AFF9936FB980618B875900406D368B3C5A9354BC68850A730E056F2C2"
+      "bytes": 73978,
+      "sha256": "461E12822303806FE5EC5888556184360F588C624AE8F8A961AA67104F861718"
     },
     {
       "column": 12,
@@ -687,8 +689,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c12_r05.webp",
-      "bytes": 6982,
-      "sha256": "7281B67F5748B2586CE29B320CB5214054FBD78ECC65A567E022780AD1E5F1C9"
+      "bytes": 66862,
+      "sha256": "1F06110820956A7AC77D7079C3B5B2BDC8E6A3C5A952DBA6A681F62756AEA063"
     },
     {
       "column": 13,
@@ -698,8 +700,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c13_r05.webp",
-      "bytes": 6332,
-      "sha256": "4DFFBF52BD38F5A2E51B64B17DA63B42CE623424F753DE21E71F7A5976E56A2A"
+      "bytes": 56146,
+      "sha256": "1D8301E782C198F28F1D3DE3D692B27B66F9D9015186896A00E77E93BE338FE3"
     },
     {
       "column": 14,
@@ -709,8 +711,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c14_r05.webp",
-      "bytes": 6366,
-      "sha256": "D940EFC0545D2FB1E92CA0A70B9E74B21107ECE6B749B49688B90E5F575BD100"
+      "bytes": 58582,
+      "sha256": "455F186D03382817C6CC0253BB59A55F5C9D8CE69986E5CE4A3D78CC85114310"
     },
     {
       "column": 15,
@@ -720,8 +722,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c15_r05.webp",
-      "bytes": 6346,
-      "sha256": "3E4F2E0055533937249F85516BDB4AAB941391CEB4242078D65FAC10DDBDE0FF"
+      "bytes": 60494,
+      "sha256": "5A3D37327491C3B21B38DB8F47FC4052BB10D42E2BBE123CFE973FE9DF2D0FF1"
     },
     {
       "column": 16,
@@ -731,8 +733,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c16_r05.webp",
-      "bytes": 6346,
-      "sha256": "26280E5DA76B3C1CC3C64A205B9AAFF29E0ACBDBC872F7C571E090B24799016E"
+      "bytes": 64566,
+      "sha256": "680A1FAD3429A35786FF890352FC7E75800A358371B46B48474CE18716966989"
     },
     {
       "column": 17,
@@ -742,8 +744,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c17_r05.webp",
-      "bytes": 6460,
-      "sha256": "3F05507B0E74A4EFE241D01DA52C68C4BDB0A681F5DE4C205021DC14FEB29249"
+      "bytes": 65114,
+      "sha256": "DA02092AA1A8EDA813FE8CCED536D8B85589D46C13CAF885CF361AF78C31D57D"
     },
     {
       "column": 18,
@@ -753,8 +755,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c18_r05.webp",
-      "bytes": 6532,
-      "sha256": "16BC6B81C6EA4D16CE2EAE3F507D021F3C55500DB8DF68D26CDA4E97BEDDCD15"
+      "bytes": 71702,
+      "sha256": "D87E56F521263CF25650E3724474FFE93E2FF3F6F01DA73072F3C8DABCF9D39B"
     },
     {
       "column": 19,
@@ -764,8 +766,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c19_r05.webp",
-      "bytes": 8118,
-      "sha256": "4FDE4FEDEF5934C1EC603D113F13BD9B0F1DC17B66C68240EECFCD0850492381"
+      "bytes": 90288,
+      "sha256": "F3EFC47FC74FE2D3AA564D83E129BD1CB41459E564B3E26D4EF615A36911DE68"
     },
     {
       "column": 20,
@@ -775,8 +777,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c20_r05.webp",
-      "bytes": 7716,
-      "sha256": "03FDDE1AA7B8CF78AE03656750A8719FFBFF1AEB3049F2F5A1F0748A30644B1A"
+      "bytes": 79944,
+      "sha256": "2455B897FCD92FD80675E4EC5F821073FCDEF8D80654AE25F982FD68FB717B5B"
     },
     {
       "column": 21,
@@ -786,8 +788,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c21_r05.webp",
-      "bytes": 6602,
-      "sha256": "93B0B13572FD3BB7D13EDEDF6C91CBD5D29439E3E251F2567AD625EBA92E35BB"
+      "bytes": 73812,
+      "sha256": "0492BEA69FAFCAE71967D284748D25314EEFB48BA7E2D44FC272F9F0E4EE5B55"
     },
     {
       "column": 22,
@@ -797,8 +799,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c22_r05.webp",
-      "bytes": 7260,
-      "sha256": "39265BC4F1806BB9AA7347DCD2255C2BF5F2CCF0348D2A43842A6BFBD4D4F354"
+      "bytes": 61300,
+      "sha256": "1FCB4F4CE4EDA79C00F240DDE56865A64949958D96D3B96AC708604A0BFB9903"
     },
     {
       "column": 23,
@@ -808,8 +810,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c23_r05.webp",
-      "bytes": 8282,
-      "sha256": "E1459B118AB1F97615217DEBB7475B683F28D5D874402E44E7F0A33FB474EFF8"
+      "bytes": 55110,
+      "sha256": "1E661F9358338C6C6503BE9E3BA455E70DA255E0224D5108C8CC8AB6E40BAD1D"
     },
     {
       "column": 24,
@@ -819,8 +821,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c24_r05.webp",
-      "bytes": 5892,
-      "sha256": "A6BFF8C39C2FFB468E337EE4F04B352044C76051CB6649C60C64E0EC033B629C"
+      "bytes": 27612,
+      "sha256": "B91F0BB9D86B399F4D70262120464646340AC910F8886CAD06DAD763DD056566"
     },
     {
       "column": 25,
@@ -830,8 +832,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c25_r05.webp",
-      "bytes": 2270,
-      "sha256": "8499848FE745630AA20B479A659AA3480517CF2B91B202C774FC050CC4201E5B"
+      "bytes": 3738,
+      "sha256": "95CE4C284BE40DBE04DCA91C893BD1421CC2F9966CA18A1D8AB2C0B795F9646E"
     },
     {
       "column": 4,
@@ -841,8 +843,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c04_r06.webp",
-      "bytes": 1552,
-      "sha256": "E8251C66DB854DC0574AEDC8DFC06B4E399162E1064EF089F1E1DE0AB509ED07"
+      "bytes": 3382,
+      "sha256": "060CBC24E2AC6699EF907A6D9307242BF16AC56FA8AD190ED05A81C902F23262"
     },
     {
       "column": 5,
@@ -852,8 +854,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c05_r06.webp",
-      "bytes": 5306,
-      "sha256": "2511CFB4AF695B4C594BA809729A45883D22B53594CA26A1172744EB4281046D"
+      "bytes": 26096,
+      "sha256": "D1275A90DBE6CD4F2C240B14B63F97FD9E15B2C78343240510DEBA2CFEA1869D"
     },
     {
       "column": 6,
@@ -863,8 +865,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c06_r06.webp",
-      "bytes": 7230,
-      "sha256": "744D4B6BCDC6CB042EE4908CAA6A360E72A6B4602C89296E25ED9456C800EB92"
+      "bytes": 53354,
+      "sha256": "C684E776F51AAC777D85A0E989ED828F3C436EF31C5B78E287222C375A4E9B24"
     },
     {
       "column": 7,
@@ -874,8 +876,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c07_r06.webp",
-      "bytes": 8094,
-      "sha256": "27CC9EEED5B4DF86F3645F5A4904A1CF86215C6D037E4F745CD120DA292E96B9"
+      "bytes": 87826,
+      "sha256": "A0AD20078A9C99B55750DDACBCB6E951043406622ECA6895869533B9893B74CD"
     },
     {
       "column": 8,
@@ -885,8 +887,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c08_r06.webp",
-      "bytes": 7314,
-      "sha256": "5E9A209E8979CA9AFB83C28FFDD2F656AC8FF688E3424ECEA59AA2CDA6CBE21F"
+      "bytes": 73730,
+      "sha256": "4771AACF4D7D3F2AB534D6728DF57440FFD629B9895523552DAD5EEDB228ED12"
     },
     {
       "column": 9,
@@ -896,8 +898,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c09_r06.webp",
-      "bytes": 7104,
-      "sha256": "66B885C6CBA2D8BA29BFAC9C868CE07DB0A87AC508A6DD24F003BA7EEB15F9AC"
+      "bytes": 73254,
+      "sha256": "8BCB37E0215B1C23CC17A3FC7AE838BBE24FFB61602BE9CD34CEC9185C9F67D6"
     },
     {
       "column": 10,
@@ -907,8 +909,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c10_r06.webp",
-      "bytes": 6704,
-      "sha256": "765DB41FEF4B45E431D785BFCBFCB43DCB7F37827B33990B211987D650F918F7"
+      "bytes": 69976,
+      "sha256": "31326BF6D109E6FAF4E3D07D1BD3365F3B7BCE1E8D786E9CE75B13CDA8382428"
     },
     {
       "column": 11,
@@ -918,8 +920,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c11_r06.webp",
-      "bytes": 6396,
-      "sha256": "5A0DC656DF65380CE815F8580AEFDB51CF57A1D8CAF97242069E55CFEEBA2A79"
+      "bytes": 68146,
+      "sha256": "5B1B7DEDF64458774E77A3C4C0128DF58920B8F84F52AEEF69D18BE31964255C"
     },
     {
       "column": 12,
@@ -929,8 +931,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c12_r06.webp",
-      "bytes": 6436,
-      "sha256": "8E79F609383D3DE1E69CE4ACEAC2420D784D43E7B82D7921353090AC9E204C09"
+      "bytes": 64930,
+      "sha256": "F7E1E046A87A4103DE736CC902CDD5C81922B991075FB7E1C0F62D36ABCEA6A1"
     },
     {
       "column": 13,
@@ -940,8 +942,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c13_r06.webp",
-      "bytes": 6794,
-      "sha256": "AECF7C8A23401B3B22F36F41EC2F344627D0B0DEFF8F0FE7A560D6925A46714F"
+      "bytes": 64080,
+      "sha256": "57FFB87F21B2FD1F29D771B408963E9CB38D0CA3203AD70299A2C28E44D10DBA"
     },
     {
       "column": 14,
@@ -951,8 +953,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c14_r06.webp",
-      "bytes": 5558,
-      "sha256": "3E78301354BF7804D839481C6463B9363C16DB6C6AA7F2F20F9F44252536FFA5"
+      "bytes": 41846,
+      "sha256": "324AD614D139B3C6A08CC62CE7F3A80B43660796366D5E4D1CFC2F54282BA98B"
     },
     {
       "column": 15,
@@ -962,8 +964,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c15_r06.webp",
-      "bytes": 5846,
-      "sha256": "7C8E2A1177984ADFAFA26993BD7338ED4CD858F1165286AE597B0D27CEEB189A"
+      "bytes": 49698,
+      "sha256": "E9E7D314A18435D3FECD99983B8732B328B7F29A47D9408C6BA376651ECC497E"
     },
     {
       "column": 16,
@@ -973,8 +975,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c16_r06.webp",
-      "bytes": 6664,
-      "sha256": "61C8674F3CAC680D7A35EE99203CEF408F15892C90F4D9A4450978C5FC654BC5"
+      "bytes": 66234,
+      "sha256": "431203BF053063C4F386E8CE3B52C97132197850F4578C9D3270ED22F7706618"
     },
     {
       "column": 17,
@@ -984,8 +986,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c17_r06.webp",
-      "bytes": 6264,
-      "sha256": "D8B52D03D437319557E1C6D75C7E86F2710309E6B4F561C2D73D01258EA2D882"
+      "bytes": 65096,
+      "sha256": "F5BFCE3C26CB78451E16F75D9D2D4ABB7296E54DBF7A8D4A92319D178A9FB6E9"
     },
     {
       "column": 18,
@@ -995,8 +997,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c18_r06.webp",
-      "bytes": 8192,
-      "sha256": "154A294DB34E6DBAD72DF66BD3EBD2C1DDC7734DD19CCDBC72D2B8058DD25720"
+      "bytes": 69270,
+      "sha256": "372018CD3DBE93496644AD963D4AAD441EC9045F50FA8B402B5E28A53AEED29E"
     },
     {
       "column": 19,
@@ -1006,8 +1008,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c19_r06.webp",
-      "bytes": 8246,
-      "sha256": "D05225CD3A26D3B3A6F9C855A702A753AF7995AA5D0A52DD3D1BC115A6C9E3F5"
+      "bytes": 89996,
+      "sha256": "D0F2BDB42BDDF91F52DF273592D766ACB972A45D4C366C2DCBE07B3C88D3F10B"
     },
     {
       "column": 20,
@@ -1017,8 +1019,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c20_r06.webp",
-      "bytes": 8270,
-      "sha256": "CF771D3F9054C40105347ADF78ED7A2CE8F8F086FBF6126C11FC62922EA3BFD4"
+      "bytes": 95808,
+      "sha256": "B3B6BBC84D4405BD6DC72EC87B6FFB97EA11A45F853FA0CA595C3623B19E18E7"
     },
     {
       "column": 21,
@@ -1028,8 +1030,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c21_r06.webp",
-      "bytes": 6292,
-      "sha256": "E9A07ABD618302E27C589141E6C2395D33DF36C1C676D7A9D7655ECE30EBA738"
+      "bytes": 68736,
+      "sha256": "89C511AA8FBB79DE8D0A2F9949C55FB75B82585A16DC1DE62EB58511D7171AEF"
     },
     {
       "column": 22,
@@ -1039,8 +1041,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c22_r06.webp",
-      "bytes": 8068,
-      "sha256": "0D15EF558F9DE474ADC711C2230B88248FAFC4DD691D1CE970CD8A69C4E6DB00"
+      "bytes": 75836,
+      "sha256": "BF9A1F4DA0BAE5F475B98F44391DFE7C7D705A6F136E84DF9770ECA64B50F76C"
     },
     {
       "column": 23,
@@ -1050,8 +1052,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c23_r06.webp",
-      "bytes": 9316,
-      "sha256": "CE23E4DEF0DAEE53AEE9A078CB3F2180C548DA6F5AECD765F2429EC919ADEFFA"
+      "bytes": 82406,
+      "sha256": "47AF69D9F982D6BED8F16C0F995755EC7C505FF89D70C09012DBD3CE13A9952C"
     },
     {
       "column": 24,
@@ -1061,8 +1063,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c24_r06.webp",
-      "bytes": 9862,
-      "sha256": "0F8C5EE33EC87D8FE4423390F67E86E65885230B0DBE0302788284C0E9692EDA"
+      "bytes": 77190,
+      "sha256": "729AE472C8D58D9939D01A786DBD6B6355F4834353ECCE544FBC5BC5813FF361"
     },
     {
       "column": 25,
@@ -1072,8 +1074,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c25_r06.webp",
-      "bytes": 6662,
-      "sha256": "CAB608B0326488A36EA0129D2F8A13990E00734EAC8D213B4B040D6773AD3566"
+      "bytes": 35320,
+      "sha256": "E152F8223631DB6CBD385F020A23D658FF1D4DFBF80D02B27C2886AE950D6B8F"
     },
     {
       "column": 4,
@@ -1083,8 +1085,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c04_r07.webp",
-      "bytes": 7912,
-      "sha256": "137CA61B80DF3D72D521D5176DD51000F4B18412DD417852C013969ECB56FC86"
+      "bytes": 46718,
+      "sha256": "53D36D8F4FC9583F733E4BB6D4F18305AED9DA45F4F150525E333D2FB4F21C37"
     },
     {
       "column": 5,
@@ -1094,8 +1096,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c05_r07.webp",
-      "bytes": 7202,
-      "sha256": "CAC57D9DDD7266E8DE07424F4682C2CA441A52DCDD790BA1051202C9A7AA989C"
+      "bytes": 79910,
+      "sha256": "ADB539123FC2A9E8B01C000AC9FFC67F2AC053434ED289A93C918AB715194D69"
     },
     {
       "column": 6,
@@ -1105,8 +1107,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c06_r07.webp",
-      "bytes": 6584,
-      "sha256": "EE443E855AC63F7275A389888B16E4CC7B2C74A005D7553FBEB5ED28CDB4502A"
+      "bytes": 63926,
+      "sha256": "18008F6F9653685EB31665A2B2D9A35D4BD95BD34F88CF15FDF83FCD4B6F47AF"
     },
     {
       "column": 7,
@@ -1116,8 +1118,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c07_r07.webp",
-      "bytes": 6174,
-      "sha256": "39844145BE7885C71EADF0760B31D859DD2F27BA77C4AC08AD055928F4A01442"
+      "bytes": 61150,
+      "sha256": "BF15B5A3CC8322DDB9807457557B4262B6F8C0ADED65DED163E6432FEDAA93D2"
     },
     {
       "column": 8,
@@ -1127,8 +1129,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c08_r07.webp",
-      "bytes": 7298,
-      "sha256": "7C7D2C9EE4055F7CF99A8C0E439DBF8B1308329DD0300C9A024C7BD421EEDE02"
+      "bytes": 74120,
+      "sha256": "75F49BBE5F9B60EB828C9680BD501917C90BE4BD8DD2A7BCB79CFF66A14D96F1"
     },
     {
       "column": 9,
@@ -1138,8 +1140,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c09_r07.webp",
-      "bytes": 7764,
-      "sha256": "5F12E37B25EC5C7D8C3CA53BD9DABA853BBFA404890910A97A01EE5C5DCEC5E0"
+      "bytes": 80532,
+      "sha256": "F1290FA3A014C8B51D7A285CCC74D6EA07C031F25C046F352D2DC375912DFD84"
     },
     {
       "column": 10,
@@ -1149,8 +1151,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c10_r07.webp",
-      "bytes": 6772,
-      "sha256": "FD222EBFD24A23E7866D3447210BE42EFC5A53412B1EB0F9913AF4AC30B3DE22"
+      "bytes": 67260,
+      "sha256": "8E92496118FDDE6D58429DC5E98F80D1F0E602183140035B8A8217387179AF8D"
     },
     {
       "column": 11,
@@ -1160,8 +1162,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c11_r07.webp",
-      "bytes": 5614,
-      "sha256": "8E4B74A95EF0D42C4E5989584B521217E0C24A2C8A11A6A46F5DEC04AB264AA7"
+      "bytes": 52936,
+      "sha256": "0B9DFDC1E8A064F2ECD753EE1707225274D48B65183BA742292AD3A50BD757A0"
     },
     {
       "column": 12,
@@ -1171,8 +1173,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c12_r07.webp",
-      "bytes": 6734,
-      "sha256": "5E2C8554D1583A85098039D39A4D2CCC402566EEB8CC5D2AF2A3825D54845A36"
+      "bytes": 64766,
+      "sha256": "62A814AD715E2147B917515A9A2FF5CC371142141E3E3A26850EC316304BAB07"
     },
     {
       "column": 13,
@@ -1182,8 +1184,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c13_r07.webp",
-      "bytes": 7292,
-      "sha256": "03DEB39C466814AB03AEA2A5F085DEC5325A8A935E068BA707BAE5A1D70269AE"
+      "bytes": 69212,
+      "sha256": "46F9AB12BE3C0C841347AA83871D6C2657703CE101ED057F170E558A4341C751"
     },
     {
       "column": 14,
@@ -1193,8 +1195,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c14_r07.webp",
-      "bytes": 6754,
-      "sha256": "9F718E384CF123B8679C29B00917E952F632FE8AD422FE4E348FA285B329F0E5"
+      "bytes": 69148,
+      "sha256": "EB58D6B5253E726015DC87C63B6A4B1A73988AAF8DD8FCEDABF649F24E86A5EB"
     },
     {
       "column": 15,
@@ -1204,8 +1206,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c15_r07.webp",
-      "bytes": 8176,
-      "sha256": "4D6BB3AD323FC7BF2843151B71661034BD6EA80097B71CE54FC4E197965DD1E8"
+      "bytes": 73388,
+      "sha256": "DC6272DD20D4D329DB739F6547905ECE4336999498E895C67D7C4D94D4A2048F"
     },
     {
       "column": 16,
@@ -1215,8 +1217,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c16_r07.webp",
-      "bytes": 8094,
-      "sha256": "81C8907F6DB0DAA2D7FFF6EE0DA59CA20EC94D1582DFD593D91F02E510426A7B"
+      "bytes": 72730,
+      "sha256": "A5200D4A1EE0D28CFABEB1604C78793B5ABE839DEE8A385F05F7FA1ECB08AA8F"
     },
     {
       "column": 17,
@@ -1226,8 +1228,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c17_r07.webp",
-      "bytes": 7686,
-      "sha256": "EA63615775E670F5A8702E4C0CCBBDDDAE756D8A452A16103FDFC73E88C40BB8"
+      "bytes": 73502,
+      "sha256": "52B9F4A4BD013EEFC7AA5392C2145611914DCE462262ADB7B18C96F2EAD43BEA"
     },
     {
       "column": 18,
@@ -1237,8 +1239,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c18_r07.webp",
-      "bytes": 7270,
-      "sha256": "7D4A87A7C1EA2F699BDE052A069DD7F7CE7AF40BA874D6CE7BA8B4B4C27F5CF9"
+      "bytes": 68160,
+      "sha256": "32229607A75F789D4D64103A15E3CECC29F6F064B20910AE48E60581115C7579"
     },
     {
       "column": 19,
@@ -1248,8 +1250,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c19_r07.webp",
-      "bytes": 9026,
-      "sha256": "259736CEBA93FB01A571925BF51EC55674692988AFCF524C56F417E3E4ACD3DC"
+      "bytes": 91162,
+      "sha256": "3D4A2E993E307EDD6B2C406D5D82279D709823ECAF02DD86A6F0F7344EDB5E61"
     },
     {
       "column": 20,
@@ -1259,8 +1261,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c20_r07.webp",
-      "bytes": 9868,
-      "sha256": "F61BC25D3DEBA5A05B6652D48437AD250D0F3F8570C2D22F69D42BC14DDBF72E"
+      "bytes": 107006,
+      "sha256": "55E698F5291DF4FDF1047F9FFB834DF17E7F025B39E5272FA33BA95B6C032E23"
     },
     {
       "column": 21,
@@ -1270,8 +1272,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c21_r07.webp",
-      "bytes": 10366,
-      "sha256": "4BFF91B568F0A27BAB591518EBF5C57A3966F08450915B651A54697F5EDA4651"
+      "bytes": 107640,
+      "sha256": "C28C1183868800BD20A7D200729175FFA47D753B9D8B24981F2F778121052488"
     },
     {
       "column": 22,
@@ -1281,8 +1283,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c22_r07.webp",
-      "bytes": 6700,
-      "sha256": "AEC48B4DE38A091040BAAB96768D7491376DA8071F504584DAD84D7CF2A17DA7"
+      "bytes": 83422,
+      "sha256": "0D5EDAA0097819BD217DEFA4B58CD60B16201450C6BB3739701C38132D068383"
     },
     {
       "column": 23,
@@ -1292,8 +1294,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c23_r07.webp",
-      "bytes": 9250,
-      "sha256": "45826031E769C593A7905578B52998D7EF7085246FA8BD789A619857E9C712CB"
+      "bytes": 87458,
+      "sha256": "BF09514B899F48E25D00B0ACB9F4634963F160CB645897535DA8BE79042827CC"
     },
     {
       "column": 24,
@@ -1303,8 +1305,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c24_r07.webp",
-      "bytes": 9902,
-      "sha256": "B452C74C5FCF48107AA4D17B5B448D41D36B47FA04C96BF895703D535D2751A8"
+      "bytes": 73604,
+      "sha256": "1B82E09C77A291FBD5F604007E00062B23F77E6219BCA7F155C841A5D43C983C"
     },
     {
       "column": 25,
@@ -1314,8 +1316,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c25_r07.webp",
-      "bytes": 10434,
-      "sha256": "193B503DAC332D796F8312F1248E3585D43BD3208CFBA430022A4CC62A226DF5"
+      "bytes": 69306,
+      "sha256": "F1248FC4A17A8C56C7BBA4AAF15657FEAB7FDF58B551726C16231E595078F561"
     },
     {
       "column": 26,
@@ -1325,8 +1327,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c26_r07.webp",
-      "bytes": 5638,
-      "sha256": "6EEF41BAA1D52EE39733B5A35FB3E140984815F03A8FCAB20F118914A25FB647"
+      "bytes": 25640,
+      "sha256": "ED4286525F9CFA1656691EDE07E279C360FD18E6829ED01F6FC60E9CCB1F82B9"
     },
     {
       "column": 4,
@@ -1336,8 +1338,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c04_r08.webp",
-      "bytes": 7754,
-      "sha256": "0C2036DFDE6D205D37109CB7CD7F84B090206E7D6555FB5EBA30AF0DA2CC8E73"
+      "bytes": 62156,
+      "sha256": "9A2E4FD4BA7D96CEB07B6286B5C6A5D1AE954DF993BAE6FE2967FC40DAF77FFF"
     },
     {
       "column": 5,
@@ -1347,8 +1349,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c05_r08.webp",
-      "bytes": 8540,
-      "sha256": "65E7D00855D259D4A50AF9167D8FDB33EC2FA9378D494F0B64C94CD55CA23DE0"
+      "bytes": 99496,
+      "sha256": "6CA082AF981AEC6E1C030DC530AAC5726A8BE1FAAD325C9E4A2B61B1B0C30309"
     },
     {
       "column": 6,
@@ -1358,8 +1360,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c06_r08.webp",
-      "bytes": 7606,
-      "sha256": "439085E3F9F393EA2908B50E39B25E2FA3EDE1D9D970280F3CEAD62FD7424B4E"
+      "bytes": 86752,
+      "sha256": "6981800354EF55DAE67AA4FDF7CF4287427B77754D4C6DEE2A0EF3A72172345C"
     },
     {
       "column": 7,
@@ -1369,8 +1371,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c07_r08.webp",
-      "bytes": 7328,
-      "sha256": "FD16B96EECE72E7652C6F80E65BF4439DC2B189A2DF6F00E197C4C51313BC2CD"
+      "bytes": 84970,
+      "sha256": "2ED0CAD3C81BEE64E696405BFCD936A53223DE4B9C203CFD007D335BF6F021B6"
     },
     {
       "column": 8,
@@ -1380,8 +1382,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c08_r08.webp",
-      "bytes": 7940,
-      "sha256": "9925700287F283E5030D7DB02EF0819EF9845015C12947E1A7C53BDF3EC58A0A"
+      "bytes": 76886,
+      "sha256": "98F1F8B8738EEB5DBA6F3A8EBAE2BB74FF6419B15DC729D319506607C56486D7"
     },
     {
       "column": 9,
@@ -1391,8 +1393,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c09_r08.webp",
-      "bytes": 7944,
-      "sha256": "72ECC5FE7A942F42730AE42411B9FB5F839B256B94F39EF2D0F0B750439D16FC"
+      "bytes": 78804,
+      "sha256": "3F70D9CC8AA1075D5A33491F4608D4057204D4C2739A93E5D638C9C8905AF14E"
     },
     {
       "column": 10,
@@ -1402,8 +1404,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c10_r08.webp",
-      "bytes": 6290,
-      "sha256": "A0C9E836CFA9CBBDE14E28E4B51996AEE4A5B20683AE26352D24132697E884AF"
+      "bytes": 60558,
+      "sha256": "1997097F5AD3E350001569A33C94AE277442E1851599BE695F26F7E5FA0BC3F9"
     },
     {
       "column": 11,
@@ -1413,8 +1415,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c11_r08.webp",
-      "bytes": 4916,
-      "sha256": "BFCED94084041740EC302B3DCDEFB00DE8B44E5DF622A32E4B3F8736FB5B3B99"
+      "bytes": 58216,
+      "sha256": "4E2FA398D8B95B51C7EB0EEBCEEF41AF2A0372918D75D1A6ED99869D6606284F"
     },
     {
       "column": 12,
@@ -1424,8 +1426,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c12_r08.webp",
-      "bytes": 7724,
-      "sha256": "F5D9C8D34173CE81A8C51843162A8C2A4A5A3259BEAD06AE62C395608924E337"
+      "bytes": 75550,
+      "sha256": "80300C1A5C42E00FBBDDF0E09CAC79CA9BD6F77BAF72E5A33312C72885D63D9E"
     },
     {
       "column": 13,
@@ -1435,8 +1437,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c13_r08.webp",
-      "bytes": 7392,
-      "sha256": "8DE06FF8D7B3352E84078CE047C0D136A09E03A679463EEE27389D04D6CC4EF4"
+      "bytes": 83682,
+      "sha256": "C41CF639C21AEB684201357C1093816F8A5D4FEC2DDAEF0188C7A5D3214E028E"
     },
     {
       "column": 14,
@@ -1446,8 +1448,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c14_r08.webp",
-      "bytes": 8186,
-      "sha256": "B4EC1DD426A0730ECBB7B4B24B9DB666B51C961FE27E1349A41030EB730AB886"
+      "bytes": 80720,
+      "sha256": "C562FBE47990C113E750D76D9A62DF78BEE8CD4C6846DC62EECE1BB4F7FA3DA2"
     },
     {
       "column": 15,
@@ -1457,8 +1459,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c15_r08.webp",
-      "bytes": 8768,
-      "sha256": "65D1F1452755B69FBC773C98D152D0F66EB8996D018FF2EDBD2F671F80C228A1"
+      "bytes": 88712,
+      "sha256": "10B55D94D8031243DA77434976A71BFE81B9B86658AE99A125227CCDBB7F3DF6"
     },
     {
       "column": 16,
@@ -1468,8 +1470,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c16_r08.webp",
-      "bytes": 9146,
-      "sha256": "EDF9A6E8B9E9284CBC58B9E0C24E9C5C7A8F448FBBAA15C23DD4C2ABA7EDB5A6"
+      "bytes": 81196,
+      "sha256": "2D3B553C440680007CEF5F20770EEA5ED22D9ADD9B494862772E6DE89D4BD8C1"
     },
     {
       "column": 17,
@@ -1479,8 +1481,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c17_r08.webp",
-      "bytes": 6504,
-      "sha256": "18DDF4812BCA5BE2A12342ED70E59D305F2C2DE837CA7641E3B84982357D31AD"
+      "bytes": 49856,
+      "sha256": "4911CCA70C415FA25DDDCD40197D7F2B76FD708A3E5BE7E4754202477A632D6F"
     },
     {
       "column": 18,
@@ -1490,8 +1492,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c18_r08.webp",
-      "bytes": 5062,
-      "sha256": "8488F5D8D0A3392820E4EA4DD8D70B155EE00A61788ED30CD673C4FC9F13CEA2"
+      "bytes": 28338,
+      "sha256": "503BE5F1B372A598F31F882C4BCE8E3355BB6726B001A5C467EFF59D53D9D45B"
     },
     {
       "column": 19,
@@ -1501,8 +1503,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c19_r08.webp",
-      "bytes": 11282,
-      "sha256": "8CA7B9CBAA9FA3510376B1F5DF803F80F573E80471C4D6FA61D303AFDCEE91BC"
+      "bytes": 95728,
+      "sha256": "F9679027211662E6E0C6C781E9308A2E3B19FA5857603D8079B9443559B415A5"
     },
     {
       "column": 20,
@@ -1512,8 +1514,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c20_r08.webp",
-      "bytes": 10160,
-      "sha256": "0AF15D42B91D413EB42304E9C4864362E4E2CA17B3179DD9C477921808F45B9E"
+      "bytes": 101846,
+      "sha256": "6D6BB51FE3F3E798802A29E013ACAD47281D87196B90E9DEFDC7990F90386ED8"
     },
     {
       "column": 21,
@@ -1523,8 +1525,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c21_r08.webp",
-      "bytes": 9920,
-      "sha256": "52E9D0511DBC083F30B6B06895AFFDE9DE87C470E0D24F29062AB490EFF2F104"
+      "bytes": 112294,
+      "sha256": "B0F4804DE626A2E8EF912045E0506E70EE1FCD4E9828A92ED261C0C180AF922B"
     },
     {
       "column": 22,
@@ -1534,8 +1536,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c22_r08.webp",
-      "bytes": 9320,
-      "sha256": "D71523485201A76229216C6A860CFF1141A84E574CC1741324F66BB2BEA4158A"
+      "bytes": 99318,
+      "sha256": "C3231DDD3D21DF5734F85D9CBE4FFCDFA2E2E431E7E55BD0B8DA1BEAF82B5792"
     },
     {
       "column": 23,
@@ -1545,8 +1547,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c23_r08.webp",
-      "bytes": 9672,
-      "sha256": "B639AD47CCF335E05D9F1AC3FCB12E2FFA079C6B43AC685A18C3A8932A556800"
+      "bytes": 90452,
+      "sha256": "C910D4B49B57F9D735B806E2F28ED39D6A2F3531BCA0410DF1C767E353F2B60C"
     },
     {
       "column": 24,
@@ -1556,8 +1558,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c24_r08.webp",
-      "bytes": 10826,
-      "sha256": "1C36F935C41FC1F36C2AC7AC67AE6E8C67D156BDC258ABB436F5CF65BB6BA78B"
+      "bytes": 77492,
+      "sha256": "963116C29D9909454F32AF912B82E9C94AE3D94ECE5769AC7417E9E95B078F1E"
     },
     {
       "column": 25,
@@ -1567,8 +1569,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c25_r08.webp",
-      "bytes": 10422,
-      "sha256": "E02C50CCD2E59DA20346C072AD08619C2E14A8480DF6AF3D428B0BA25D3B7A7C"
+      "bytes": 66774,
+      "sha256": "2FB8477714A7524D7811270F123D49D24543E5AC51DFFDCC03DB75C0311A3702"
     },
     {
       "column": 26,
@@ -1578,8 +1580,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c26_r08.webp",
-      "bytes": 9292,
-      "sha256": "B59A1A7E4BCAD6BA4B4CF1557E1012A7C4F6064495884DFF6C102C0FE22BAABC"
+      "bytes": 61060,
+      "sha256": "8044BAE0176B57E8A508C5256D3A5D85753D9AD15805B46AB93A10D03CDA8C21"
     },
     {
       "column": 27,
@@ -1589,8 +1591,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c27_r08.webp",
-      "bytes": 4016,
-      "sha256": "0009B0677A29022D73E6EC2AFDC1BE722FD2218D14104B68BAAC0B4E718795AE"
+      "bytes": 20430,
+      "sha256": "3B35A65215C0986C8FCB3F6A3E66DB29074D1140B4725CC26BDB95239B54E76E"
     },
     {
       "column": 28,
@@ -1600,8 +1602,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c28_r08.webp",
-      "bytes": 722,
-      "sha256": "86564E3F344DBD216485C7341C4499B658630E291EB4A88A402F14BC4B904D2E"
+      "bytes": 718,
+      "sha256": "DDD249C726EE66E44D909AF16FABE1DEAB724E95A25D062174A44453DE04D3F5"
     },
     {
       "column": 3,
@@ -1611,8 +1613,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c03_r09.webp",
-      "bytes": 1700,
-      "sha256": "79B2FCD35DB80FB22E089D409CDEDAA22D374E2A1E18FF88F3370FB55BC27A95"
+      "bytes": 4384,
+      "sha256": "34012EAA1F2CB1B1A57242CC30C6D5AE3FE06305AFA76186D108D82C5C94A105"
     },
     {
       "column": 4,
@@ -1622,8 +1624,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c04_r09.webp",
-      "bytes": 9426,
-      "sha256": "54572D2FF286310D62EB22C017B4C27BD90417C2D8DEA0F08B38408C324F4953"
+      "bytes": 54348,
+      "sha256": "ECF58B6F737026A9C3B7B400380E50E5064323EDAEEC149ADA3E3CAE11DF019A"
     },
     {
       "column": 5,
@@ -1633,8 +1635,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c05_r09.webp",
-      "bytes": 7736,
-      "sha256": "348F109C17B105368E3FAC21304924D669080A318309B1C40658E0C6EB502B22"
+      "bytes": 75142,
+      "sha256": "40B1DA3687BF2BFD5887C8B0E7EC8D47B817CCC56B224E7BE465C5D28CEE03A6"
     },
     {
       "column": 6,
@@ -1644,8 +1646,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c06_r09.webp",
-      "bytes": 7612,
-      "sha256": "BFEC0EF1E4213A2A3AB7B7171376423A073CF71CCFE615DB231EF7AF24C3335A"
+      "bytes": 88930,
+      "sha256": "D4E6BBCD935D42D6266557EBBC0B962D3E69196A10251C61D19520597EB034C5"
     },
     {
       "column": 7,
@@ -1655,8 +1657,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c07_r09.webp",
-      "bytes": 8622,
-      "sha256": "A4AF35008D00576833CDD3B53B644C1BA5B50DA82E7B6BDABC9B195D1AB56618"
+      "bytes": 90544,
+      "sha256": "58CA1748818F468BB04017955A2818E2E4ABA3E85824EF17F218F9DC97C19428"
     },
     {
       "column": 8,
@@ -1666,8 +1668,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c08_r09.webp",
-      "bytes": 8172,
-      "sha256": "1867E08E8D81414D04A8A4FE5DEEFB69577715A7DFE7C734C05A14A63CB1A99D"
+      "bytes": 86968,
+      "sha256": "0329F1C73DDC5BE94067E34C553D7D020F224B8B07C4E007792CC4E5B9388C27"
     },
     {
       "column": 9,
@@ -1677,8 +1679,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c09_r09.webp",
-      "bytes": 7906,
-      "sha256": "A9645BD1AF925E201D63E9847DA5DE0F1A3F619923DE377EC5DEACE39B12D082"
+      "bytes": 91834,
+      "sha256": "7D7F816465006262FE5455418578F14AE5AF84C24E23827798632C841FF77046"
     },
     {
       "column": 10,
@@ -1688,8 +1690,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c10_r09.webp",
-      "bytes": 7690,
-      "sha256": "0C9CAB5DD7AE981ADACFF25CA89A06C8784023A0DD68A9E7C26FC6E95C60F838"
+      "bytes": 75980,
+      "sha256": "FEEA29D574EBA5DCCB44BFF85755E82F9D48BBAA6A6AD63473728C49B72A69FF"
     },
     {
       "column": 11,
@@ -1699,8 +1701,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c11_r09.webp",
-      "bytes": 6624,
-      "sha256": "DD7530EE1845344DC126384F19729B8DB31353CAE06729D3DDD0547FA08E4B1C"
+      "bytes": 67366,
+      "sha256": "CF19DA2D5F5F628E7B2882BEC292D4A0DA618E6BC31F52B1D025A9C535B4DEC3"
     },
     {
       "column": 12,
@@ -1710,8 +1712,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c12_r09.webp",
-      "bytes": 6084,
-      "sha256": "6C099C8C997A6F22B4A5704B44A1DA50A0DD7EF6462B4F9A233F6E9175D7D3D7"
+      "bytes": 65264,
+      "sha256": "951A4AE27ED2A36E37CBE06D6223F67C5F357BA516D549C9A3A5C36FF229BA89"
     },
     {
       "column": 13,
@@ -1721,8 +1723,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c13_r09.webp",
-      "bytes": 5696,
-      "sha256": "E78EEB9B088DA330CB4758FFEB031820E58E5B345008FB7E3D7406907546328C"
+      "bytes": 56492,
+      "sha256": "8ADC7A98F37525BA6DE2A42C3987978E3F387794710EA1B412CD1D2E89BA6EC4"
     },
     {
       "column": 14,
@@ -1732,8 +1734,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c14_r09.webp",
-      "bytes": 6806,
-      "sha256": "87DE05889D4839EFDE59FAA2E55F50C983EFBF221AC32602CC98BB984AD7BAB0"
+      "bytes": 62386,
+      "sha256": "179BCB6372E46CA02D1741A85EF375D4373A34E602354A6D3D753EC47EEB237A"
     },
     {
       "column": 15,
@@ -1743,8 +1745,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c15_r09.webp",
-      "bytes": 7256,
-      "sha256": "86A8283132190F460D33DD47FC8A87E5506DA593547C43DB8EC6FB1D5EC52127"
+      "bytes": 73562,
+      "sha256": "58A3D135868363519880859A23725C7B22EEFB4D27C79F493738EAE5AADCF861"
     },
     {
       "column": 16,
@@ -1754,8 +1756,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c16_r09.webp",
-      "bytes": 7334,
-      "sha256": "1C6F9426897BBDA4897BA9015412C8A8583B6F3243C88707531D2EE580F4F612"
+      "bytes": 81664,
+      "sha256": "2C081CA7F15D6C474D1D73790C5DD75CEF55A1386DCB0FB6626595498B294EB6"
     },
     {
       "column": 17,
@@ -1765,8 +1767,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c17_r09.webp",
-      "bytes": 5822,
-      "sha256": "37357B4FC965AF63616F1EB5B26F9E0C6B7761BE1A65BF06880BB514E28A1588"
+      "bytes": 49082,
+      "sha256": "B56C84EB5CC09B98DD5187AF82B23F4F4F75F05FB123DA8F3AB54C8E86C5C267"
     },
     {
       "column": 18,
@@ -1776,8 +1778,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c18_r09.webp",
-      "bytes": 5062,
-      "sha256": "16A7D97948E11E0375B2335EB4477F61EFB87692823CD78AC8C70427855913A2"
+      "bytes": 33964,
+      "sha256": "84F29575F412548738F8FE08076219754677375638A6933816A0109CC6487539"
     },
     {
       "column": 19,
@@ -1787,8 +1789,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c19_r09.webp",
-      "bytes": 9448,
-      "sha256": "AC6EA92274831F7597D62892D22349D7ABBFFDA7B03584F71E6146F1906F21DD"
+      "bytes": 94402,
+      "sha256": "B99965AFE4A56994C2D43957BAB1F6CCECFEFBC5836DB2EA8D5388DA51B5FC95"
     },
     {
       "column": 20,
@@ -1798,8 +1800,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c20_r09.webp",
-      "bytes": 10154,
-      "sha256": "0E90C26A2316D613D24D8D39B694F6C754271ED563EC8BB2F98241A125A740AF"
+      "bytes": 94816,
+      "sha256": "A728D097847D7EE6DD9670D417D28EAA8D0F04BD6D5F3CF47FBC4A0052BAC908"
     },
     {
       "column": 21,
@@ -1809,8 +1811,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c21_r09.webp",
-      "bytes": 11282,
-      "sha256": "8C541F8B71F90596E77F40B6245F44A1622D8D11A149DB1F4162F87C550E5125"
+      "bytes": 103006,
+      "sha256": "4F7BA22331AADD47FBBAE98E87D2FBF7472464A1B9FB1F40638A2E2C5E4A68B6"
     },
     {
       "column": 22,
@@ -1820,8 +1822,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c22_r09.webp",
-      "bytes": 10962,
-      "sha256": "57CA327D17B6240B46C0F4C36FBD58041E581883394176C06D40C514CC75F188"
+      "bytes": 116140,
+      "sha256": "BBD869C62E1187BAFAE3E5CE45DB2869CC377E9DFDBAEBD081B44DC0820E644C"
     },
     {
       "column": 23,
@@ -1831,8 +1833,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c23_r09.webp",
-      "bytes": 10192,
-      "sha256": "15D3D8BD2481682CA1518CE8524A8D8C611FEB9C7050051EF8EADA5048AA0987"
+      "bytes": 96494,
+      "sha256": "6D0690082D054A3B3455EC5213BE673141C7489DC388916D401CBB0682A465F0"
     },
     {
       "column": 24,
@@ -1842,8 +1844,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c24_r09.webp",
-      "bytes": 10318,
-      "sha256": "D2B51EE57491A191BC75526C31011094EE8A3080BC06E499B7BC8F05BC259507"
+      "bytes": 77566,
+      "sha256": "4306D0DA9EB25348E95E448D4B6B3D56C3374D73379A00DFAF517CCCD3CEBD75"
     },
     {
       "column": 25,
@@ -1853,8 +1855,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c25_r09.webp",
-      "bytes": 9354,
-      "sha256": "51C0EC6A6DEC51BEFCDB582A8CA262463F74B66B1419B899AA25A2F7C9BDA2CB"
+      "bytes": 72154,
+      "sha256": "7BD50927DEAD373CB9DF04DC131550FA9C3F2A4B9515A700EDFA3375BADA3F73"
     },
     {
       "column": 26,
@@ -1864,8 +1866,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c26_r09.webp",
-      "bytes": 9484,
-      "sha256": "F754216CD1835F1A0D60BBF4D4F4803413E8DCE66D50633CE7E4F95C08122C72"
+      "bytes": 61578,
+      "sha256": "E7A0CA1C897D281738763DE1A9B346770B900DFC23605EA4E61DEA5D56524202"
     },
     {
       "column": 27,
@@ -1875,8 +1877,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c27_r09.webp",
-      "bytes": 8650,
-      "sha256": "7557816793CC600842B941D33998295AD1037CC104F6860D48122FEFD8C28BF9"
+      "bytes": 55762,
+      "sha256": "7EA670873AB59EE167ADBD48390C65DF58CAF243F091B8657FE0F699E6D17522"
     },
     {
       "column": 4,
@@ -1886,8 +1888,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c04_r10.webp",
-      "bytes": 5780,
-      "sha256": "F015EB720DBC63B2D70C5969A79A50368B65729B3831E046CF1E57518A065534"
+      "bytes": 38982,
+      "sha256": "0C961C7E366839345374C32123A73966F5E9E8C5202145AEE23CAD0D14103DB0"
     },
     {
       "column": 5,
@@ -1897,8 +1899,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c05_r10.webp",
-      "bytes": 9762,
-      "sha256": "D9379F90F7643D7BC8FFE4D8C8D3A490B991FF83AD9A4A3F593494F6A408B5A4"
+      "bytes": 93102,
+      "sha256": "C0C9164E2BE21B0447791E4031F22F209F2D9A8F708F0F63A2C0CA39C8A63AF3"
     },
     {
       "column": 6,
@@ -1908,8 +1910,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c06_r10.webp",
-      "bytes": 9696,
-      "sha256": "9EA1E84137EB5277714897DC7884C56F408A2247E5970B58258A48C41BFAE0D8"
+      "bytes": 96518,
+      "sha256": "9674BE439D3FC4A9984274176501649331A5055A90211A6CC165DCADB8E55542"
     },
     {
       "column": 7,
@@ -1919,8 +1921,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c07_r10.webp",
-      "bytes": 11238,
-      "sha256": "73F31634E5FDE4B32943750AC0EF6BD70DE024729DB60EFA1BB6723FCD930B18"
+      "bytes": 91138,
+      "sha256": "7E30946E087B1C36D4A7B9334003DA9606C826753B198EA7046627083C03E28E"
     },
     {
       "column": 8,
@@ -1930,8 +1932,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c08_r10.webp",
-      "bytes": 9980,
-      "sha256": "264C310BE3576348B0A25F08038B25EFF8517BD86CBA87F3D1E64D5C2A0D2A97"
+      "bytes": 88862,
+      "sha256": "9FE687C552F262B7AAD75F480820C6E9C092E18962FB87B8E27C02072029E800"
     },
     {
       "column": 9,
@@ -1941,8 +1943,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c09_r10.webp",
-      "bytes": 10008,
-      "sha256": "2269F8DFD0B3AB02CEEDE39158C11E6E74CD0D5F9413F2D9A74A73465A3C64C4"
+      "bytes": 85672,
+      "sha256": "BA7453B92873960F3921020FD27FD3ACFC212A02CEBC29FBF9325B11BB034559"
     },
     {
       "column": 10,
@@ -1952,8 +1954,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c10_r10.webp",
-      "bytes": 9632,
-      "sha256": "84D6C214E098B23934B6571D9BCFFEE0F23E3FB2A3523939303AB3231D787CC6"
+      "bytes": 84488,
+      "sha256": "3FE971B5890E1B3106C6581AEE2DFA7DD196027F5337D406DE5696972538A1DA"
     },
     {
       "column": 11,
@@ -1963,8 +1965,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c11_r10.webp",
-      "bytes": 8690,
-      "sha256": "0F79E6567FFA7EEC6CE69A0E4CB48574C9E3A0EB3CEA6EC2778E7A7FA9013F5B"
+      "bytes": 79272,
+      "sha256": "D0F8AD4C47A2B89B24D4A1FE6A8255AB040CBED3EB9A61263AD41D5BB31B412B"
     },
     {
       "column": 12,
@@ -1974,8 +1976,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c12_r10.webp",
-      "bytes": 8628,
-      "sha256": "2AE006E1FA277ED24492B074F87DDF293F8413B1F39632291A21DE0F686D711A"
+      "bytes": 93548,
+      "sha256": "A20306425581C82A4E3D220506D7232DE5CFCCE4036D1791F3FA277152B16190"
     },
     {
       "column": 13,
@@ -1985,8 +1987,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c13_r10.webp",
-      "bytes": 7646,
-      "sha256": "7985D87916751FCF80D95B546EDDA71F15353D547C3E5B453AFA9C2F3CC8D93B"
+      "bytes": 82620,
+      "sha256": "BEB37AD742D4B88C332F26979E6F12D4783F8079CDA2C972648329D679AEADF0"
     },
     {
       "column": 14,
@@ -1996,8 +1998,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c14_r10.webp",
-      "bytes": 4744,
-      "sha256": "C65B6DCC2F03E0A38E969BF4193AED240BFA686E95F4089886A3EA315E801C3E"
+      "bytes": 63882,
+      "sha256": "EFC070E567485733E9B0BA29DD455B63D2C801BD7E2D2F7B1972B4F8BEF5D77D"
     },
     {
       "column": 15,
@@ -2007,8 +2009,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c15_r10.webp",
-      "bytes": 5216,
-      "sha256": "E0CA961417860C88D75DB85CF4F434CE6E23BE1E3F441CEF8832BC022C6F30EB"
+      "bytes": 63354,
+      "sha256": "F2A7640521FB5523B3CFD167FFDE7BA42E19404B9DB52C946221ACA9E1C758E6"
     },
     {
       "column": 16,
@@ -2018,8 +2020,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c16_r10.webp",
-      "bytes": 7432,
-      "sha256": "D39C6A6C224D524948C605AAD556BF2244DD1683A976BEE89D85EB268C23DA79"
+      "bytes": 86884,
+      "sha256": "EA878B5BCB14E2572D06581DAB44D5E3AC4EDE442124A3B2A842376AA02B58E7"
     },
     {
       "column": 17,
@@ -2029,8 +2031,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c17_r10.webp",
-      "bytes": 8520,
-      "sha256": "A05A8ED3914D9F3B8AB1E624F34AF9B4B23A78113361969AF96A1BCAF81648C4"
+      "bytes": 95006,
+      "sha256": "59E693067CA397957F249161D842D214630AD086D1BD108F9A2C39FCA5B3DC9C"
     },
     {
       "column": 18,
@@ -2040,8 +2042,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c18_r10.webp",
-      "bytes": 7388,
-      "sha256": "E64774DF906DC59356B90F8B24FC71600ACD9B5FFA625EF1F6E91139C5499F79"
+      "bytes": 68464,
+      "sha256": "0A6AC5E455EF14ED318973C27995D47AD2FCD0FC838626725BC91619C0FAF49B"
     },
     {
       "column": 19,
@@ -2051,8 +2053,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c19_r10.webp",
-      "bytes": 8490,
-      "sha256": "087320269E076B3DB699E43FAA7B07E88875F3E541404E73D3937D59F00472F8"
+      "bytes": 89360,
+      "sha256": "A1CE7A5FFC23454EC6EC30DAF7665F9A5C8CAC167C5CC268E05E49A661966FA8"
     },
     {
       "column": 20,
@@ -2062,8 +2064,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c20_r10.webp",
-      "bytes": 10186,
-      "sha256": "7B729CF6BD57614F58920DBDA2AED6015DFFB94FB6842512A503D45C0641AA60"
+      "bytes": 94656,
+      "sha256": "F8E08EC3F928C2806EA685B1C1B0EB939D871DEB3E37E15C28091222FD2177F2"
     },
     {
       "column": 21,
@@ -2073,8 +2075,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c21_r10.webp",
-      "bytes": 10858,
-      "sha256": "F5905F902D5617AB1E6032481495EE6AA141608197E7A3B5F54EF9BD3637689B"
+      "bytes": 107418,
+      "sha256": "3E2388EA47D8ED5F9CDD0540B0FBD0E03BE7129FEDFB75F4B86C99B53814F3A5"
     },
     {
       "column": 22,
@@ -2084,8 +2086,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c22_r10.webp",
-      "bytes": 9732,
-      "sha256": "A4197E91ECE3F218F536A01E28D5142FACE24B2263D179BBDA2E8DDA6D5B04AF"
+      "bytes": 112736,
+      "sha256": "13A3BBDF1AB5D3E55F547D50BF7F58D14D968F2BA1EAE91E2D2A389366031078"
     },
     {
       "column": 23,
@@ -2095,8 +2097,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c23_r10.webp",
-      "bytes": 9786,
-      "sha256": "ACC3AB78AE167792D49AD0AB76E5D562A3749C307293BE667A6E4C0C295B8343"
+      "bytes": 106712,
+      "sha256": "A0FA8B67D429FED151647FA49342487C9BAA030B52888E51DB3F98FBC12934F0"
     },
     {
       "column": 24,
@@ -2106,8 +2108,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c24_r10.webp",
-      "bytes": 9594,
-      "sha256": "BFCC64B2EC86380C416B0C0730B225CE61D735D66200F8D952E4938BF622CA73"
+      "bytes": 93228,
+      "sha256": "EF958F4503E102702472763AEA0D43427980A27D4673477389854D3692A30ACD"
     },
     {
       "column": 25,
@@ -2117,8 +2119,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c25_r10.webp",
-      "bytes": 10374,
-      "sha256": "31159BB24FF56338FF8D6D689B5F6C190A1E2E7BC06FBBC0154708598D230622"
+      "bytes": 84242,
+      "sha256": "8413EE3329DF144CB2194FA9569BEAD4E5757D2E2491C92474CE3C5EFE3A663F"
     },
     {
       "column": 26,
@@ -2128,8 +2130,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c26_r10.webp",
-      "bytes": 10566,
-      "sha256": "E3C5CB2CB14AB76132D32CA00E63A844793781BC67562AA1516D8A274626B434"
+      "bytes": 69568,
+      "sha256": "BEC7A0469C14192AC83FF44BE43069393B9985429954BB22E232D9DD5C86FFD3"
     },
     {
       "column": 27,
@@ -2139,8 +2141,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c27_r10.webp",
-      "bytes": 9530,
-      "sha256": "620592B64513D805E77265BA8E7082AFF2ED5BD13B29545B164EB54193348AFE"
+      "bytes": 66010,
+      "sha256": "57B23C3FD5FABC12A284F0CF8CB3BBA66E483A7DE759FE5E083284342B46EA71"
     },
     {
       "column": 28,
@@ -2150,8 +2152,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c28_r10.webp",
-      "bytes": 1896,
-      "sha256": "1FDD52E509E35019734BCAD1A74818DC67AA9D857E362B2418C663B7EDB4E9B2"
+      "bytes": 7320,
+      "sha256": "E83539A5309FE5C092BD6BCAC8D1DDAAE12464D983A02626536C572C1F75693D"
     },
     {
       "column": 4,
@@ -2161,8 +2163,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c04_r11.webp",
-      "bytes": 1794,
-      "sha256": "6BCB41A37B82A017F87A2CD53DD9DD026F55CAB903F1FEB98F9AB6984E34196D"
+      "bytes": 7638,
+      "sha256": "F2B4C3222FB5CD31410DB589165DE5230770A6F31760AC719171F1E7A230485A"
     },
     {
       "column": 5,
@@ -2172,8 +2174,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c05_r11.webp",
-      "bytes": 12180,
-      "sha256": "7C981E269C1F97513106C9CB46D0F8BD78613A38AF11BABF38FDB8F2BD71B92C"
+      "bytes": 101424,
+      "sha256": "C24095D8CE6C9CF0F0CAB08568D1107851002298EFEEE331E6C674E5665C3314"
     },
     {
       "column": 6,
@@ -2183,8 +2185,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c06_r11.webp",
-      "bytes": 12334,
-      "sha256": "16B2041EDCEE44782EAC516AECAA9D00A3EAEFA24A405045B409D53DF553F4FA"
+      "bytes": 93668,
+      "sha256": "60B9EFD15676E3A04AEF0DE6A4F9B3305391EF7970FA6285D412784D6B085A29"
     },
     {
       "column": 7,
@@ -2194,8 +2196,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c07_r11.webp",
-      "bytes": 11124,
-      "sha256": "984CAD094F31D4B0EFF610072A127B0225E1140CBA670C99B112B5104C801650"
+      "bytes": 90954,
+      "sha256": "6F74ADB9DD240A9C61CE326A7B3ECE638B8A406D3D0F7B0EB3BC4184AA5FB8D8"
     },
     {
       "column": 8,
@@ -2205,8 +2207,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c08_r11.webp",
-      "bytes": 10546,
-      "sha256": "10021D4E8107A1FF1F388D3B3C86BCB65C4006AF4D93A13282734ED9377BEF83"
+      "bytes": 84224,
+      "sha256": "989489C8277BDDEFD3883CC3D3A5909193C09B987EB00E2D70FB328BD7EEC909"
     },
     {
       "column": 9,
@@ -2216,8 +2218,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c09_r11.webp",
-      "bytes": 10070,
-      "sha256": "050C67099BC9CB9A89AF5F0594F1C0F37353880CFD4B799F4136A3CAF3712957"
+      "bytes": 89574,
+      "sha256": "8E288105E9A55A7B86B22180EF4E48393DF593387A533610ED6F62E99DA374A5"
     },
     {
       "column": 10,
@@ -2227,8 +2229,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c10_r11.webp",
-      "bytes": 10804,
-      "sha256": "DC43E4532BD10E6C45310F315943C3B906FB91319F112066F722E6C118C924C9"
+      "bytes": 95872,
+      "sha256": "777651D6BBD154AF2A43093BE122BFD8A2AAE99CCF4EB8681FD8ECD0B938110C"
     },
     {
       "column": 11,
@@ -2238,8 +2240,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c11_r11.webp",
-      "bytes": 6478,
-      "sha256": "A20F42FD13B62DDCE11B5063C841F46AF02FF75E4B23736978199CFABB3B04E2"
+      "bytes": 75430,
+      "sha256": "B7C1A73DE791E9CE5173A28CAECCDE8AE7CDA122851A95DA54B6DD747FB613F9"
     },
     {
       "column": 12,
@@ -2249,8 +2251,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c12_r11.webp",
-      "bytes": 5422,
-      "sha256": "A6951DFEC10B9AA077C2DD39D9E69FDA02FED137A54EE26F7B9BD031B39C4A4E"
+      "bytes": 78196,
+      "sha256": "54B6F20BF1CC8BCC1A3F9876E242D6619C34DB025833273873BBE3B124D2D9E1"
     },
     {
       "column": 13,
@@ -2260,8 +2262,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c13_r11.webp",
-      "bytes": 5138,
-      "sha256": "F39E51A1B62DEE05384B21388065D492DBA6561E865E54A83D7AE0991CD4C780"
+      "bytes": 71760,
+      "sha256": "F45D4172A2F4DC31E91639D250FAF4E0CAB0FDB0B4546E484770993EA369377E"
     },
     {
       "column": 14,
@@ -2271,8 +2273,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c14_r11.webp",
-      "bytes": 5072,
-      "sha256": "A015D57A6B049A3DCA02C4BDA1D31AF8D19FC4232B16F86A6A1487B9B6A0CA6B"
+      "bytes": 71000,
+      "sha256": "FE7851C51E33BA285310A3E09FEE8DCF99A6D4DCE903D6D2FA8B87FC20551BCD"
     },
     {
       "column": 15,
@@ -2282,8 +2284,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c15_r11.webp",
-      "bytes": 5294,
-      "sha256": "C3995F3435E5690ADE3E304C308253D2650D8E3F999813D9F512EF467961803E"
+      "bytes": 56974,
+      "sha256": "D41A71D04F5BB7B6593043FBF998D7B440FA92047D205B747E7AF851022B78A2"
     },
     {
       "column": 16,
@@ -2293,8 +2295,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c16_r11.webp",
-      "bytes": 6940,
-      "sha256": "C9E8902335673192E1756157E8FC2729407312659C66CDDA878810C72BF744F8"
+      "bytes": 71136,
+      "sha256": "3F0DEFD8C06B11B166D6C5355E359B71FE12B50F2A0EB94D03AE60563B401086"
     },
     {
       "column": 17,
@@ -2304,8 +2306,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c17_r11.webp",
-      "bytes": 8812,
-      "sha256": "31C5C505EE504053F808DAE12D2BD1A2179A982E9AFBA3B61ABAB252B75B4E84"
+      "bytes": 92786,
+      "sha256": "994FE960079B06E2935D8C6213C1D9A04CCDAD910278A0A3E8902F82E1CE0E7B"
     },
     {
       "column": 18,
@@ -2315,8 +2317,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c18_r11.webp",
-      "bytes": 9596,
-      "sha256": "22FCF688D606943DC0E6DD78CA6CBCE835614FA9642529FA4F75E3DFA0910AF0"
+      "bytes": 77882,
+      "sha256": "96F6140C011A62897D131AE3B7B2BA0436E6C3593813675D3D2E17CCBFF1D461"
     },
     {
       "column": 19,
@@ -2326,8 +2328,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c19_r11.webp",
-      "bytes": 7862,
-      "sha256": "F5C8001ACEDCBD6EC7327081C3793022CBDE2487FF8311E2E70A7C5B775831CF"
+      "bytes": 86788,
+      "sha256": "A9FEB12895A6C11E07C03825E7BE78A6E0DF924D4355BC8BED27D3CCF8125CB5"
     },
     {
       "column": 20,
@@ -2337,8 +2339,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c20_r11.webp",
-      "bytes": 6982,
-      "sha256": "DF33B5327AC873831250AD443671347DC1B745A8C526CA171F55CA69DC11C1F2"
+      "bytes": 86560,
+      "sha256": "6E96989628650E181FA5E83031749278718A5BCA5FCF9D6FDAF1AE332D5524A8"
     },
     {
       "column": 21,
@@ -2348,8 +2350,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c21_r11.webp",
-      "bytes": 9822,
-      "sha256": "773F9432517B9316F5E79323108B781661B05651C9C1D2678E522D12A8632648"
+      "bytes": 103514,
+      "sha256": "47D7C130F6A752C07FDA4CF0D488ED47C4054414E712BF70F1CB752D4CF1D8F3"
     },
     {
       "column": 22,
@@ -2359,8 +2361,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c22_r11.webp",
-      "bytes": 9200,
-      "sha256": "C32B50D83AB7FCC7519076AA4B70A6A3190AD4295B06072BE740103A4E4730DF"
+      "bytes": 102618,
+      "sha256": "34A02A6C8F042C8C58728DED101FFD72A681BBF33D43FD719098E52F4F8EF039"
     },
     {
       "column": 23,
@@ -2370,8 +2372,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c23_r11.webp",
-      "bytes": 12262,
-      "sha256": "FAC45D7CD54ABFE97474E2D9B96EA7F8B69781209E18B8FD4D5918EF3CB0F0AB"
+      "bytes": 105644,
+      "sha256": "CF8B49B3ADC0C0FEB0367D80349EC266FE09381C1A8884EEA9F11C34E457CC75"
     },
     {
       "column": 24,
@@ -2381,8 +2383,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c24_r11.webp",
-      "bytes": 10098,
-      "sha256": "1DD42A11F235DECFF08CBCA886C339E3AE0CF046BAD9C97B34510A8192ACB044"
+      "bytes": 94772,
+      "sha256": "7715C89BB95F24032C368C353197DCDDA9E2D74EBED19A6B322206336EF171D8"
     },
     {
       "column": 25,
@@ -2392,8 +2394,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c25_r11.webp",
-      "bytes": 11384,
-      "sha256": "E3F3B4939A872E3236060375D38D0669E939DA268A3131C6A3B2C6A1435B7110"
+      "bytes": 80732,
+      "sha256": "A4510199C6C427A70C0798CB6B60562BE4B834E9F79178C158E182383FF3B2A5"
     },
     {
       "column": 26,
@@ -2403,8 +2405,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c26_r11.webp",
-      "bytes": 11060,
-      "sha256": "3067A17C9AB0767C7B6F1880269D85D30B483D01F9781D66F7205FC0B06099EB"
+      "bytes": 67810,
+      "sha256": "E34CDCA0BBEA37DACF25B1C964195A4A7E9086B4DDB145978E881A4BEEA4C1C5"
     },
     {
       "column": 27,
@@ -2414,8 +2416,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c27_r11.webp",
-      "bytes": 8598,
-      "sha256": "2A310D68A0F40CF25A4F492FBBE5EC65F6840DAF752F31B74AC7D9385112C284"
+      "bytes": 49982,
+      "sha256": "F3915DC2102B4C45AA295A1835C17D8E59E7916DE863CED8B3A8ACBECB95B58A"
     },
     {
       "column": 28,
@@ -2425,8 +2427,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c28_r11.webp",
-      "bytes": 1362,
-      "sha256": "FD1556AF1F53A0DAE513335E8367F7D4A0BCDC4C50E1536058A359CCE7E72405"
+      "bytes": 4580,
+      "sha256": "21A253C1AD73A93B5BFCF0111CE2BD4448C1B1DB5002AB3CC90FB0BDD00DEEA9"
     },
     {
       "column": 5,
@@ -2436,8 +2438,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c05_r12.webp",
-      "bytes": 9436,
-      "sha256": "7335FE6E14640C156A5B3F70B526F8BC30D6623CA8F8531F93ABB1DC1E08E667"
+      "bytes": 70020,
+      "sha256": "1AE457291899EC13078A981AB98A2EA69D79F93C9E933FB7B0465C3DD6E76448"
     },
     {
       "column": 6,
@@ -2447,8 +2449,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c06_r12.webp",
-      "bytes": 9812,
-      "sha256": "E08F1853BC5AA71C0D08E86268A59F63447B1B4F14FDF6971B13344C0B706D9B"
+      "bytes": 104968,
+      "sha256": "B545D5B0459C4622817C076A3A26C701793D4FF0512CA93622906C1BDF276D38"
     },
     {
       "column": 7,
@@ -2458,8 +2460,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c07_r12.webp",
-      "bytes": 13294,
-      "sha256": "E552833125CE0D6A3C5C2F8C53C256A44F37ADD3CD215AAFB6247C67EE56EC82"
+      "bytes": 101454,
+      "sha256": "7E90B54871040EE96A3968739BF774F08204EDD3682B3663278135CE5FDDFC99"
     },
     {
       "column": 8,
@@ -2469,8 +2471,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c08_r12.webp",
-      "bytes": 11304,
-      "sha256": "972B8D12A67C378996780D5BD6DE749BFC0A1F4240833B46CF6947679E17BCCB"
+      "bytes": 94604,
+      "sha256": "1101FFEA96A4B3BF1EEA42797045C92B1D1E1E2EF3762FE1A2A0A59EB6FD5531"
     },
     {
       "column": 9,
@@ -2480,8 +2482,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c09_r12.webp",
-      "bytes": 9392,
-      "sha256": "A79C9AC328388F0F16BD752921FE6A7BEE828D81EDF370153BFB112DD9AC91F7"
+      "bytes": 86670,
+      "sha256": "EDCC9BE154A12EBCAC53F8A065F65795311153C4EECFEAA96A6204A8083AC573"
     },
     {
       "column": 10,
@@ -2491,8 +2493,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c10_r12.webp",
-      "bytes": 7652,
-      "sha256": "1D99A50E20A303C07C9D09BBEB4B162A1CB3C63E8AD84C43C35840C3D32CCEF4"
+      "bytes": 85626,
+      "sha256": "2AFBA5FF39D998665257E4CB4551CD5CAFEA8E4235850BDDCED77FAB139FC4FA"
     },
     {
       "column": 11,
@@ -2502,8 +2504,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c11_r12.webp",
-      "bytes": 5832,
-      "sha256": "8451A5C4709B6CE9C1391949C6465D0C140499BB4C49C65A8F19F1E80D8A1EAF"
+      "bytes": 68218,
+      "sha256": "A89CC3F76304421B8950CA5BFBC990047EE3E85288E68F180EA67659209B1E01"
     },
     {
       "column": 12,
@@ -2513,8 +2515,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c12_r12.webp",
-      "bytes": 4830,
-      "sha256": "B8819A655316AFF09EDA210629D1056AFF97CA3D65E88F66BAF15524C91D5058"
+      "bytes": 77030,
+      "sha256": "5920DC9E9387000F1FA5E844A24F87BB25FC608D91C1333DC36F73FDB9072E5B"
     },
     {
       "column": 13,
@@ -2524,8 +2526,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c13_r12.webp",
-      "bytes": 4656,
-      "sha256": "B8650095772943DEAE1F2F83B60742407BD598F9DBB688C9D373DB45E1FDC0B2"
+      "bytes": 59290,
+      "sha256": "06B072828555E21BF40D40B75DCECF1F90A220C24DC9EEEA5517FD4D1F69D2D0"
     },
     {
       "column": 14,
@@ -2535,8 +2537,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c14_r12.webp",
-      "bytes": 4612,
-      "sha256": "8E155D5D145472E52DD3D2D9D8874D00F9C6732B07C7B846FE886743A318BC02"
+      "bytes": 54316,
+      "sha256": "B06B82E6F20AE24BEE2FEF49E866B30AF4863C5B025B634493976F23A2D1B770"
     },
     {
       "column": 15,
@@ -2546,8 +2548,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c15_r12.webp",
-      "bytes": 6362,
-      "sha256": "C2A833F0CB52405388D8CEA1143F6412BF266C73523582E82CC53A76666D3D9C"
+      "bytes": 84868,
+      "sha256": "C74A0595F8E6E48C2E7779A65535F8D189E4CFD4E3FADE66EEBC0F6414B28F4C"
     },
     {
       "column": 16,
@@ -2557,8 +2559,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c16_r12.webp",
-      "bytes": 6240,
-      "sha256": "659ED5B0B144B1E9C39179C21E0888CBB9AF04E55F316EDAB6A6B6AA409D1185"
+      "bytes": 83564,
+      "sha256": "C1DD1A7A2691B8C227E33CD7236EC601907D74A3806C5FBB0A9A35E35ADD7760"
     },
     {
       "column": 17,
@@ -2568,8 +2570,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c17_r12.webp",
-      "bytes": 10776,
-      "sha256": "47ECAE0F39DAF9F0DFDFFC16C358AF675E4D6C4821E3008CFF67C9F6213CBE63"
+      "bytes": 84820,
+      "sha256": "6C4431EAE1CF9C52A99CE1C5BAF70CBA6FAB97B131463058BB32F4DBE6AD4588"
     },
     {
       "column": 18,
@@ -2579,8 +2581,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c18_r12.webp",
-      "bytes": 10068,
-      "sha256": "9DC925164FA19B8AAB2B083764D0156706DCFB3412A8571FDF8C03E6916D7733"
+      "bytes": 80104,
+      "sha256": "B4F4EED420524194719F103AA9939F14DA44E372755662E2047BF4173D921868"
     },
     {
       "column": 19,
@@ -2590,8 +2592,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c19_r12.webp",
-      "bytes": 9538,
-      "sha256": "2927ED80FD9F9768686E57C4FCF3E11933B4D2693E0E9767415DAB18DDBF15DA"
+      "bytes": 91614,
+      "sha256": "7F52221ED0D7BCBEFBEA7D34A1C4C36E4AF3A8995812CF9D5F7D8B609779ED90"
     },
     {
       "column": 20,
@@ -2601,8 +2603,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c20_r12.webp",
-      "bytes": 6410,
-      "sha256": "9270196DD91E78994092B8029736FC2E189C65743512B70C626F0B3FF2FB905B"
+      "bytes": 77858,
+      "sha256": "064B8FE2BE11F22F8D8198B1556B6A214225986998F8C88709F0BAB807A7A71C"
     },
     {
       "column": 21,
@@ -2612,8 +2614,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c21_r12.webp",
-      "bytes": 7798,
-      "sha256": "6C56C1FD2D91C1E6F8796FBB57D405B6E79E7CF0A64590A13C9966987C29180E"
+      "bytes": 93272,
+      "sha256": "D8BDAF5CD7DF5FA78F3A5F05A31D6F61DC8147ECC70AA18F7B38C6076CEA59F1"
     },
     {
       "column": 22,
@@ -2623,8 +2625,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c22_r12.webp",
-      "bytes": 10314,
-      "sha256": "79A61ADDDBAEA0E145EDC2FFF0CDA49D8FE1C87201586258D0465638A02EAA7C"
+      "bytes": 101328,
+      "sha256": "0B56E0495E57A29D18151985DCB150389D41DF4377FF4FCAEF5DF92EAAB41B5D"
     },
     {
       "column": 23,
@@ -2634,8 +2636,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c23_r12.webp",
-      "bytes": 8032,
-      "sha256": "86E21F1230F07D85DD081814808649C176A7B8A7A6B21E36A865226A857D3777"
+      "bytes": 85700,
+      "sha256": "4EAD6FB5ADD03935AEC115EAE2ACA4474AF2C6A3D30A776395064729A29AAD0A"
     },
     {
       "column": 24,
@@ -2645,8 +2647,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c24_r12.webp",
-      "bytes": 9754,
-      "sha256": "CF684AD1087906601F802DF4C79D947DB6468C4D286DB1A83EB2146C6E4F244F"
+      "bytes": 84254,
+      "sha256": "70ADA3D32A1ED045A98B8CFBBB7467B2DE6EBD99F8650A7764E327B448F4EA82"
     },
     {
       "column": 25,
@@ -2656,8 +2658,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c25_r12.webp",
-      "bytes": 10034,
-      "sha256": "34A0893490ED14271BD0852BB72C240D3E8E03672799CC96E8E90A9F098606EF"
+      "bytes": 61380,
+      "sha256": "8CF745C1980AE4ABD270427E90650289E353B7B6EB2F6E65C9F2EDBDB29BFF7A"
     },
     {
       "column": 26,
@@ -2667,8 +2669,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c26_r12.webp",
-      "bytes": 10390,
-      "sha256": "88DC07568D4EB09D153568EC5F42D8DDF085E92BA87E8EDB44FA039FA306B6CA"
+      "bytes": 63712,
+      "sha256": "291E541C50F10ECAA774D34DCF6FA78F081B742F35F66ACE0FA6FABA7FCE2227"
     },
     {
       "column": 27,
@@ -2678,8 +2680,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c27_r12.webp",
-      "bytes": 7724,
-      "sha256": "F364F55F9FA72E91326F68C604ADB08C70A57426659AF7626C255CD5D237451A"
+      "bytes": 41198,
+      "sha256": "8FFC514D2EB0BBAF727B018451D5579B393FBF560CE401B5781B953115E4D56A"
     },
     {
       "column": 5,
@@ -2689,8 +2691,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c05_r13.webp",
-      "bytes": 6572,
-      "sha256": "112517C6832CB1363BCDA19A04C7F14B508C76A480A7F56FAE54CDCCA62B5BDB"
+      "bytes": 35920,
+      "sha256": "05A32AE33AA22838C5AC3985A7043BC01692D52CC642FD3BFB898CD61E1AACFA"
     },
     {
       "column": 6,
@@ -2700,8 +2702,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c06_r13.webp",
-      "bytes": 10802,
-      "sha256": "A5D49D40CCEE8B331F305B9A4909EF66FFDCBD3B0E4C43A23D6FF263B8ABB535"
+      "bytes": 92750,
+      "sha256": "B46CEC40AE1F0F5C13181A87813D7B988E2702AA3395F61FA1DEA4A1B8A99C41"
     },
     {
       "column": 7,
@@ -2711,8 +2713,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c07_r13.webp",
-      "bytes": 12600,
-      "sha256": "0A16F84DA412E0D03E34C4B3FB843359902776B32952C1225379FE0FD9976A83"
+      "bytes": 98492,
+      "sha256": "4F7B12F4831BAC36B483760A4B6356598A667985323E74FE8C391609FC44F68F"
     },
     {
       "column": 8,
@@ -2722,8 +2724,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c08_r13.webp",
-      "bytes": 12210,
-      "sha256": "F71437E3A5C7FE32F3A9D3BC054EBD88EDBEA94AA5CF8F760C8C25720EB73D72"
+      "bytes": 95248,
+      "sha256": "2CD43F86B75E63DB1B4C3A4FBDD02E19896BA6D5F8E4BA75C70A8F067D3C088E"
     },
     {
       "column": 9,
@@ -2733,8 +2735,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c09_r13.webp",
-      "bytes": 10264,
-      "sha256": "D1FB0DED0A173EA6E46A1C0BBED9611AAD8A7105D1263EF8E4BF300DD93EDA67"
+      "bytes": 86248,
+      "sha256": "C7B9A4A9A4C4CBB695E2B89FA715B0D1650579B477F4291785F2923ABC6085B4"
     },
     {
       "column": 10,
@@ -2744,8 +2746,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c10_r13.webp",
-      "bytes": 6420,
-      "sha256": "07F04502CE9F7137FC3E40B115C4173D2D58D33A26E53F0A406AE5A7773FB30F"
+      "bytes": 66356,
+      "sha256": "AA4719AABD15322D9F7646887BE597679C782D8AD97F8A6897952C2AFD7E3432"
     },
     {
       "column": 11,
@@ -2755,8 +2757,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c11_r13.webp",
-      "bytes": 3776,
-      "sha256": "40064080C5F973B894D96CC4CA6B5C624CF4C524B78E6EE120E5BE3A10CDABFD"
+      "bytes": 27182,
+      "sha256": "E4E7B8EDE142B97BDBF1CCA1D6A7249C4DE877C4FA6268FDEC186CE66965AB55"
     },
     {
       "column": 12,
@@ -2766,8 +2768,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c12_r13.webp",
-      "bytes": 2980,
-      "sha256": "4B3DEA93AF322D831283FEDCB7C02E66D663A9CC25A6AFF69E24A183159BAB00"
+      "bytes": 15966,
+      "sha256": "A80B93D4599F5751429CC416696070AB85100B62D24D987BC7E435D1D7818EAC"
     },
     {
       "column": 13,
@@ -2777,8 +2779,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c13_r13.webp",
-      "bytes": 1428,
-      "sha256": "B9495F118C2C5D0FF9D20047740DF12A2B82B90ECAB463C24BBD20FA6E2C8B7A"
+      "bytes": 1580,
+      "sha256": "423A4023774367AC829A8407B242BB8B050CD08A01B5857AF137D8C055BED199"
     },
     {
       "column": 15,
@@ -2788,8 +2790,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c15_r13.webp",
-      "bytes": 2536,
-      "sha256": "5FC65DBB5E961424EF515A942DAF607EC1EBAD5CBBD37E8F5DCEFB44E6F44FBB"
+      "bytes": 8300,
+      "sha256": "F1C961074CBB851285B07F6888EA3F708F5BC3B1C7B27C066EC31E4D3C23D199"
     },
     {
       "column": 16,
@@ -2799,8 +2801,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c16_r13.webp",
-      "bytes": 7176,
-      "sha256": "EF44BFB3E9C69EC2C8C9A3D6215B65C21795EF392ED3237CA3E59702DD6075D0"
+      "bytes": 48778,
+      "sha256": "4F1B8B6D22A460C0F3237D72ACB57FCFE180B3FC79C7ABCB3F8A66AFC57A931D"
     },
     {
       "column": 17,
@@ -2810,8 +2812,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c17_r13.webp",
-      "bytes": 10388,
-      "sha256": "9BB65819962204F1047A6B30947F67C8EE0A80F8C0F4185FA76B06CFFE1B1D40"
+      "bytes": 92768,
+      "sha256": "0826F9BF0736AEA925A49D83DACF79C14BC07DF3C45DFC0581178630840F955A"
     },
     {
       "column": 18,
@@ -2821,8 +2823,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c18_r13.webp",
-      "bytes": 9964,
-      "sha256": "3A92600EF3856DD0BFBF035B05C496B10681A8B42E7DCABAF4CF59DEF260FBC7"
+      "bytes": 81102,
+      "sha256": "9B9BCC7964BCDC219D230A6C8F26F46FF1EE4035563E18767D3968F656334D53"
     },
     {
       "column": 19,
@@ -2832,8 +2834,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c19_r13.webp",
-      "bytes": 9310,
-      "sha256": "6E489AAC47F080C2895A06899A5F361CBCEE64805E48079A94742CECEBFC6659"
+      "bytes": 87218,
+      "sha256": "6807FD709530276CE06E82ACEE079F12FBBCA2114718C5125FE8587A57D70A17"
     },
     {
       "column": 20,
@@ -2843,8 +2845,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c20_r13.webp",
-      "bytes": 7760,
-      "sha256": "CED5354D9A9C5DD5C328EE5D161BE2E39F9A52A85AE2D65E23A29FE6F88FEB6F"
+      "bytes": 85092,
+      "sha256": "F828F854F603891DC00A82D81FFFA3362306EEA508DE27CC8D25249F74CF041C"
     },
     {
       "column": 21,
@@ -2854,8 +2856,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c21_r13.webp",
-      "bytes": 10246,
-      "sha256": "B93FF08A83E08D1C5FCE251B0FC5FC48F271A0455D3568648A886CD146789941"
+      "bytes": 103294,
+      "sha256": "24CB02800D66B0628F2601D258A70C2DA2E7D538300041E05DE8E643C1028540"
     },
     {
       "column": 22,
@@ -2865,8 +2867,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c22_r13.webp",
-      "bytes": 9368,
-      "sha256": "D86E7DC6858BEB24CF559A52EF442F4C34BC72B7C2B21B5E76020D8FEC8E12DC"
+      "bytes": 88464,
+      "sha256": "EDCA6D3D1FDF033D82F7A52868D4DA21DAB518C1A03EA8D423B0A72174ACBAD8"
     },
     {
       "column": 23,
@@ -2876,8 +2878,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c23_r13.webp",
-      "bytes": 10514,
-      "sha256": "04AEC1501C9C2CC7D1286AE6E67070E735199DC5E90414E47A2B90DB99794F5F"
+      "bytes": 71392,
+      "sha256": "C0380514DF38BF072A2FCB73F60666863E6DDCD55171DC52D3D6F4D290F86670"
     },
     {
       "column": 24,
@@ -2887,8 +2889,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c24_r13.webp",
-      "bytes": 10576,
-      "sha256": "CB5764B60326E5DE2AF953E1E396673A726DE738B646562836DAAD1AD88871BA"
+      "bytes": 73138,
+      "sha256": "36BDB9F23A88BAF2293144D54A01BDA2A208950E7D2B82505DCA685E4E8C7761"
     },
     {
       "column": 25,
@@ -2898,8 +2900,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c25_r13.webp",
-      "bytes": 11676,
-      "sha256": "9ADC7B6961AF63C061922E34BB6D598EDC960C53B9A61DD816AD5A6482F577C2"
+      "bytes": 63928,
+      "sha256": "E70D3441EC242BFA14FA7B382C7A8753B3BD0A048649D23C7BC46DB1FB16674A"
     },
     {
       "column": 26,
@@ -2909,8 +2911,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c26_r13.webp",
-      "bytes": 8624,
-      "sha256": "24B6B5A9F4E061DDA389F1C606DEFC06BAA112244E619FF93F11E5385D1C737F"
+      "bytes": 53788,
+      "sha256": "FFC9CF1CDDFA246086E3F5A04CBE5D99283E97B8B33C2BC64E7BE1194AE7644F"
     },
     {
       "column": 27,
@@ -2920,8 +2922,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c27_r13.webp",
-      "bytes": 3794,
-      "sha256": "102DEFA38AFCDA21C18F0547ACE902358CE76B2E8AF424CBCD1177C4DDFFE630"
+      "bytes": 15470,
+      "sha256": "FBB48168E2427124B20B14DB356BCDD2C00225C1C1521AAB2DCBC523D6581571"
     },
     {
       "column": 5,
@@ -2931,8 +2933,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c05_r14.webp",
-      "bytes": 6844,
-      "sha256": "5749EBCEA25AF9A6CAD0416601B806740045A19CFDF6A392846D28518D39DAAE"
+      "bytes": 29042,
+      "sha256": "49C6E8C315EB41B506410DA31D4BBD9D9CDCA8699CE8BE99EE2B077D029405BD"
     },
     {
       "column": 6,
@@ -2942,8 +2944,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c06_r14.webp",
-      "bytes": 9802,
-      "sha256": "304B0D162FFC16D38E3E864919FA54F44B5A838CD445CBADB269D7643B0DD540"
+      "bytes": 62870,
+      "sha256": "D285866DF9C0CCBFFFE83D1FFBA8AA487187F9BBBF3BAA90125B1C27A7F2D0B8"
     },
     {
       "column": 7,
@@ -2953,8 +2955,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c07_r14.webp",
-      "bytes": 7176,
-      "sha256": "31EC02AE4840E43756F83049F2135F14BB77A541C711D4A8141395549505D2A2"
+      "bytes": 42510,
+      "sha256": "4E119C464E5C2D48CEAB896207CB3480C087DD161575581CB26525E1F5DFFE10"
     },
     {
       "column": 8,
@@ -2964,8 +2966,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c08_r14.webp",
-      "bytes": 3406,
-      "sha256": "04134A230D00A6D9BDED6B96B05D6A15B2D92F36EE25E8B3D6F6BFDCCDF6EF6C"
+      "bytes": 16346,
+      "sha256": "2441A72781C57196D9B5144DCF99B9D005206FDBBD04576272856D6638161F83"
     },
     {
       "column": 9,
@@ -2975,8 +2977,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c09_r14.webp",
-      "bytes": 3974,
-      "sha256": "402E38391D1A258ECAF37394503DA024DD6A92476860CFC6BF2B797B62BC99B4"
+      "bytes": 21344,
+      "sha256": "6B1153DBDBC3589DE4915B952DDF5FAFEE00C379C05979425C7834DD010945C4"
     },
     {
       "column": 10,
@@ -2986,8 +2988,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c10_r14.webp",
-      "bytes": 2006,
-      "sha256": "B00D6FCD73323006B746F88C58453A9AB104325F830E4E7F00269EFE8984C8DD"
+      "bytes": 7422,
+      "sha256": "DE62E2A9BF53E192BDBB8FFD4823D41F3AB784985B0A3B52764F3879DB6B0D6B"
     },
     {
       "column": 16,
@@ -2997,8 +2999,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c16_r14.webp",
-      "bytes": 1382,
-      "sha256": "2B84E8BF8F26EB2649034570A7282D505CDEDD24152F8D14201A5BEAAA0137EB"
+      "bytes": 2824,
+      "sha256": "F63028E9AB840555CCAB971A042B10EA8A06A234EFF39EB294B888C025B371A4"
     },
     {
       "column": 17,
@@ -3008,8 +3010,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c17_r14.webp",
-      "bytes": 7840,
-      "sha256": "FF6DE0CCC77C3D743D9A7B733030209E922787C114CDC3B0B9EC7155495FD072"
+      "bytes": 46984,
+      "sha256": "83D2F71D4896B7C7018ECE79BBB4E3FC80A5A1EB366BA63E995D26F3267EA6A2"
     },
     {
       "column": 18,
@@ -3019,8 +3021,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c18_r14.webp",
-      "bytes": 7190,
-      "sha256": "54DFEEBCA66CCAF79932698B7B4DE05B0D125522DC00F7E67BD3ED5A6FC35E3C"
+      "bytes": 36450,
+      "sha256": "5DFDA89303A4A93E9CD7E2477ACC6DDD5F01841764A19CE49100294211C0EFA0"
     },
     {
       "column": 19,
@@ -3030,8 +3032,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c19_r14.webp",
-      "bytes": 9660,
-      "sha256": "E81FD2331A800A2375E1C34CE243A5F98982DAD46463A3B676CA2C07B8DD9AD0"
+      "bytes": 88280,
+      "sha256": "AF0986FC31CB3E902E9E737772BF71DBA6674B015D76235B139EA0835B184490"
     },
     {
       "column": 20,
@@ -3041,8 +3043,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c20_r14.webp",
-      "bytes": 10258,
-      "sha256": "D8DCBDC7C66CDD7C0C5A9E7DEE75A822AFFCB9598D610F8736B8C65EF22DDD64"
+      "bytes": 100642,
+      "sha256": "B67C93217A2D454CA78FCBEF3B38532EEBA93889AC408ABCDBF1F5AE0FA035EA"
     },
     {
       "column": 21,
@@ -3052,8 +3054,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c21_r14.webp",
-      "bytes": 11850,
-      "sha256": "D98DDF4A7202E7712D987FDF8B5E4577DD02FDE4CBD256040A49EF68232321A7"
+      "bytes": 102598,
+      "sha256": "37A832AEC987AC17E5D19E088DDE9A8B448AE6A64C591BAC6EB873F5F2819F81"
     },
     {
       "column": 22,
@@ -3063,8 +3065,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c22_r14.webp",
-      "bytes": 10352,
-      "sha256": "89EFAF113214C0202AA7FFCEAABAA205D2271C0643FD611CEF26369EBC566278"
+      "bytes": 97444,
+      "sha256": "3E93044B7857A25FA3DA3C3B66F4388B345DA3E2BCED33708FE096786EBC4235"
     },
     {
       "column": 23,
@@ -3074,8 +3076,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c23_r14.webp",
-      "bytes": 10568,
-      "sha256": "AE6502E82023D6C14AF22D2D8BC3A01C252339585F1D05D97C8047DA2C3EA029"
+      "bytes": 76920,
+      "sha256": "4A5CDAE925F96F2E24538D1A84FB41CC246D884EE5B9D258EB748E588BBFC782"
     },
     {
       "column": 24,
@@ -3085,8 +3087,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c24_r14.webp",
-      "bytes": 10056,
-      "sha256": "2F264472DE64D9E2BDD4543BE1425A8564AD7376BFA2181551EF54D1C9B954E9"
+      "bytes": 67610,
+      "sha256": "EE3059FFAA8924399C735C0912A9AE5C1A45E2A22BD537A052CD9A1F74491930"
     },
     {
       "column": 25,
@@ -3096,8 +3098,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c25_r14.webp",
-      "bytes": 11632,
-      "sha256": "7EDE332059FF5CF6197275AAB02801D1BFBEA3CAFC94C435032D6A4CC8928144"
+      "bytes": 65024,
+      "sha256": "79EB79F02316634D7AC25A200F7C6FA05B4484DA86749691D73A311F1ED9D981"
     },
     {
       "column": 26,
@@ -3107,8 +3109,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c26_r14.webp",
-      "bytes": 6228,
-      "sha256": "8FF86E0FBBAEB4BD49C12C51F9A3F693A3BDFCF953F19D00F0DA988F020E51A3"
+      "bytes": 37348,
+      "sha256": "99A353988E6099F1ABDBC6CD6AE0CFBAD64F7EAE49C9CE93280E55A587AE9433"
     },
     {
       "column": 17,
@@ -3118,8 +3120,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c17_r15.webp",
-      "bytes": 1086,
-      "sha256": "F497590946F7277A0AFAC5F7CE05B249E50626A2C58DACB4B95CE29E4594A4B4"
+      "bytes": 1818,
+      "sha256": "9B78C9EB8F7ACD8C0112158D1E491587501A2F1B77F34DEE5A62BB822480C85D"
     },
     {
       "column": 18,
@@ -3129,8 +3131,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c18_r15.webp",
-      "bytes": 4116,
-      "sha256": "685A61DDEBCF620AC12AB58F3B9C8D17369B770456B8A40F343A4795D582DC6C"
+      "bytes": 18126,
+      "sha256": "CDD8B28CB58F25CE6A7D9583FB3222FA630CF92E67D59312643500E646EAF516"
     },
     {
       "column": 19,
@@ -3140,8 +3142,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c19_r15.webp",
-      "bytes": 6400,
-      "sha256": "F085C410A32260D6EEEF00F156884AECEA28D94E39C0A2AE31DF427B3B833D41"
+      "bytes": 32898,
+      "sha256": "9AE5B248DA10F431FB7D82FE92836F6A0212E189448430BAC0530501C3C7159E"
     },
     {
       "column": 20,
@@ -3151,8 +3153,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c20_r15.webp",
-      "bytes": 11788,
-      "sha256": "EB9CFC18188523F3353DA487733EA379BC1C67B858C3380A872FAA5865BE6642"
+      "bytes": 86524,
+      "sha256": "1C5926775629372920A2A38AB1D543377FBBB58940A0E35EAB8B1F24FC587028"
     },
     {
       "column": 21,
@@ -3162,8 +3164,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c21_r15.webp",
-      "bytes": 11296,
-      "sha256": "F97D3E7DAB23D7D4B3C1EF50B9A9FB554E49607D0F39AC59A8465FFDDD638D24"
+      "bytes": 80130,
+      "sha256": "3B5A5D06FA08D4B82B00C441523A0A905AE6182158B57551ECC9F662DE5CB830"
     },
     {
       "column": 22,
@@ -3173,8 +3175,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c22_r15.webp",
-      "bytes": 11722,
-      "sha256": "4C11753B509E66B67C02C1A35E69AD6D683663F8206B329960BE3ECA5386979C"
+      "bytes": 82852,
+      "sha256": "365D810BC73DED33A1A66EA75E020A5557B8ED259AD8905EBDE5AFF070D042E9"
     },
     {
       "column": 23,
@@ -3184,8 +3186,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c23_r15.webp",
-      "bytes": 11422,
-      "sha256": "5AD420163C56C8CC8D04ABB7D28CDAC27AC5300B2F3EC3389F67AB72598B5D7A"
+      "bytes": 74866,
+      "sha256": "A68BE874A8730B6B3004AE045D3159CEEB3D0A5B8C60D623D8CBCB0EAE3C5C39"
     },
     {
       "column": 24,
@@ -3195,8 +3197,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c24_r15.webp",
-      "bytes": 12884,
-      "sha256": "1FEA48DA16381B5FADFC5EDF895D8500BF454825FD45C1878D9152B03AAD8C6E"
+      "bytes": 53392,
+      "sha256": "0F2EF5F0F379FDC887931AF52E9EF24827E9BF537323FA1866551E92C9021F89"
     },
     {
       "column": 25,
@@ -3206,8 +3208,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c25_r15.webp",
-      "bytes": 10852,
-      "sha256": "974A785C2DFB92AAB239A858BA211D7D6784E227DD4073356E87C9EA5239FDD9"
+      "bytes": 51564,
+      "sha256": "6CF04C91CE7D0A3262FDAE35DAB771CF42B9029CCED3BA8855B3437DBFF7BCDD"
     },
     {
       "column": 26,
@@ -3217,8 +3219,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c26_r15.webp",
-      "bytes": 1954,
-      "sha256": "A81986BB3A2F39105B776D0E1F41360B066EE5DBEE5F495921D6F78405ADB6B6"
+      "bytes": 7036,
+      "sha256": "844755212324E98FE5B7B30C1E4555456E73C405828442313415213BAE23AE97"
     },
     {
       "column": 19,
@@ -3228,8 +3230,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c19_r16.webp",
-      "bytes": 1602,
-      "sha256": "1152C8573DD8F12CC3E91445A2FEAC2C5DB7374080A6B483AE82783A5A392B08"
+      "bytes": 4286,
+      "sha256": "125118E4AA752A2D945D2D6C45F4ADBFD802C011D13B94C6C3A3DFBCFD83C218"
     },
     {
       "column": 20,
@@ -3239,8 +3241,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c20_r16.webp",
-      "bytes": 8442,
-      "sha256": "EA7562E72CDD715DF78BBB5101215C9C507C9045473C323ADD7AE467B719C5B0"
+      "bytes": 43808,
+      "sha256": "C5ADF338ED51A04F736FB606C928C0D48733C7AC87061C1DE9B3B7B765F27A17"
     },
     {
       "column": 21,
@@ -3250,8 +3252,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c21_r16.webp",
-      "bytes": 8478,
-      "sha256": "113EF78C6D7A85618E10C60A5AF010561B1F398C2C3A49353DE5800E3DAC1424"
+      "bytes": 52760,
+      "sha256": "36E008EEF03E29FDC8245787EE04EFB3A552EC6C29D4059A209D0D96F701C38B"
     },
     {
       "column": 22,
@@ -3261,8 +3263,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c22_r16.webp",
-      "bytes": 10482,
-      "sha256": "923DBB62D1D8479BA907139001E23C6E36C43A40F6C2AEEBAD9D124B2038DE18"
+      "bytes": 58000,
+      "sha256": "684B677EC61C881D7188295271DD2BCBD9D949133263093F42E040C34E04FF78"
     },
     {
       "column": 23,
@@ -3272,8 +3274,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c23_r16.webp",
-      "bytes": 9360,
-      "sha256": "010A20B709465B4B346FC2E31E8589E2A731E859B8DD9C4AF167258A6C736841"
+      "bytes": 52824,
+      "sha256": "397603BC2621A0C7223082D6D4B06AB4EFCDE92DA8B816B0120CBFE7C4F47EB7"
     },
     {
       "column": 24,
@@ -3283,8 +3285,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c24_r16.webp",
-      "bytes": 8220,
-      "sha256": "0DC9060794450F59AB69415F9CE2E460E9CE120BB9874E90E78733D738D42D9F"
+      "bytes": 33980,
+      "sha256": "9298C1E9F4E24BEC508C7E9CD575E5EEC5D9F534DFF4825EA642F6D7DE898CA0"
     },
     {
       "column": 25,
@@ -3294,8 +3296,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c25_r16.webp",
-      "bytes": 4572,
-      "sha256": "7B6B9102113ED7DFAF9A470C4F1D3A8E0EC260D98291BA96F4D7DB1A94EFC636"
+      "bytes": 17486,
+      "sha256": "5A7F69EB22A4EC8B03DBE3C153864F7ECE64493B280308B598B790A48EF0B4A6"
     },
     {
       "column": 26,
@@ -3305,8 +3307,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c26_r16.webp",
-      "bytes": 714,
-      "sha256": "D57048A20593B3F4214A4B4A0EE291F3E952A02320B11AA1CDFFC913325C8D34"
+      "bytes": 850,
+      "sha256": "51CEEB8D34FE8E03EF8AA5D807A165F55D518FD25DE9A875E71F0EA36DC172A7"
     },
     {
       "column": 21,
@@ -3316,8 +3318,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c21_r17.webp",
-      "bytes": 1300,
-      "sha256": "C1A47C2E9863692CC95AEFE465A3B761DDC92A7FA896E4724D10D916B5DCE8C7"
+      "bytes": 1962,
+      "sha256": "A9877E622ABA99805709CCD8B1C1C574C0DDC8063D75A27E2ECA0F22E4B1B86E"
     },
     {
       "column": 22,
@@ -3327,8 +3329,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c22_r17.webp",
-      "bytes": 2598,
-      "sha256": "87A12F16B8F59911FC9810511A8CCE368E32C793E7F17E4F99DC2E48AAD450CC"
+      "bytes": 7062,
+      "sha256": "7473D07A04B34758FF05803E5BF655BEBDC55AB28D0C5484BA7DB7D2DAA2BBB7"
     },
     {
       "column": 23,
@@ -3338,8 +3340,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c23_r17.webp",
-      "bytes": 2812,
-      "sha256": "082D4E6A7A5C7FBD4F1A0280F59159665B5BCAB1316139DD85AF6482B604C52C"
+      "bytes": 8094,
+      "sha256": "4135EF7D0CBEDC8ADA2909E89110D1843B8F871EF8C93F8721935DCE16519D08"
     },
     {
       "column": 24,
@@ -3349,8 +3351,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c24_r17.webp",
-      "bytes": 2718,
-      "sha256": "2FF7D5DD6DB19592B822A2EAB1974C60D1DF8032CD52E2B310E60FC7607ED82E"
+      "bytes": 8806,
+      "sha256": "B53C0F6493D8D76CE9AB43FD61D49B3095E013FB268C26CDA8E49A4745190046"
     },
     {
       "column": 22,
@@ -3360,8 +3362,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c22_r18.webp",
-      "bytes": 2842,
-      "sha256": "9391EF995DCE1504DB4D2CF5E36AD89ABB406B41CB0B7FADA3C109725371D78D"
+      "bytes": 8056,
+      "sha256": "9B2EAE4DCE657BE53E95BF152BF419518CE1A533049E2E7349F30BB923D40A51"
     },
     {
       "column": 23,
@@ -3371,8 +3373,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c23_r18.webp",
-      "bytes": 5326,
-      "sha256": "48949433EB135F4FF6BABF4E459CF70E6E0962B3D33A8655F8E81C0C6C157783"
+      "bytes": 23726,
+      "sha256": "28D648933CE7999E5B8E5346854A819D3B03ECEAD49F0ABCCB9E4DA5FF8A4747"
     },
     {
       "column": 24,
@@ -3382,8 +3384,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c24_r18.webp",
-      "bytes": 7440,
-      "sha256": "E52D2123541FF3D0AEEC0B787502FA97B68CD0E882B0CD21A94CF48D9F87BD61"
+      "bytes": 34172,
+      "sha256": "F76D565DB193FDAA984DF1F0A9075F4E82193E6B5F840C850985634A9A37EAA2"
     },
     {
       "column": 25,
@@ -3393,8 +3395,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c25_r18.webp",
-      "bytes": 1074,
-      "sha256": "9A7B4AECECDED35D340DBB935E52C107D61CCE9327506AAA481C0478851258AB"
+      "bytes": 1780,
+      "sha256": "C167FC7719043A775BAA6FA0548DD90BAC1BF8BD62A110A9467E80D8DA950908"
     },
     {
       "column": 23,
@@ -3404,8 +3406,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c23_r19.webp",
-      "bytes": 4828,
-      "sha256": "F181C8CBB7DF9096E7EF38EB90D5CE8493B2B72C2B8A8AA2E5FCB4D87956839F"
+      "bytes": 22820,
+      "sha256": "DC00AD437768BE7F6E975E698363757DFA6A06883B1B3C3A5D65E9AD66307FA9"
     },
     {
       "column": 24,
@@ -3415,10 +3417,8 @@
       "width": 512,
       "height": 512,
       "file": "australia_ultra_c24_r19.webp",
-      "bytes": 7874,
-      "sha256": "1D11E2FFCD77C3BC4B50664280D41AD0072053721A390F26D63FE62A0A370BCE"
+      "bytes": 36540,
+      "sha256": "FF788EA0E1924F028B5891E8E3BD09A16C6E605BC957567622346ADCB129F302"
     }
-  ],
-  "source": "NASA Blue Marble Next Generation (April 2004)",
-  "sourceUrl": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/bmng/bmng-base/april/world.200404.3x21600x10800_geo.tif"
+  ]
 }

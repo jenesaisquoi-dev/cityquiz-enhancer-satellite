@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "quiz": "south-america",
-  "generatedAtUtc": "2026-08-02T00:01:16.986Z",
-  "source": "NASA Blue Marble Next Generation (April 2004)",
-  "sourceUrl": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/bmng/bmng-base/april/world.200404.3x21600x10800_geo.tif",
+  "generatedAtUtc": "2026-08-02T11:13:36.827Z",
+  "source": "ESA WorldCover Sentinel-2 median L2A RGB composite (2021, 10 m)",
+  "sourceUrl": "https://esa-worldcover.org/en/data-access",
   "sourceBounds": [
-    -180,
-    -90,
-    180,
-    90
+    -93,
+    -57,
+    -33,
+    14
   ],
   "width": 16384,
   "height": 16384,
@@ -19,7 +19,7 @@
   "minScale": 6,
   "preloadRadius": 0,
   "sharpenSigma": 0.4,
-  "totalBytes": 3131968,
+  "totalBytes": 20390048,
   "tiles": [
     {
       "column": 10,
@@ -29,8 +29,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c10_r00.webp",
-      "bytes": 3586,
-      "sha256": "CAB202A23131287E8DBD6A6593A1CC5450BDE0D8364F380684033D88CFD76750"
+      "bytes": 14952,
+      "sha256": "2FD62F01F647F702DA192CD53235B04E753B53F42AF195EA2BF33DF6FCBF18FB"
     },
     {
       "column": 11,
@@ -40,8 +40,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c11_r00.webp",
-      "bytes": 10208,
-      "sha256": "A8E8755B3A3CC011CCD0A9B95D9217ED9002D2B06E8970B3F468C550BB53AE1A"
+      "bytes": 55284,
+      "sha256": "BCCAE73247465FC92C978F0680D9835F0CF2671300BF3B6549F224A016ACAD77"
     },
     {
       "column": 12,
@@ -51,8 +51,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c12_r00.webp",
-      "bytes": 9732,
-      "sha256": "024A016133F5CED9679B05695C2323483F60CDA0755C0878D1323D562CFE6810"
+      "bytes": 50878,
+      "sha256": "2BAB73A689152E9F9061A54B621607371403C4B1BDB55A2FD541AC71B0231511"
     },
     {
       "column": 13,
@@ -62,8 +62,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c13_r00.webp",
-      "bytes": 6276,
-      "sha256": "FCCA16975A2ECEDBA2423F410406B589E4752A0B779FCF6C31ACFE59BE2BA20B"
+      "bytes": 27470,
+      "sha256": "F15BE6F8CFADB25F4162BB7C5E338CD5B29A550D281C78B60584F73EA3EA915D"
     },
     {
       "column": 14,
@@ -73,8 +73,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c14_r00.webp",
-      "bytes": 3572,
-      "sha256": "8C9E96271F593C6CF9BBCB197FC7807285A67C2CCEDDDB73CE7C854F9DE9CB5D"
+      "bytes": 14018,
+      "sha256": "76CFB58F248D3D9E149C5B86BB06FC69E3F188AA28B4F8B91C4CE57713EEC39B"
     },
     {
       "column": 15,
@@ -84,8 +84,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c15_r00.webp",
-      "bytes": 4362,
-      "sha256": "B0AE6CF4BD139E34F2FE5F79D0FFF577183E2553E5A2B82456D05EC27B3072AA"
+      "bytes": 14668,
+      "sha256": "FB7403ADD0023F06F71DF2D8D52F4109CE73A3B81F8ABA7A4526BD6DC83A4231"
     },
     {
       "column": 16,
@@ -95,8 +95,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c16_r00.webp",
-      "bytes": 3438,
-      "sha256": "F4068C21B2556CA21618C9568E75B5156C67A4C392C3B87DDA44CD8AA06A9D61"
+      "bytes": 11484,
+      "sha256": "E1432520C9BEB39726124F318CF62F95076F853F01D86081FCB27A2F041571BE"
     },
     {
       "column": 9,
@@ -106,8 +106,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c09_r01.webp",
-      "bytes": 2808,
-      "sha256": "D606C6353E95F28487C283F8FD8F35921D8978FDF2DA5F6B7871DF55A99C0BD0"
+      "bytes": 9126,
+      "sha256": "43426746978083072D384ED81196FB958D61E92EAB60958B76BD0FA41C28B0BD"
     },
     {
       "column": 10,
@@ -117,8 +117,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c10_r01.webp",
-      "bytes": 11434,
-      "sha256": "D50410E51D922773A3D4C40B2CD3B197E1D718054829B88C3E09F17026AFE3F7"
+      "bytes": 68544,
+      "sha256": "E57D5A62FF74669E8D9C21D92BCAB0DE2565B6A83F628DAB90BCE544D0E2EA02"
     },
     {
       "column": 11,
@@ -128,8 +128,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c11_r01.webp",
-      "bytes": 10512,
-      "sha256": "5293DC1C07E9A6D3B2551492C916B73E9EE29AFB6F3BD6E30214EDC8C3C0D645"
+      "bytes": 58910,
+      "sha256": "1EB78791153E37C1EBDDFA203CF2A0E38F1ED0B1898D31D8CFE52747E60A56AB"
     },
     {
       "column": 12,
@@ -139,8 +139,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c12_r01.webp",
-      "bytes": 11376,
-      "sha256": "4E2ED28BB30B8660D6F0ECBE4723AB58C0A610757EB0BB064E06FC2F319D27B0"
+      "bytes": 64786,
+      "sha256": "5A7196C3D4AD0329340F5A08704F95A43BE41589397A470F621A032B80F8C8CC"
     },
     {
       "column": 13,
@@ -150,8 +150,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c13_r01.webp",
-      "bytes": 13278,
-      "sha256": "D9DE156568F0AC995F3FB242FC292D5187A0BC295134AFCBA6EA6131408079BE"
+      "bytes": 60752,
+      "sha256": "B11BBF10A32FE15347DEB723A64A9A8225F0AC3CA747D44C8C9B5607EC8A586B"
     },
     {
       "column": 14,
@@ -161,8 +161,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c14_r01.webp",
-      "bytes": 12034,
-      "sha256": "5FC6EF0927A08AE00159549959078099A052A01CBA4665A9D6A8337D88A50F54"
+      "bytes": 69456,
+      "sha256": "4E03338F9D72325B1728B4AF536F06A980052A59BE7037BDDD60331D5E8603DB"
     },
     {
       "column": 15,
@@ -172,8 +172,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c15_r01.webp",
-      "bytes": 12182,
-      "sha256": "01DFD90377957C90AE27A0E78C03C690EA430D03D1B982C5C8CCD395FE7D4E47"
+      "bytes": 68144,
+      "sha256": "2B6F50E537D51177CDB593B8ABB48C1B2B8A95AF2D4FD85F8CD6163396B5F4DE"
     },
     {
       "column": 16,
@@ -183,8 +183,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c16_r01.webp",
-      "bytes": 11584,
-      "sha256": "FBF5BD619008C6680A517338C5EC4F2A138D291B914671CCE8879C1D0CB24730"
+      "bytes": 51378,
+      "sha256": "2508C75D888A820BDF13A8A309A5C665B369BF57A4673F49845FEE6A458D3E47"
     },
     {
       "column": 17,
@@ -194,8 +194,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c17_r01.webp",
-      "bytes": 6376,
-      "sha256": "9929BACF70306F2892E87F3A00AC3C86A9E44534CEBBF2E43476BFCF6AB4728E"
+      "bytes": 17820,
+      "sha256": "43E0737FF40DB2F9F60A6DB52D2F3FCF09E5395468A497649A0F7C2ADA4ADEAE"
     },
     {
       "column": 18,
@@ -205,8 +205,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c18_r01.webp",
-      "bytes": 1286,
-      "sha256": "0CC59FBED994E9FCF02E2C83221116710C56C9B26D8A9C07FAD2B9E3427F795B"
+      "bytes": 1018,
+      "sha256": "14D1A8B3533CC31F1403DF659EC00B0386EADCF8DA4FB6E12EF441D2D2096465"
     },
     {
       "column": 8,
@@ -216,8 +216,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c08_r02.webp",
-      "bytes": 5360,
-      "sha256": "4AA36DB82606B7AEC4776C09DA163614CC0276F0EDDE7BC1F860321784945D10"
+      "bytes": 27632,
+      "sha256": "75B6916C418B2E5F41FCF07415531E9CC80CF6F74884AFB0B0422367FD599FDC"
     },
     {
       "column": 9,
@@ -227,8 +227,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c09_r02.webp",
-      "bytes": 8026,
-      "sha256": "4F9389CEE05404E2A99D61562C1935F31119A63D50C1488C37A5E15A29276F4C"
+      "bytes": 57860,
+      "sha256": "E5CBE88BD105500297825835BD66BCDC55BE8A03597F69D8BC05BEB0AEADA5F7"
     },
     {
       "column": 10,
@@ -238,8 +238,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c10_r02.webp",
-      "bytes": 9558,
-      "sha256": "E259AD804FBC1FFB5B4334DEAB55015C610A9229C704028DAD4B605DD2FF8350"
+      "bytes": 67866,
+      "sha256": "CA9FCD1ECDEAADDE837AC77AAF088420CD6F186E982E03B20C640E9A7E1E5035"
     },
     {
       "column": 11,
@@ -249,8 +249,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c11_r02.webp",
-      "bytes": 11258,
-      "sha256": "CCF9C499614A6E473B1A566B7774C73BF6FDF0F6E05E48B4060FDD60745FF26F"
+      "bytes": 76532,
+      "sha256": "C8C50C722E391F0CAD2FAD53E64A2A09B035F7E6865B441C39EA4FD1465ED434"
     },
     {
       "column": 12,
@@ -260,8 +260,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c12_r02.webp",
-      "bytes": 11286,
-      "sha256": "C8D21C191133E5585725D25F85E2E86689585AC011A317B0B628401DC48232B8"
+      "bytes": 55666,
+      "sha256": "257054630DD35783C4053529E298103445FB66C91E0685BE3CF535B3E772C9AC"
     },
     {
       "column": 13,
@@ -271,8 +271,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c13_r02.webp",
-      "bytes": 12546,
-      "sha256": "72B2508C4957883C1F4A51E63C97534117B0187F805B7D97A71CEE5EA6C100CA"
+      "bytes": 67418,
+      "sha256": "DBE41CFC7E88B75B5E54F8181487E3DD0D412D15309FC79BB0D7E0718B83BEEB"
     },
     {
       "column": 14,
@@ -282,8 +282,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c14_r02.webp",
-      "bytes": 12676,
-      "sha256": "F7FD48C01214C722A250BA1C79F773FD771D5A7BA4C11FE27E96A71C624860A3"
+      "bytes": 64206,
+      "sha256": "6E29D926FDF5A8F3DBE1BD5DD5E2311EAE996AFAA78C76872D608A26B15F9AC1"
     },
     {
       "column": 15,
@@ -293,8 +293,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c15_r02.webp",
-      "bytes": 9770,
-      "sha256": "80D85B66DC416F28DC1E8E5E9AB4309C4984F3673DE803310DEC36FC46D4D49A"
+      "bytes": 57968,
+      "sha256": "A77CD8B692CC258A6290EA91C8A0A6E48F6F778C18480D02BF6EAE49A09C289B"
     },
     {
       "column": 16,
@@ -304,8 +304,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c16_r02.webp",
-      "bytes": 11658,
-      "sha256": "D2B3C421762BEC598AF62E84F63808FFB15E2554DB85D0FF3745F7C87F47EA17"
+      "bytes": 54766,
+      "sha256": "A1155FECB51F3D116F10A7C9E15FB3442A8B33366BE1D217D99583C87BE924FB"
     },
     {
       "column": 17,
@@ -315,8 +315,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c17_r02.webp",
-      "bytes": 6018,
-      "sha256": "21ED0E2F4B93016315A92E96A7869A099F6C73CA76AC265812E40097FE4A028B"
+      "bytes": 23128,
+      "sha256": "429C618555ACDCE677EECEE4EDDFE227FEE213243D3E1F067E62BC66F770F44A"
     },
     {
       "column": 18,
@@ -326,8 +326,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c18_r02.webp",
-      "bytes": 7096,
-      "sha256": "2538BF9786803C26016CB98A999C45C52D8D8045F869410507925EC6ACAC3D54"
+      "bytes": 22886,
+      "sha256": "22D84F7E884AE2283B524A3082B844C2EACB36B8AE182D5068505D9534436315"
     },
     {
       "column": 19,
@@ -337,8 +337,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c19_r02.webp",
-      "bytes": 1634,
-      "sha256": "86FC3A33AA6552C8D7D56302FE86091EF72E54DD6A3F0C2E5D440192404C56C2"
+      "bytes": 1492,
+      "sha256": "7A4975DC2A8E3A4162429CE143F6F0F7A8EE0F776D37439CC072005487CDF68B"
     },
     {
       "column": 9,
@@ -348,8 +348,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c09_r03.webp",
-      "bytes": 6698,
-      "sha256": "81D29A58408F0779A81284A93F4101F0127844EC286FAB62223381300BA93772"
+      "bytes": 65650,
+      "sha256": "E623269FAEC446598411693EBE70C2E8F5C7B1DFAAC73757217797F9E3E874AA"
     },
     {
       "column": 10,
@@ -359,8 +359,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c10_r03.webp",
-      "bytes": 9378,
-      "sha256": "F6636CFA80297D11416B87F8D327022F5F7AEFAB40D50B2D62F258AFC924579D"
+      "bytes": 75302,
+      "sha256": "CD0BA57FB9D4BE7D64F5EB7D378EA266AE6175B9D438445208F2B390F8A41832"
     },
     {
       "column": 11,
@@ -370,8 +370,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c11_r03.webp",
-      "bytes": 11990,
-      "sha256": "478AD0AC4D93FAFAE5E3A1E532E095B9FAB05984D69D762D3A2F7AC0B35E3411"
+      "bytes": 75150,
+      "sha256": "E485BEF235740AF301BC3E0FBDEBD1E4B1A4DAA153608FEA3722A06F4284F307"
     },
     {
       "column": 12,
@@ -381,8 +381,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c12_r03.webp",
-      "bytes": 10088,
-      "sha256": "18F02A69C4F4A6E2A3EABDAFFFCB93847D41F1871AE140AE37D2A8AD4EBFAC11"
+      "bytes": 59016,
+      "sha256": "19F62CB83507D0F52A4CA725953532617FDB225D6FD07DB10599EE8D52B9AE79"
     },
     {
       "column": 13,
@@ -392,8 +392,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c13_r03.webp",
-      "bytes": 12010,
-      "sha256": "3EC87EC7DF6071E4E892488891E2EC97C9F1765A7931FFAA4C6BB602E97954AA"
+      "bytes": 59546,
+      "sha256": "3FD8C9BF1BCEED1921E61924DB923B09622075C9332D5D89398F661048A7CF41"
     },
     {
       "column": 14,
@@ -403,8 +403,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c14_r03.webp",
-      "bytes": 8018,
-      "sha256": "ED59E9B88639750FE00E66D7A4D3498CDBDB01AA659A1DEC5F4D796F87E34916"
+      "bytes": 36992,
+      "sha256": "C05A2B53F44F5BBD7399F21BEA6EA4D59F62EFE490F216220F3F691A9CB9A19C"
     },
     {
       "column": 15,
@@ -414,8 +414,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c15_r03.webp",
-      "bytes": 5576,
-      "sha256": "045A9FE4595989492A848CC72F5AE967CF4D1EE25FAC4412DC1557E78A8BEA71"
+      "bytes": 63080,
+      "sha256": "060C42F852AE98F66280C811CF0629EE72DA93EFBDDD5ECAE5D634E9AA0A8933"
     },
     {
       "column": 16,
@@ -425,8 +425,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c16_r03.webp",
-      "bytes": 6372,
-      "sha256": "F7AB55C16572250EE428632637531649573FACEF19D3C03A2B46E416B732F642"
+      "bytes": 39226,
+      "sha256": "6E0700ED298C25EAFAEE759C9CD0617153304DD107E6C9F2A81156DD2E04788C"
     },
     {
       "column": 17,
@@ -436,8 +436,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c17_r03.webp",
-      "bytes": 10344,
-      "sha256": "9F8F14C263C22818D2076592EC3DACF99C9FE44C87F6E659846E31200572F3C9"
+      "bytes": 62912,
+      "sha256": "EE64863567DC83F7DF8C0507DE4B48E74CA6C5991D0E0F92736A1C57425F5B6E"
     },
     {
       "column": 18,
@@ -447,8 +447,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c18_r03.webp",
-      "bytes": 6744,
-      "sha256": "C6ADFD43611253314D9E0C47968114738DE2551930925E1FA4804E8E3B1CD8A3"
+      "bytes": 45314,
+      "sha256": "9583E517C1595A336CB9A75559E28FEB7E9AE1D9F4418C4BA8200C8F7F0BFABA"
     },
     {
       "column": 19,
@@ -458,8 +458,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c19_r03.webp",
-      "bytes": 6874,
-      "sha256": "6F7CE12CAFECA56C1380BF18F3D93F75BD008CE503D50A7EBBF623EEF5F4F2AC"
+      "bytes": 34154,
+      "sha256": "BB49610D8E05E5B74041C12C2A1786115827B2D955039E606F23FE256631A203"
     },
     {
       "column": 20,
@@ -469,8 +469,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c20_r03.webp",
-      "bytes": 6392,
-      "sha256": "D2F657CEAE72795AFCD06758EDFBCEB1B07FED8DF117DDC1622DF24031C9A57B"
+      "bytes": 30832,
+      "sha256": "C005339B4B3290B9EC4BA4541573081C6E707C525D9CF62595FE2E53DB5E46A6"
     },
     {
       "column": 21,
@@ -480,8 +480,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c21_r03.webp",
-      "bytes": 4364,
-      "sha256": "C4A046D61F98251C6D1DAB1AE4577CB9DE65D68A9B7E326950889C47A8CB4B27"
+      "bytes": 13062,
+      "sha256": "768D3ABC7B4E27D84CAE699DA07283ECDB79FF5A70789AD8BCE9B3EB2D4DF027"
     },
     {
       "column": 9,
@@ -491,8 +491,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c09_r04.webp",
-      "bytes": 7040,
-      "sha256": "6F58F3573F5E07924425F0DAD5159C4ACA0DC0C5A285A630DCAA9AD994F5CCB4"
+      "bytes": 52274,
+      "sha256": "8D35DBAB45C31EA8DEA7E18124D9574FC02B0918C726CCBEAE6E418286A2656F"
     },
     {
       "column": 10,
@@ -502,8 +502,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c10_r04.webp",
-      "bytes": 12080,
-      "sha256": "2C138C26794864D72B09DE611466E95CABFE8FE0F71E628E5864AFA962149811"
+      "bytes": 89212,
+      "sha256": "40BB229914E0EB4AA5EEB434ECAE5055A98D7CBABBBFF175C4AEFCED932AA62B"
     },
     {
       "column": 11,
@@ -513,8 +513,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c11_r04.webp",
-      "bytes": 10430,
-      "sha256": "F91448547B98247309238CA786E58061AF56AAAA5A06786919A3374BC4B41564"
+      "bytes": 70072,
+      "sha256": "549C8EF17748220E08AEACBD5FAE829F06B17956470F553949D7BBC949D0411D"
     },
     {
       "column": 12,
@@ -524,8 +524,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c12_r04.webp",
-      "bytes": 6694,
-      "sha256": "E004A44FB5204557186849ADE06E04BF32B2FB28205DBA48DBE683A0FAAA7BF1"
+      "bytes": 40630,
+      "sha256": "A8AEC049D228BA9FD8A97DE7918B2265C17384DF7B129B6CAD17A8E5B2A47A62"
     },
     {
       "column": 13,
@@ -535,8 +535,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c13_r04.webp",
-      "bytes": 5302,
-      "sha256": "9574FAE3811E9C0BD114D9DCECBC40EB759719B1561E81A8B2CC2620F72E829B"
+      "bytes": 37388,
+      "sha256": "F146F3920A86C1C7775C71E3F92189DB1B107FE3C93BF0166AD5AD76B731F6CB"
     },
     {
       "column": 14,
@@ -546,8 +546,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c14_r04.webp",
-      "bytes": 5964,
-      "sha256": "319062880154AEB9BE1B30834F087A35E1D74213B2637B1D60FBEF62D3A72CC3"
+      "bytes": 43362,
+      "sha256": "8E4F000BD493E6FD3E029A589D77734CA98215854FCFAE5E24C030C4A8D4FA08"
     },
     {
       "column": 15,
@@ -557,8 +557,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c15_r04.webp",
-      "bytes": 5580,
-      "sha256": "B1F2401C1714779AAC749DD7EC7617B211F49976D604EAC5666B7AF040587D47"
+      "bytes": 51336,
+      "sha256": "E99524871472E72A8B6F53B6BFDFA3CF152D93451A026BFA5BDD40B90E46DD73"
     },
     {
       "column": 16,
@@ -568,8 +568,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c16_r04.webp",
-      "bytes": 5326,
-      "sha256": "92EFDCBB5959FD19A7EB4FEBCAA7CC3364A48FC02243DB1A0D48CE38E431E26F"
+      "bytes": 44448,
+      "sha256": "B948CE58322D0AD43C662EBA517E1211E18CA145A2B303643C5F71535F252418"
     },
     {
       "column": 17,
@@ -579,8 +579,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c17_r04.webp",
-      "bytes": 13304,
-      "sha256": "DC2146C0D0C993409A6E717574B4597D1BF105BC70213AFB8730A56E7B4B2BCA"
+      "bytes": 77476,
+      "sha256": "D57AFCB31D870917C6C157D83DAC5D1B683823D809A1692AEDB9EFC471AA70C7"
     },
     {
       "column": 18,
@@ -590,8 +590,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c18_r04.webp",
-      "bytes": 7056,
-      "sha256": "88AFD8B7ADE37698B3BE5DBACD5299924E05454062F43227876EEE0518091396"
+      "bytes": 60016,
+      "sha256": "D1C952EAFEC158209C6EF757E2D64D8EE1052893C0F9B3CA114A202ABC4392CD"
     },
     {
       "column": 19,
@@ -601,8 +601,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c19_r04.webp",
-      "bytes": 5170,
-      "sha256": "C3FE257C4653668CC93AC0E9B399D33D84C006CE67FB558FE2622528859AA080"
+      "bytes": 40222,
+      "sha256": "79C2637CF541319E0D5557C7AC41B7AB93F56D76E6D19C97862F41B2BC2AE860"
     },
     {
       "column": 20,
@@ -612,8 +612,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c20_r04.webp",
-      "bytes": 4654,
-      "sha256": "3B4C8E68B09136C787E69F16FC43184F5364BFF8373A9C600F734ABB9B159A12"
+      "bytes": 33398,
+      "sha256": "D7F04010B61EBC1CFB470B81605E8384D795850856CA960784587A60B502F70B"
     },
     {
       "column": 21,
@@ -623,8 +623,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c21_r04.webp",
-      "bytes": 5886,
-      "sha256": "9CF6EE82A3517072458978C5E98E7C1CCA929DEFB3135B4A5078CEEEBE58ED2A"
+      "bytes": 33814,
+      "sha256": "6E7602F0984881525CC45CEC07D1EDE1F3A7DBEA70E7A3807406A881BBF19BFF"
     },
     {
       "column": 22,
@@ -634,8 +634,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c22_r04.webp",
-      "bytes": 4756,
-      "sha256": "40B36806011C6600F2483CF8A360751D02EE7728CA8CDA97FED4000A0D326DED"
+      "bytes": 6512,
+      "sha256": "1FE9F91AA766E3E4B72EF3D5B1CF1A01D3EC01BCE798AB959016F343A0D91182"
     },
     {
       "column": 8,
@@ -645,8 +645,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c08_r05.webp",
-      "bytes": 2682,
-      "sha256": "71C6F8CBCBC2624DC191F38265A91AEAC67D8D20A8FF390A6B9559C53E465A75"
+      "bytes": 16918,
+      "sha256": "971F843F7AA0A410C15FEA1250D1E4A459A4A520A1BDA86D2C69D2E47723D4A8"
     },
     {
       "column": 9,
@@ -656,8 +656,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c09_r05.webp",
-      "bytes": 11102,
-      "sha256": "DE994253849EA8678A792A41B8BA25950A854628E0BFA454A8C0D136979996BE"
+      "bytes": 90256,
+      "sha256": "967D56257F15A50EC35676D3AE82FFB6A716649E80C3AC5EBAB8B59A9E326C01"
     },
     {
       "column": 10,
@@ -667,8 +667,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c10_r05.webp",
-      "bytes": 10588,
-      "sha256": "72B0FD3356A9A2851D2BEE298E0149FBE4BDC7DE2BFCCFE8DB52804412BDB5A6"
+      "bytes": 76664,
+      "sha256": "6410659C7CD4D26AF86465FEABDDD9FC2BE03E55351E9E1C457186162E7CC4BD"
     },
     {
       "column": 11,
@@ -678,8 +678,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c11_r05.webp",
-      "bytes": 5568,
-      "sha256": "9650F89DD9B8271AC90396F7A119378B21EC65771BEDFFCAB3CA4775B7135165"
+      "bytes": 36802,
+      "sha256": "E3D3108BBD19027370BBE24735F1657F2C91922C843646FA0DFB76D027707F7A"
     },
     {
       "column": 12,
@@ -689,8 +689,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c12_r05.webp",
-      "bytes": 4336,
-      "sha256": "1A2162FC4C18618C9EC740957EA0465F6BF823C9CE2E4B573F1BE3E1A4D203BB"
+      "bytes": 29318,
+      "sha256": "B0A208487AA5EA12CB6F06917B3B76F2EE1EC2E3A65AEC5A3FF7A503518E9DCE"
     },
     {
       "column": 13,
@@ -700,8 +700,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c13_r05.webp",
-      "bytes": 4240,
-      "sha256": "0B4C16B1EAD6C9200A82CEEF33F6358BDCEF3EB7E74D66B66DBCBC7CD693280B"
+      "bytes": 42860,
+      "sha256": "2105C297CF32A9735CE07821A7B3E9C98B0D158143A914CAABEFD7E6A8BAB1F6"
     },
     {
       "column": 14,
@@ -711,8 +711,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c14_r05.webp",
-      "bytes": 3960,
-      "sha256": "E600BDD7448E794C8AC3FC9DFA855DC2996EAB1B7C34B9D018FAB4E843E09B4D"
+      "bytes": 40212,
+      "sha256": "71E40905EAB05CE58148AE9648B9EDCF90E01DE92224A895CDBAA9D9A7B602FE"
     },
     {
       "column": 15,
@@ -722,8 +722,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c15_r05.webp",
-      "bytes": 5414,
-      "sha256": "041375825F9778CD7006DC630142AB2B6ABB26DD2094D50E7433C6EB810BCEA2"
+      "bytes": 34592,
+      "sha256": "7ADB06252E9EB74781AF57E2CE010C921B6A77941425BBC77BAEE15ED2FC383F"
     },
     {
       "column": 16,
@@ -733,8 +733,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c16_r05.webp",
-      "bytes": 6410,
-      "sha256": "64B407BDFB7FD2E4CAB6138F7ABD53247E1878F7A9F93D6588AD9A4CF3429F50"
+      "bytes": 38968,
+      "sha256": "376C4CC566E5D02C10B6B476867F47833888EC34562705724CB2886AA3C42420"
     },
     {
       "column": 17,
@@ -744,8 +744,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c17_r05.webp",
-      "bytes": 6882,
-      "sha256": "A2004CDFCF3DCE305F8BB266FE744C6560784E8A01703032FCCC1BBE98454434"
+      "bytes": 48036,
+      "sha256": "034B85AB3D6FF6CC68401F90559414D153797C3171DCC41BAF1C07292D6C67AB"
     },
     {
       "column": 18,
@@ -755,8 +755,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c18_r05.webp",
-      "bytes": 4868,
-      "sha256": "CCAC575CED3AA5D2DA46DD5CDC92E7E0C8104A5A9129D53DACF51778282C0693"
+      "bytes": 64848,
+      "sha256": "08518F090855D03507DEDCD0D9858C21593995FD445AD9678E354BFF71FA251F"
     },
     {
       "column": 19,
@@ -766,8 +766,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c19_r05.webp",
-      "bytes": 5144,
-      "sha256": "92837BE1BA7ED3AD127FDC5DC16B606EFAEFB51AF028C4810C0C7098DAA81304"
+      "bytes": 39042,
+      "sha256": "D50BA076FBD15DB56486C32571219EF8A10C6F02812B1FE5E5C9C58F3B20EB4E"
     },
     {
       "column": 20,
@@ -777,8 +777,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c20_r05.webp",
-      "bytes": 4854,
-      "sha256": "A9E7FD1D4C13BF86B02CB70796010C4D9CABD2D71E546CC7576ECE7622DB3D14"
+      "bytes": 37004,
+      "sha256": "D5C270F532A5FC44904B09F43E6C9C8FA8850B16B9A2A9299C32059379DE8971"
     },
     {
       "column": 21,
@@ -788,8 +788,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c21_r05.webp",
-      "bytes": 4946,
-      "sha256": "DE3C2DFD3404E47D458F685F2F6D3C9673C09332FC46E56C135CCF6801BBE36B"
+      "bytes": 32244,
+      "sha256": "B2510F6FF96AAF69000D39BDF2FB220D987C60DD70B5A4BEEB72D6481D9C3B0C"
     },
     {
       "column": 22,
@@ -799,8 +799,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c22_r05.webp",
-      "bytes": 8218,
-      "sha256": "CFAD7B1B45A9D095FC8562B5F9F480B68C6AEF6F59030ECAA45C161552EE126F"
+      "bytes": 31256,
+      "sha256": "18886DB36A4FF2CC2C5858ADD9A40EBE1E5B2A8B74F136D5E614D733DF0902E8"
     },
     {
       "column": 8,
@@ -810,8 +810,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c08_r06.webp",
-      "bytes": 7654,
-      "sha256": "4F25E9D431D24F7E93C2E59EF83420E7F045D65AE84F687BB2D7B686618FE867"
+      "bytes": 80380,
+      "sha256": "1477C5B68DB663C025C1D96B67BDB25AA43D8B52336F4C196DA047D76D9A73B0"
     },
     {
       "column": 9,
@@ -821,8 +821,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c09_r06.webp",
-      "bytes": 10686,
-      "sha256": "C816C4912A858DB94AF143D4C8DBB604C34952DB97824693230826972737A48E"
+      "bytes": 75708,
+      "sha256": "1D552D3322DFAB772245E98A743290F707AF02E83B72B58232CB778B046E4FDB"
     },
     {
       "column": 10,
@@ -832,8 +832,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c10_r06.webp",
-      "bytes": 6816,
-      "sha256": "9AB2E3CD3EE3BAB6505D0D0A73E1F7FA05C9C044FE5362C353FD578BF86A3A98"
+      "bytes": 52718,
+      "sha256": "D877AB6430A186FDBD5F1494536DB6AC9D36D120DB1177E79A57EA1A84A69891"
     },
     {
       "column": 11,
@@ -843,8 +843,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c11_r06.webp",
-      "bytes": 4906,
-      "sha256": "66988AEAF58C292B49CA452801767FD0FC9973CB2BD2B2D377B016924B277B80"
+      "bytes": 39648,
+      "sha256": "4DCECE26ADDBE920906A044CF6B49C452EDC46DEB0ADB9BEAE001B1777678A67"
     },
     {
       "column": 12,
@@ -854,8 +854,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c12_r06.webp",
-      "bytes": 4624,
-      "sha256": "17354629B4BE125BAEC507AE8EFE3826A9841E2EC1F1E35C1744D5F225C293FB"
+      "bytes": 38788,
+      "sha256": "D33622CA2861C40A599092A7D32E34FC641A3C373BF4D854A65A932F4FB7EEEB"
     },
     {
       "column": 13,
@@ -865,8 +865,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c13_r06.webp",
-      "bytes": 4818,
-      "sha256": "929D40EC36ABB6ACC42A4D166586EE7D82C8B80DD9D689189B9015CC92262AE1"
+      "bytes": 46396,
+      "sha256": "7A52831A57C67939D7D36988FE65C6AC26C5F6F3A77C16FCB5E24DA75E7BDDB9"
     },
     {
       "column": 14,
@@ -876,8 +876,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c14_r06.webp",
-      "bytes": 5464,
-      "sha256": "56C4E8A59A6392BDBF4FE4465659439DAE59E751E550AA06FC48B975E8F839B6"
+      "bytes": 42482,
+      "sha256": "89D3E4C2D6F1CD7FB4CAF9123F9DA221CDEE31DEE4D02184A488FE1055019BA4"
     },
     {
       "column": 15,
@@ -887,8 +887,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c15_r06.webp",
-      "bytes": 5404,
-      "sha256": "CE106C8A52EFDC9FF2367C005F767B8C00B838E5EBA7ECDFD149F7AECEB262A1"
+      "bytes": 34668,
+      "sha256": "C835757744547F8278205C4885C40B9AE0B59DEE3EE5307AD8B9885B1B319712"
     },
     {
       "column": 16,
@@ -898,8 +898,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c16_r06.webp",
-      "bytes": 5830,
-      "sha256": "6994D38FA81830BA29EF601FB0B738BFC27319E78A49694629F9949550B8A914"
+      "bytes": 32182,
+      "sha256": "10EC7B1A39D5DC67D779E302B24B254EF6AAA56E45DA465A5509401864244522"
     },
     {
       "column": 17,
@@ -909,8 +909,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c17_r06.webp",
-      "bytes": 6140,
-      "sha256": "9B3687579AE21D263530A119753E569AE5E2A8DACFC5385749F2C586F99D675B"
+      "bytes": 27180,
+      "sha256": "65132039AC41AB28844770B98462DEFD7594337623E8B768BB20581EFCFF8726"
     },
     {
       "column": 18,
@@ -920,8 +920,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c18_r06.webp",
-      "bytes": 5014,
-      "sha256": "3AFE2A474F6C92A6E939D4C597AADAFB3860D4DFEA25DF4158A5CE935158C276"
+      "bytes": 39896,
+      "sha256": "A7FC18C0F0AFF53077B665F42529817F1C10A86B65678CAFC4FA35E9D90FD300"
     },
     {
       "column": 19,
@@ -931,8 +931,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c19_r06.webp",
-      "bytes": 6028,
-      "sha256": "6E35A129415E94DA183C5DD309CE9DBD6CDFFE09AC0098246AD76B54F8FD028F"
+      "bytes": 32098,
+      "sha256": "6F6A0B4B0E05BB1BE4FB2705108A005C267B0C29555B997A212CB325096A594B"
     },
     {
       "column": 20,
@@ -942,8 +942,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c20_r06.webp",
-      "bytes": 6938,
-      "sha256": "E52D976AF24CDBF8CF189C80C064FDBDE975898F9FED6535FC711EEB72C81AEA"
+      "bytes": 38464,
+      "sha256": "AA27EED08FB6A97F00D6C258CFC4099AEC667EB610551C0C0A16802E8AC19D1A"
     },
     {
       "column": 21,
@@ -953,8 +953,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c21_r06.webp",
-      "bytes": 9184,
-      "sha256": "56B4B9B58100490895836371E20AA12DF67915D890A43B5919FB1F1AC25BCC58"
+      "bytes": 45828,
+      "sha256": "7258998F2469E3DCD750BC22F4EEED551050A6770B371C4D1B08101DC0C093CD"
     },
     {
       "column": 22,
@@ -964,8 +964,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c22_r06.webp",
-      "bytes": 8864,
-      "sha256": "5C7A5ED9598FED8526B3C2E8AD25BA3E77430EB5FD4D0626BAF6B9EFD0CFAAB8"
+      "bytes": 41056,
+      "sha256": "BF8099A980A9875279AEC4F1D26B15A87786403BC7CD9100A6896967D94BE54D"
     },
     {
       "column": 23,
@@ -975,8 +975,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c23_r06.webp",
-      "bytes": 7730,
-      "sha256": "117BE6845340C8F4856997C40C2CF5A0B7E20418DFBC00B030AFFDF4A3600677"
+      "bytes": 33062,
+      "sha256": "6A541D322F4B33714648D9EAEB09AA129EF8437AFCD0DACD0174F3BAD1E39023"
     },
     {
       "column": 24,
@@ -986,8 +986,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c24_r06.webp",
-      "bytes": 3672,
-      "sha256": "B0A1A8262B9B78F2B24CFB3EF20BCFF4D21E2FC419A9E8A8AC61D5FBBA7C19EC"
+      "bytes": 10786,
+      "sha256": "C7F0A1F634D4BE04DF3E2C1CFF957B7F5BDFC2D5FE4DF1F9C43916CE968CAB6B"
     },
     {
       "column": 2,
@@ -997,8 +997,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c02_r07.webp",
-      "bytes": 896,
-      "sha256": "D779775C91FB76AB116254E838C8379BBA219CC4803E2C3D85DD558D3BA63DC8"
+      "bytes": 1694,
+      "sha256": "668F5BB75C3D1D28DDA904DB67D7A8533CF773DF0542CB620F23CF61324CED9F"
     },
     {
       "column": 3,
@@ -1008,8 +1008,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c03_r07.webp",
-      "bytes": 4060,
-      "sha256": "9C444F97F03C488732E2C59AF87203469BEBE56F159B67A1358A460DE65A94AC"
+      "bytes": 16602,
+      "sha256": "CD80D4AE86034B6B202D6C089D2C2ACBC856D6C8ED479DC0DBD3C005DEEA7356"
     },
     {
       "column": 4,
@@ -1019,8 +1019,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c04_r07.webp",
-      "bytes": 908,
-      "sha256": "5E885C1AC87974DB9B2FE3CA58935923FD7B539626453E152807522CA9AC7562"
+      "bytes": 1630,
+      "sha256": "339CC04785841C64A4534C1BC3995CA22A503E59A712FF95DA4E7B890E9DFD90"
     },
     {
       "column": 7,
@@ -1030,8 +1030,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c07_r07.webp",
-      "bytes": 780,
-      "sha256": "CECEC3F2289176CFA918CC37FFDE10C3698E02095967C73CAE2B1ABB27F439EE"
+      "bytes": 2096,
+      "sha256": "A417530826AB1F7A9B860C42887C4AE235D36C13F80266DF3B6D2B2EDB143028"
     },
     {
       "column": 8,
@@ -1041,8 +1041,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c08_r07.webp",
-      "bytes": 10356,
-      "sha256": "FC6F0D69E05A939ED134FEA342A091B973B893C44A6BC366CD4917664E944EFE"
+      "bytes": 75036,
+      "sha256": "C0882082AB228A98E9BDE9B2C5975A4E5399D077A826CBA926DC976D82A4FC3B"
     },
     {
       "column": 9,
@@ -1052,8 +1052,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c09_r07.webp",
-      "bytes": 9712,
-      "sha256": "2ED2EDCB7C18313BCCBCE6D96B963D64CE061B2E9F5DA9E3BF9B24B496258270"
+      "bytes": 61572,
+      "sha256": "3C95EAA8392BA4AF3845AF6D06A51395C131D27BD9E50F78BEB53865F95114F7"
     },
     {
       "column": 10,
@@ -1063,8 +1063,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c10_r07.webp",
-      "bytes": 5868,
-      "sha256": "E2BE6233F710F4FFAF510C0151B01A5E20BB92F500D134086741742E18753013"
+      "bytes": 47114,
+      "sha256": "D695F074BFD3B0D6604714698EDFD00877842B381E159EE81BD051166EA02628"
     },
     {
       "column": 11,
@@ -1074,8 +1074,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c11_r07.webp",
-      "bytes": 6378,
-      "sha256": "862D3972A260ADFFBF359A3F5808CF044D369F8FB03D2C58438C0CF53C96FED4"
+      "bytes": 52136,
+      "sha256": "67A36C0368A6ED57A0FCEBD8F026B9EDE7D5D868B23E0D9CB17AE6796D241DE9"
     },
     {
       "column": 12,
@@ -1085,8 +1085,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c12_r07.webp",
-      "bytes": 5730,
-      "sha256": "8432CDF11DC170B382B970D6B50B89908838FA121B740BB7CAB134BDD281CF76"
+      "bytes": 35140,
+      "sha256": "79D7A004ED3D431FF4F727BE4ED0C76DF2A012187A4A369FE7426BA0509CB68D"
     },
     {
       "column": 13,
@@ -1096,8 +1096,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c13_r07.webp",
-      "bytes": 5226,
-      "sha256": "FC8BBB4DC338E0348FA4D720686ACC7A540C03E285145AC032B3DBBA06FCD66C"
+      "bytes": 43346,
+      "sha256": "55879D190271B58D89BAC119E2E8F0D8E91B56C51A6B8EE8CB0EBE1DEEC489CE"
     },
     {
       "column": 14,
@@ -1107,8 +1107,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c14_r07.webp",
-      "bytes": 6822,
-      "sha256": "2E74BED0007501709E4EE3A581151A0227F36ECEB6A44FDD311124A182705DE1"
+      "bytes": 44952,
+      "sha256": "36A1B22B759303942F0F09D0E7FCF21BA79632B2340309D8CBC8BD7548C20D6E"
     },
     {
       "column": 15,
@@ -1118,8 +1118,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c15_r07.webp",
-      "bytes": 6818,
-      "sha256": "DEDA0FC84306B6DCFF99C62D0FB48159A57DE9434DFC3EA52461EC6B2B135509"
+      "bytes": 37222,
+      "sha256": "7A757AC240E1C5BB3F30EE9A0ABF8B9EC9035BC9FCE886835D93A737232ADB29"
     },
     {
       "column": 16,
@@ -1129,8 +1129,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c16_r07.webp",
-      "bytes": 5712,
-      "sha256": "3C0AD9C78D11CBB56821BAE0AA09CA52A68EF75353B2E3706BECAC75B0A36E35"
+      "bytes": 31676,
+      "sha256": "1050768C83B7601A9B7B3387F399533E4551AD76D11017F0851C1F56BD82142E"
     },
     {
       "column": 17,
@@ -1140,8 +1140,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c17_r07.webp",
-      "bytes": 6902,
-      "sha256": "A7B5AD0B11F0AAE660BBD61C057943170EA581BFE126E67B3C62DB4CB6BF2919"
+      "bytes": 38908,
+      "sha256": "E34230FDFC5ECE9A00792D09997B23C8B8EAB31514D6EF5FF6E5CF2B26CB044E"
     },
     {
       "column": 18,
@@ -1151,8 +1151,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c18_r07.webp",
-      "bytes": 8194,
-      "sha256": "9A03989D54BD76BC9F6F2CB05D39B913E10BA31EE98AFA99751D3E27CADF7D24"
+      "bytes": 42930,
+      "sha256": "67B53B99130FB6A842BB5D922E3AEBFAF2BC81EEA96188780131CC17BCB24CE6"
     },
     {
       "column": 19,
@@ -1162,8 +1162,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c19_r07.webp",
-      "bytes": 7106,
-      "sha256": "EBD9638248887B1D7C484FDB0B340C4A5C2A5CED0FE7EDF4F31019703575B59B"
+      "bytes": 48598,
+      "sha256": "BFEAF56FCD6A00920D01309E676EF5BAC553760BCE33E3ACD6FDF11185D62331"
     },
     {
       "column": 20,
@@ -1173,8 +1173,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c20_r07.webp",
-      "bytes": 8094,
-      "sha256": "42041773DCA4E52A48EC512154E1310479ABA782B57D4E310D38BB59399D4C84"
+      "bytes": 60370,
+      "sha256": "685B9F849F607B249B535CA5FD3086AA751C6AE778FBA0C830E083BD0DA601CA"
     },
     {
       "column": 21,
@@ -1184,8 +1184,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c21_r07.webp",
-      "bytes": 7056,
-      "sha256": "7114C55AE641ABA1D16AEA6AB037B372EC54F246883B0CABEC320E2F85E20134"
+      "bytes": 59654,
+      "sha256": "1C4294B4083C44919A23FCA87355614F4DE10FD9A652C1C7C1A6DFB60C9C18C6"
     },
     {
       "column": 22,
@@ -1195,8 +1195,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c22_r07.webp",
-      "bytes": 7088,
-      "sha256": "B14935A79E23B87E2D241E42C345BC0CFC317D8CE3034E5FD3DBB1A0BD9D0305"
+      "bytes": 55954,
+      "sha256": "1D3172D23FE8D6F1281D60D5E99F36D23746BFEADF0354CCD9E29D5741C5A497"
     },
     {
       "column": 23,
@@ -1206,8 +1206,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c23_r07.webp",
-      "bytes": 8060,
-      "sha256": "2771FD2EA5C1D3515270B9718B1F6C0CBBD89876980AE6E119B3E7863ED0F088"
+      "bytes": 61862,
+      "sha256": "22F6092C304CCA268B11286420B1B0CB8F9185094DFC070775E3DC0BBF730207"
     },
     {
       "column": 24,
@@ -1217,8 +1217,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c24_r07.webp",
-      "bytes": 8828,
-      "sha256": "6411993DE75F3C9FE46CA9EF2999D53058099FA6ADF47FE6BA83A55868AA9E41"
+      "bytes": 58198,
+      "sha256": "1E37D4E17AACC7784399EC45D2B369D5FDBEB9694C1243732F76F85E6AC8CD26"
     },
     {
       "column": 25,
@@ -1228,8 +1228,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c25_r07.webp",
-      "bytes": 6372,
-      "sha256": "0330ED4DF268243A2542F9B4D5BE49553E2B999EDCB5DBFF4B0BA7A1B887C85B"
+      "bytes": 31396,
+      "sha256": "2C62C4D347D0E925605465D309370D2DD5312F8EC106241EE3282077B2E93DFC"
     },
     {
       "column": 26,
@@ -1239,8 +1239,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c26_r07.webp",
-      "bytes": 3544,
-      "sha256": "1DC2A644CB778A7F84C901F4710442F771DE8DA8B5FC25041362E83294B84B32"
+      "bytes": 12014,
+      "sha256": "8BF72DAA10AC099F504FED99DE6670AEA8BEB231B39EB47817F4716DF346246A"
     },
     {
       "column": 27,
@@ -1250,8 +1250,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c27_r07.webp",
-      "bytes": 900,
-      "sha256": "C0DC946BE54604BA215097FC8E2AFBE7FA003EA7E4637938435004A754A039EF"
+      "bytes": 1110,
+      "sha256": "B04F7F48566186F0D780F094AD272018FDC641F2BBF536E1C5F484BEBEE0B6CC"
     },
     {
       "column": 7,
@@ -1261,8 +1261,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c07_r08.webp",
-      "bytes": 728,
-      "sha256": "BFD58890E5C7EA5955C57FAA4118346F69A29BEF38A148E7DC30F30A092F5903"
+      "bytes": 1046,
+      "sha256": "E139D21D442700701538AA2B835FBF9E7FAD0B9171C38C08BB7150D3038B2810"
     },
     {
       "column": 8,
@@ -1272,8 +1272,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c08_r08.webp",
-      "bytes": 10980,
-      "sha256": "13922A8B6E915513F5EED27414DBBED6448E3078B01A700D198995DFC17CECAC"
+      "bytes": 71936,
+      "sha256": "E34C4F25458F42A7F53C087B8CBBB28CE0F3EC6F581A2080D5CDE489B8674DD9"
     },
     {
       "column": 9,
@@ -1283,8 +1283,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c09_r08.webp",
-      "bytes": 9634,
-      "sha256": "56A5D282C149AE0EF1BDEE5324808BC8A8F73D2B390ACD986642E8E005271732"
+      "bytes": 65310,
+      "sha256": "46EE2C8605BB8DDFC5D40FFE385F84D6F5FC6728AFE146E33772E89E418B853B"
     },
     {
       "column": 10,
@@ -1294,8 +1294,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c10_r08.webp",
-      "bytes": 6012,
-      "sha256": "49410392304D2BCAD6D42960EFF46D87380E9A10B82EBB3504701673EC9277E0"
+      "bytes": 33580,
+      "sha256": "20DC0852581233C2C77B86045F006EECC30CAD132EACEFFC700C2EF9D15FE6FE"
     },
     {
       "column": 11,
@@ -1305,8 +1305,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c11_r08.webp",
-      "bytes": 6192,
-      "sha256": "F8F8EEC56BF418AAC456E3BF22E588C76207D423114CD80A675269FF3FA9E64D"
+      "bytes": 39246,
+      "sha256": "937844AD75B5D37351A92254E12FDDF634333643FA70AC18B3FDD56A1F083588"
     },
     {
       "column": 12,
@@ -1316,8 +1316,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c12_r08.webp",
-      "bytes": 4896,
-      "sha256": "C1CB9B73E87DDD8FDC1C3E21901CC1E2725F5CF69FAFB5C5A9479D38A9F69E27"
+      "bytes": 23354,
+      "sha256": "91A7935C1BBCE00CDBC76C40447D6C9823B7F25879C39A9A937C16AF1EFDA523"
     },
     {
       "column": 13,
@@ -1327,8 +1327,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c13_r08.webp",
-      "bytes": 5022,
-      "sha256": "2AAAA530D96257F0B8FD05F847A6EB9E8A1C69300AA801C718E8EB0598C9F151"
+      "bytes": 38938,
+      "sha256": "B74CCF260CF529ADA1732B0000DBF25FA1BB87FE669871A3AC81141DEADFBB35"
     },
     {
       "column": 14,
@@ -1338,8 +1338,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c14_r08.webp",
-      "bytes": 5054,
-      "sha256": "F55B0B9B8447256BAA7AE8171ABBC795B20064C900E4DE9BE39578FBA0107BBD"
+      "bytes": 34216,
+      "sha256": "65AAF176F8ED8C15B775C3446BA22356601D874A4A0DDA177FC4A9516301D625"
     },
     {
       "column": 15,
@@ -1349,8 +1349,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c15_r08.webp",
-      "bytes": 5230,
-      "sha256": "6992A28EE7F6195857616554C8963C0D4C71384338106362BD7FFB1E5D565BB6"
+      "bytes": 28212,
+      "sha256": "7427318A96EE681FBD084B9A912FB5FB013516DF462B03C7C986A31BD68CDB7E"
     },
     {
       "column": 16,
@@ -1360,8 +1360,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c16_r08.webp",
-      "bytes": 6412,
-      "sha256": "47120D9BFDCD53C513A33C20D0449CCE19EC10F2EE82ECEBAD1486BA88BE57E0"
+      "bytes": 23438,
+      "sha256": "C4E7F8F278B22BCE336A1513717B1681C2585256244C42C25954EF2A7B10C2B2"
     },
     {
       "column": 17,
@@ -1371,8 +1371,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c17_r08.webp",
-      "bytes": 5894,
-      "sha256": "B4022C02A7B1081971EC6A13686E167CB448221468A50A7A1385DFDBDC79147B"
+      "bytes": 23346,
+      "sha256": "EC05C5AACBF0413BA0D53D5B6B818AACD4E17568F1C83AD2DDB5416F6AF2BFD9"
     },
     {
       "column": 18,
@@ -1382,8 +1382,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c18_r08.webp",
-      "bytes": 4240,
-      "sha256": "C3E233CC7803F8DB978E5C2D5C39653496647DA3C82C57AC9A09053AB30E01BD"
+      "bytes": 26212,
+      "sha256": "4E886D6EEF0E9F15466294B5C0A4714FD79C8E13E822A80034084F087ADD6EF4"
     },
     {
       "column": 19,
@@ -1393,8 +1393,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c19_r08.webp",
-      "bytes": 4292,
-      "sha256": "29029DD876A01F4122716DA7AC20F1CF536EDAB954AEB144BDE02A936FBD7BD9"
+      "bytes": 53982,
+      "sha256": "6C7F973E146024DB04AFA1F871F2FD16F97F8B060B3E5703EF39455C40A2C43B"
     },
     {
       "column": 20,
@@ -1404,8 +1404,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c20_r08.webp",
-      "bytes": 3830,
-      "sha256": "EA8AE7639D85AE634125E80C9CF889E8E74B23CBFA04B5352B35B11C8613A764"
+      "bytes": 51354,
+      "sha256": "1140592CA59C297A307D694DBC7BD106E6043B6886E0D192B068A415B442217C"
     },
     {
       "column": 21,
@@ -1415,8 +1415,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c21_r08.webp",
-      "bytes": 5440,
-      "sha256": "93BB2C59D9335C81C09388E51E063DE62691F3C7075DAF04D0EB826411F99675"
+      "bytes": 49636,
+      "sha256": "0B6BAFD4C268355B82CD000482907BA250EE9BD0F13260E469BE1970853EA398"
     },
     {
       "column": 22,
@@ -1426,8 +1426,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c22_r08.webp",
-      "bytes": 8874,
-      "sha256": "EDD58F1841258274D93F3EFBA9404F2CA45F59B4E7354270FB5B6BEE72BA52A8"
+      "bytes": 70956,
+      "sha256": "77910BEF2C51FDDF6822633320742008382408D6707FA5181E2C6CAEAD13DFEC"
     },
     {
       "column": 23,
@@ -1437,8 +1437,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c23_r08.webp",
-      "bytes": 8848,
-      "sha256": "27C858157DF7BA5A1667A37505499B17CF62E3CB9B90929BCB91BB42CA939682"
+      "bytes": 75450,
+      "sha256": "6E4BDFC77A85CCCBC44E2B6000939FE309DA4F1A3B7EDBA05012AF34451750E0"
     },
     {
       "column": 24,
@@ -1448,8 +1448,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c24_r08.webp",
-      "bytes": 7170,
-      "sha256": "AB773433842767D7D33C4FC80AF21BC95D7E57DCE7D7CB128E71094550FDD89A"
+      "bytes": 67502,
+      "sha256": "EE4AB394CD0898C9F994AA1982371336086240FD08B657FEA2CEB0CB2C70FC67"
     },
     {
       "column": 25,
@@ -1459,8 +1459,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c25_r08.webp",
-      "bytes": 6810,
-      "sha256": "9123BCDDAAE97CC85ACE3B337892D7438FE9BF981CE32AE622A03453378D6724"
+      "bytes": 69610,
+      "sha256": "F930CE4155F5E5DD09F221450414702133500560A607D7604AFF82FB723271A7"
     },
     {
       "column": 26,
@@ -1470,8 +1470,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c26_r08.webp",
-      "bytes": 8022,
-      "sha256": "8A05C6E43FC804A6CE65F26956AFFF76C88F7BA50817CBBD33BE2F7537F538CA"
+      "bytes": 74808,
+      "sha256": "B800A29B617782C29B97455DF1C05F3790EA56E6653E1BC485C7DDEA8F9F51F6"
     },
     {
       "column": 27,
@@ -1481,8 +1481,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c27_r08.webp",
-      "bytes": 8662,
-      "sha256": "BB4BD077D41A2ECD31D733A13850320A72148964FCAAAEF67FAA232DBA631723"
+      "bytes": 53532,
+      "sha256": "55E296668C674842E3EEC01ED166C6BC7B798C4E93BD0EBD7C9F24E32E209458"
     },
     {
       "column": 28,
@@ -1492,8 +1492,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c28_r08.webp",
-      "bytes": 1112,
-      "sha256": "FD40853F47DBBF44DA8910C1EB30D1B3093F518E5E704805E891B8B719E7F751"
+      "bytes": 1478,
+      "sha256": "EAB91FB8AF96FCE4FD2B52FDE6833FBC06A4E3BC30217EAAD63635CFAB0DD047"
     },
     {
       "column": 8,
@@ -1503,8 +1503,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c08_r09.webp",
-      "bytes": 7472,
-      "sha256": "DDB9561BD78B8E5C2D3222C1C786FCDD89F6C0529D01057F1F12E5E27D9E8B57"
+      "bytes": 44008,
+      "sha256": "A966B82DA98D2A64063D714B661055D2067A4BCD67850172B62473181671332F"
     },
     {
       "column": 9,
@@ -1514,8 +1514,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c09_r09.webp",
-      "bytes": 12082,
-      "sha256": "4DDD7A307AAC6AD961E254CC1F389C23A1E642E7D02ABF3A12FDC8A3A7CCFB8B"
+      "bytes": 83942,
+      "sha256": "642ED1317A34679765AC76EC834282CF393710AFF6DE9BA3954AFE135738C621"
     },
     {
       "column": 10,
@@ -1525,8 +1525,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c10_r09.webp",
-      "bytes": 7660,
-      "sha256": "66E3926E9DC71A21104339E561B4273ED232B8DF3B8BE1D88C7501E1A182F4C1"
+      "bytes": 50416,
+      "sha256": "B2051BF1D933FBE20D67052BD4F78404C9B89131D8607FA571A65FD51BA1D9CE"
     },
     {
       "column": 11,
@@ -1536,8 +1536,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c11_r09.webp",
-      "bytes": 5042,
-      "sha256": "AD8C910F87A01429E9B611411293D77222D5808649DC91BCCE57AEA51289ED3A"
+      "bytes": 31806,
+      "sha256": "F035D1DC9F99730A52BF24DEDA64588E12A650DDC64E7C3AAD26631D9D65B4E1"
     },
     {
       "column": 12,
@@ -1547,8 +1547,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c12_r09.webp",
-      "bytes": 5364,
-      "sha256": "877C21AA21668707993833A94A0B14E56D17FC99BCC0C6C8B17E55AC1F390567"
+      "bytes": 37636,
+      "sha256": "2CC953C041D2E85AF0E1A3BE12557E65C856B4C9121AB8959FD96F506579133F"
     },
     {
       "column": 13,
@@ -1558,8 +1558,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c13_r09.webp",
-      "bytes": 4878,
-      "sha256": "4760CFEC17A742D7D0BCDE1FDD933520F7AD0B0FC4E42A4C18B19C0889C076FD"
+      "bytes": 30190,
+      "sha256": "B7AA2B55546FA26F4E394509088D08617F3864BA3759531C9A9B48E90C35BF6D"
     },
     {
       "column": 14,
@@ -1569,8 +1569,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c14_r09.webp",
-      "bytes": 4070,
-      "sha256": "12621337374C45836DDE736B10550CA491864188A369DF9FC2220976AB69D6C3"
+      "bytes": 26544,
+      "sha256": "721E3B772ACC2B956F9C298F370D83806CD26E08A77122D8B212498657B29D8D"
     },
     {
       "column": 15,
@@ -1580,8 +1580,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c15_r09.webp",
-      "bytes": 4594,
-      "sha256": "CC02FB99282C5403E57B1ABFC8DA454CEB9785D36F4D9E5B8FF4D9D2FB8DDDCA"
+      "bytes": 28620,
+      "sha256": "91A4B03596312AE9B67B6C1233EBC7C9BEE1FBFD4E0139ECFF10D06564539DCF"
     },
     {
       "column": 16,
@@ -1591,8 +1591,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c16_r09.webp",
-      "bytes": 5524,
-      "sha256": "61C7FAF5E1964C227AF5A3C805249254373AFC8E1DF2AF6DAE987095A8F39E1E"
+      "bytes": 29214,
+      "sha256": "B7ACFFCC4832EB51852C48DE2EC1B8FD849002EB361047E387A541522A3BB7F9"
     },
     {
       "column": 17,
@@ -1602,8 +1602,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c17_r09.webp",
-      "bytes": 4382,
-      "sha256": "4F6C7EF92DC4927FD429423FA29A632BFC56B90D1B06592368FF04A7A9C4B270"
+      "bytes": 30168,
+      "sha256": "E4E99264345F3016036585D77C18DDB185EFA6888D6517154F6D7C795296639B"
     },
     {
       "column": 18,
@@ -1613,8 +1613,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c18_r09.webp",
-      "bytes": 4018,
-      "sha256": "9F4EA1C78E6502149D406933779FF6D16F8A2BB364764F9058EC9618860CC884"
+      "bytes": 27326,
+      "sha256": "03DEEC4BDD699D0BADD7BF65AE37773E7A80AD4DE1E8176C8136AB9CF76FC57E"
     },
     {
       "column": 19,
@@ -1624,8 +1624,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c19_r09.webp",
-      "bytes": 4956,
-      "sha256": "C43198FB0BEE28E66CDDA4CC289C7DD055A998633D8A5680076F8339AFE9AE46"
+      "bytes": 45312,
+      "sha256": "BB9997020FBC46C6D6CA3140CBF6C4D2F51EEA35F00B0E9176F2F5824C662109"
     },
     {
       "column": 20,
@@ -1635,8 +1635,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c20_r09.webp",
-      "bytes": 3920,
-      "sha256": "7134E28045752B8F8F877E2FCDBDC15D535B742BBFDF35D7977193C912CB2FE6"
+      "bytes": 31934,
+      "sha256": "0E81A54A7D27E8AD31EFBC316934563899C8F229E9B4E8430DC9552EFA4FB2DB"
     },
     {
       "column": 21,
@@ -1646,8 +1646,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c21_r09.webp",
-      "bytes": 6488,
-      "sha256": "40BFD39E466B4DDB4D3FC8B3E2FD1C96A1FCDF1B0B060897BDA99CAD72761766"
+      "bytes": 42000,
+      "sha256": "417E844DB8540EBF37CCD37406FFA081868FD6BAE63B6B95A164214138647362"
     },
     {
       "column": 22,
@@ -1657,8 +1657,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c22_r09.webp",
-      "bytes": 9404,
-      "sha256": "498028F4C60D00FD7EBE423EC02866ACD843BFD6342EFC648628341B0B72FBF3"
+      "bytes": 73288,
+      "sha256": "12D39234241ECB56DB5C21B55FAA61D4FC1DDB1832A7CDA99B1EA370C31F61EA"
     },
     {
       "column": 23,
@@ -1668,8 +1668,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c23_r09.webp",
-      "bytes": 9898,
-      "sha256": "6AD52D2E64C6660D36B026055AB40FC47AF448468C8FCECF9EE43E15A47A9BA3"
+      "bytes": 77782,
+      "sha256": "97C69F76BC17893F96D33D3187D1419E71E986BBD1B428308E1ED05BFF42DC11"
     },
     {
       "column": 24,
@@ -1679,8 +1679,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c24_r09.webp",
-      "bytes": 9132,
-      "sha256": "FFE83EAEEF28F22B1FECECBD69B9032AC771D10A689C7D1D9F66F20DFBB91238"
+      "bytes": 74450,
+      "sha256": "75752665F200C8B4D23D42DC5D0C548D9A6F14B6000F996E8FCF71B93BFF89A2"
     },
     {
       "column": 25,
@@ -1690,8 +1690,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c25_r09.webp",
-      "bytes": 7294,
-      "sha256": "4C1B0BC9AC6691D3259ADD196904E7EA5FC81B96E54755E5BFEB4B85A3A04B46"
+      "bytes": 69820,
+      "sha256": "724B1631179EEBC1DC8381C933DE36509BC10D983A862EF58D06D2CC170293EC"
     },
     {
       "column": 26,
@@ -1701,8 +1701,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c26_r09.webp",
-      "bytes": 8686,
-      "sha256": "1EB27504BF8F6215915DED2346E54C7E5AB466CC49B53E5B5BF9FE471DE1F621"
+      "bytes": 82002,
+      "sha256": "A835CB2AB48AF2BE7FD135CAC1CE7FCCD062CD6D0D219208D84EEC63B5A34B3E"
     },
     {
       "column": 27,
@@ -1712,8 +1712,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c27_r09.webp",
-      "bytes": 10428,
-      "sha256": "6C06487363737209010850F58098F4B28B84DD3D7A8ED3DF921F5A94B48EA945"
+      "bytes": 93486,
+      "sha256": "EBBEF75C7B66C4746F3C408395CBA36F1DCAA6F3A07CE47D77EFF4E090177296"
     },
     {
       "column": 28,
@@ -1723,8 +1723,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c28_r09.webp",
-      "bytes": 12980,
-      "sha256": "A0695AFF4D4C0E2ACC2DB0E305059C11975B8811578923C868E9BBCEA7F12503"
+      "bytes": 82354,
+      "sha256": "0EAC9E079A6B51BFA2B0C88D4B086F0D06FAA7580E22412CD8DE46E990FF93D9"
     },
     {
       "column": 29,
@@ -1734,8 +1734,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c29_r09.webp",
-      "bytes": 1216,
-      "sha256": "0B188364337821AB0083BB51977A44C18067F024BCDE6BABE3BB62AC878D0CBF"
+      "bytes": 2774,
+      "sha256": "31AF03D0D3118CE188654C44AA4B600B2A93094BEAA0BBD3C6AB43D0DE45268E"
     },
     {
       "column": 8,
@@ -1745,8 +1745,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c08_r10.webp",
-      "bytes": 872,
-      "sha256": "3118BEFA518E76DB4C5E8CFF327DEC40BD1A6C0E9991DE68447BF7A8DE72E36B"
+      "bytes": 830,
+      "sha256": "BE4F4195A2B750CBAD85A26F23C0A70FC78AF1EA928D9CA71F2CE9C0EC94F460"
     },
     {
       "column": 9,
@@ -1756,8 +1756,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c09_r10.webp",
-      "bytes": 10744,
-      "sha256": "324B27E762D8B8F920DEC5F2965CCDE1E3221E8FB637D3EC27CB9D6A41C2C560"
+      "bytes": 55768,
+      "sha256": "49C84200D95551255CA8B8B3582DC261A617D17423C33A2305D860EB8BE32117"
     },
     {
       "column": 10,
@@ -1767,8 +1767,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c10_r10.webp",
-      "bytes": 10496,
-      "sha256": "4564511ABD52EC798DAC96E0A2A458915D2EEEEF111044FD90F79DFBF00B0DA6"
+      "bytes": 77668,
+      "sha256": "F76FAC4EFE28BE9DF3F89BF251DEF5B7F7432077F203E70240D5FAC952070B3A"
     },
     {
       "column": 11,
@@ -1778,8 +1778,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c11_r10.webp",
-      "bytes": 6060,
-      "sha256": "34C4998C7FEA86516DE86CFC4910BB772A11B1D34FF8A693B04F1B0616D6F04C"
+      "bytes": 42060,
+      "sha256": "10DE61FDC17849F4948C03FBB425FBCF416582AFC2302783266D5EF79D7C52D9"
     },
     {
       "column": 12,
@@ -1789,8 +1789,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c12_r10.webp",
-      "bytes": 3870,
-      "sha256": "1CFC4436AA75CC8343B854223C2B8728B8E8170B107BD0F6850BBC4411F5700A"
+      "bytes": 37812,
+      "sha256": "7199DB017D59656737477C57E986D6BB05031EC3D7C7BCD6B3FB101EA0768AB6"
     },
     {
       "column": 13,
@@ -1800,8 +1800,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c13_r10.webp",
-      "bytes": 4542,
-      "sha256": "48C25AEC3772034BBA8A4BD56F69014E91B2A172399F9BCED7757F615703F542"
+      "bytes": 32872,
+      "sha256": "E369E89C5E15DCF3C5A841B51F9BFBBECD468F5B965ED2A2C5E624EC4A2F0C8D"
     },
     {
       "column": 14,
@@ -1811,8 +1811,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c14_r10.webp",
-      "bytes": 6782,
-      "sha256": "82607BFE6637790DD21C45148D7E344D7F60A40FD4D9598E2140B36BC61B91BA"
+      "bytes": 50068,
+      "sha256": "5DFCBB7EE509F6DEEAB64A0EF7A092A30EDFBFD5109CEE13E168E7A86EF9D82B"
     },
     {
       "column": 15,
@@ -1822,8 +1822,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c15_r10.webp",
-      "bytes": 6196,
-      "sha256": "9EE901BBB8A1105E765AFAAEA22F97D027DE979BF2EE958027853E786A49FC80"
+      "bytes": 57108,
+      "sha256": "B6B341FC44D5A7C56D3D9926560E503E41858F1272E8889F9BD63C8B27FC649A"
     },
     {
       "column": 16,
@@ -1833,8 +1833,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c16_r10.webp",
-      "bytes": 8214,
-      "sha256": "5053471A8EF7F82F86E0547BAE967FB4362E80CD2B4002DCB5AAD49AB910A9CE"
+      "bytes": 69490,
+      "sha256": "00A40D08E66BF294BAA5A26A468E512F2D073544EF4BE6DC38ECB30FB2D7C08C"
     },
     {
       "column": 17,
@@ -1844,8 +1844,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c17_r10.webp",
-      "bytes": 5448,
-      "sha256": "84C374A78832647272717419D4A5AB5A5F73DDEA7BD5798AC047E5C9F746AEAE"
+      "bytes": 33616,
+      "sha256": "283E52B74D03011B7C55D867D3B6E5180C670E2E6F7AC1990A7A279C6C773D1A"
     },
     {
       "column": 18,
@@ -1855,8 +1855,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c18_r10.webp",
-      "bytes": 6802,
-      "sha256": "F4F09F5B5A64CAE3138B9A14D2BA003DD38053F595364CA59F04E997757ED00B"
+      "bytes": 49914,
+      "sha256": "DF740672405959E7116A15C95B6E8580E2E987BC224FF83717F45DD503DC87DE"
     },
     {
       "column": 19,
@@ -1866,8 +1866,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c19_r10.webp",
-      "bytes": 8262,
-      "sha256": "950BB7E165CC2CC72549BBBB1753C2D42AB266AF4DB969B117311DF6F16AA354"
+      "bytes": 57742,
+      "sha256": "14413B236981CBF47D7697AD2C61E830B5AF716E5FF4E43A95FD6F46AEA69DE1"
     },
     {
       "column": 20,
@@ -1877,8 +1877,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c20_r10.webp",
-      "bytes": 5842,
-      "sha256": "E666E87B95AECCCDCC10BDE4B329ECCA61477AE115AC8D18C0C5E71579C24449"
+      "bytes": 37512,
+      "sha256": "612B125B1A8CF0F6BD02305E9B4EE25DA0D943F29FE6B7F99919020945C2F4E0"
     },
     {
       "column": 21,
@@ -1888,8 +1888,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c21_r10.webp",
-      "bytes": 9160,
-      "sha256": "3C56A1C50130AD33363A6DB922587BB7B565BDADF71C3982901D23A74B9BE839"
+      "bytes": 57826,
+      "sha256": "E188B36B86CE864092242C4C063C03BF3F3D47F8F257647FC85CE6C11C76772C"
     },
     {
       "column": 22,
@@ -1899,8 +1899,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c22_r10.webp",
-      "bytes": 9542,
-      "sha256": "0D49DDC95DC2E1B7FC0C555C010A1000D12ACFA035D437BB2DE80E7ED57849EE"
+      "bytes": 77900,
+      "sha256": "9A6A9D81EED53719DF107A86EAD31C5B888A9923CC9F82EFF481E291555C3ACD"
     },
     {
       "column": 23,
@@ -1910,8 +1910,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c23_r10.webp",
-      "bytes": 11414,
-      "sha256": "4D0F020DCB76C4CBAB4ECB92A87962B4664400417BE749FBD500855BF57D88CE"
+      "bytes": 82128,
+      "sha256": "8B9D000F6F7976B3E437F09297553B27DDC5E43BCE3669217F2A15606E389AC3"
     },
     {
       "column": 24,
@@ -1921,8 +1921,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c24_r10.webp",
-      "bytes": 10276,
-      "sha256": "BE6F2F1F0822ED378A47B179A0C8146D73D00E9544A60DD5190AE732581B2643"
+      "bytes": 68682,
+      "sha256": "7CF988D9A6A27768295E73B08650BF19958753ABDC4B705AAE407A93D409BBF1"
     },
     {
       "column": 25,
@@ -1932,8 +1932,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c25_r10.webp",
-      "bytes": 8564,
-      "sha256": "3BEDCF08A0481398E8D5B6999983E60AB38848565CFA5A207E7D8A6C87F87C85"
+      "bytes": 67102,
+      "sha256": "C32E23D4493E3D232900957BC4BF89598474A9A20B366E5D93DDAD34210FCB42"
     },
     {
       "column": 26,
@@ -1943,8 +1943,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c26_r10.webp",
-      "bytes": 11804,
-      "sha256": "08E8D0271881145FEC3C1008DD5E67F3C7922FFF6CE48AEEB9D63C81328A1DA5"
+      "bytes": 97204,
+      "sha256": "D5CD92BDEA728883B55DE936BEF6724D47763923EAC1D48CC05C29CB6ED2B6EF"
     },
     {
       "column": 27,
@@ -1954,8 +1954,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c27_r10.webp",
-      "bytes": 12870,
-      "sha256": "C895D4116BD576146374074F26E8F82CCA55B6D534F09F3C998C4BA3DB18D926"
+      "bytes": 91168,
+      "sha256": "AF5F2BB2710AC16F3C22626B7E59A0AE602C5005584592913C62EF0C283BED56"
     },
     {
       "column": 28,
@@ -1965,8 +1965,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c28_r10.webp",
-      "bytes": 12728,
-      "sha256": "004340C20E7B848A19CC701015819B432730E14AB4CFC7F51F1DCE7C272A3F1F"
+      "bytes": 91456,
+      "sha256": "FE9C46D527FDCAD149AE8AB2DF3EC02C912A58CBB1BA81A01CA910CF7D08146E"
     },
     {
       "column": 29,
@@ -1976,8 +1976,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c29_r10.webp",
-      "bytes": 1638,
-      "sha256": "2EDF06AC22221FE56B427A6E24A2841FB9D5C7788EB28548506039550FEBE24F"
+      "bytes": 5024,
+      "sha256": "806C44E4D79BC53A0E7DA5ADB770F840A501181B3A76ED9C00E6AA055F02DEBC"
     },
     {
       "column": 9,
@@ -1987,8 +1987,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c09_r11.webp",
-      "bytes": 2326,
-      "sha256": "FA9890807E53E906D4C16631801D139117FF14BE458FFBE3890215BD7028B630"
+      "bytes": 9686,
+      "sha256": "E016DFA83352192D5C562FD3C050C94E1C18B55A207BA31B30F5E9149DAF5481"
     },
     {
       "column": 10,
@@ -1998,8 +1998,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c10_r11.webp",
-      "bytes": 14748,
-      "sha256": "CA7F0974F4863C4BC7B9A1E06F7E0B2CDCB8E51220A3A08E0F49829330057038"
+      "bytes": 84742,
+      "sha256": "ED4DE04DE16C8AD34AF9EC6B510C95BC9BED11FA434FF29A8D75D2E77C8CF3CD"
     },
     {
       "column": 11,
@@ -2009,8 +2009,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c11_r11.webp",
-      "bytes": 9198,
-      "sha256": "895829BE622623B21F87C1FEB87C7DD00A4C3702BDD88CDAA922C6BB8DC270E9"
+      "bytes": 76708,
+      "sha256": "94EACF5D0AE7220345CF69D684900404F24E10653BDDF62ECF632F16DDC7FF99"
     },
     {
       "column": 12,
@@ -2020,8 +2020,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c12_r11.webp",
-      "bytes": 5700,
-      "sha256": "1975A80A63F82D72350DEE0C1B6ADB7C8C03595284A14F56C47F71CE9C26FEAE"
+      "bytes": 44464,
+      "sha256": "16D66E80B8E4960577AADC9227639ED27892586DA69563C6168208850DE18ABC"
     },
     {
       "column": 13,
@@ -2031,8 +2031,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c13_r11.webp",
-      "bytes": 5572,
-      "sha256": "BF8FEDE84C0699FC63D82A68AF4318659C26CF9546F014A477BD6A17E9F77B71"
+      "bytes": 38382,
+      "sha256": "90DD95B88B5B4A1D453EDDBF116500D63EB956E74957679C53134E8AAC08DD57"
     },
     {
       "column": 14,
@@ -2042,8 +2042,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c14_r11.webp",
-      "bytes": 6330,
-      "sha256": "B8BEE099BC31F450901CF9FB65E4B05BDE448F792492220B0E441619DE5C1196"
+      "bytes": 30074,
+      "sha256": "00C867FA668BAF8963484ABBA63660114C8215252784186A24EDEDEB3DC3B22C"
     },
     {
       "column": 15,
@@ -2053,8 +2053,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c15_r11.webp",
-      "bytes": 7040,
-      "sha256": "F5676FC118CA6B3826A3C582E7F75369A54661CC4013FBF673647636BA306CDF"
+      "bytes": 40216,
+      "sha256": "19893672CE850E234A61F3001551F566297C30049B8C2CFE8B419DE0EEC3F241"
     },
     {
       "column": 16,
@@ -2064,8 +2064,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c16_r11.webp",
-      "bytes": 7078,
-      "sha256": "0D20D28307A5D1CBDC0CE2875C3B559FDBDC2ED8735E75DE8793B1F1D097F2C6"
+      "bytes": 48884,
+      "sha256": "0FB3FE804B47F20B041D48C7B51E13A622852B1A4C631AF0E3B2D7E97B27E6B7"
     },
     {
       "column": 17,
@@ -2075,8 +2075,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c17_r11.webp",
-      "bytes": 7770,
-      "sha256": "F97BAD12D850006F21835219CA72FA0ABA19ACCE74D61309D8F410007A1531CD"
+      "bytes": 55256,
+      "sha256": "EFB196EF8D948DC93712693533536399D3DD3DCFC2F1919C2A8B1461A9894230"
     },
     {
       "column": 18,
@@ -2086,8 +2086,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c18_r11.webp",
-      "bytes": 9666,
-      "sha256": "250EA8F0038F7E7F1C1EA4EF120C54148BA22302FDD3B288913A6D8A63293A2C"
+      "bytes": 58042,
+      "sha256": "0FA0517E1D3E17B455650C738B29E4BE25CE001A5705845E1B4DC891103BB81C"
     },
     {
       "column": 19,
@@ -2097,8 +2097,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c19_r11.webp",
-      "bytes": 15570,
-      "sha256": "CE4409BDF19F0EC3FBE47925429AD9E4FD434F3DBD6BE8ED61BA10E8575264CD"
+      "bytes": 83776,
+      "sha256": "F1CA90019D17EC6B58BDA199966E0C1AB5D7FF9842109482A1B3CFA551C578F3"
     },
     {
       "column": 20,
@@ -2108,8 +2108,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c20_r11.webp",
-      "bytes": 7280,
-      "sha256": "B8D441783909D0484484438675D822D800346446AF52B779DF6F41C16CC0B638"
+      "bytes": 41280,
+      "sha256": "0F05A52D620754B8DD9D0621DEA9959A2FC3549E9381D55D5210572D825A0C09"
     },
     {
       "column": 21,
@@ -2119,8 +2119,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c21_r11.webp",
-      "bytes": 10714,
-      "sha256": "C4F85881C1E1F5BF373475CE83F4AC7A29B3500225C1E5916F18CEBC5330BB0F"
+      "bytes": 66906,
+      "sha256": "8B55E52C68092C7582C3F309B811B3DE2DB5954F1548A965249CE5E9403C241A"
     },
     {
       "column": 22,
@@ -2130,8 +2130,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c22_r11.webp",
-      "bytes": 9902,
-      "sha256": "F90FE4DC8D209C67D72BA9170E7E87B8B9756569EB18BC9EA66E6C4D55B867F2"
+      "bytes": 82368,
+      "sha256": "1850067F0A044BDE86D36A45A0B7197F5EE6CBAB81C4AD77F404A7279510996D"
     },
     {
       "column": 23,
@@ -2141,8 +2141,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c23_r11.webp",
-      "bytes": 11774,
-      "sha256": "CE64EC4C4870310F4AFEF8D5AD556DD9AC6C5DAF11661B631EF6C0A984EDF4DB"
+      "bytes": 85038,
+      "sha256": "2F3469DE54F3A25EF045E7FA1384E943295CB6366AFAC97AD1EF17AA592C3AD0"
     },
     {
       "column": 24,
@@ -2152,8 +2152,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c24_r11.webp",
-      "bytes": 9522,
-      "sha256": "5A24D011F5A1CB9DD84E61BA471D158BC43DA07D9CF17C5222405689A2B0A283"
+      "bytes": 68746,
+      "sha256": "70E03647CB0D65D0B7F531CF2652F18A8F7225085E2990D0BA00BE6BFD59D2B6"
     },
     {
       "column": 25,
@@ -2163,8 +2163,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c25_r11.webp",
-      "bytes": 11844,
-      "sha256": "58B6781F060727323D54845A69327773549211783765201C65A95FA9E7FBF568"
+      "bytes": 81330,
+      "sha256": "3196C60C798D908DD015C333440EC65B33C0C3D380BB1C3D11555D26FF7045AC"
     },
     {
       "column": 26,
@@ -2174,8 +2174,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c26_r11.webp",
-      "bytes": 12558,
-      "sha256": "8C970C2006938928C4E2134B8951FB5ACA3769C0A8D3B799A0AC29C4A075311C"
+      "bytes": 89942,
+      "sha256": "D770276AA854D45959B13F9B470C52AFBBFD8625A14515EB7EC0EB8B3E27BC3B"
     },
     {
       "column": 27,
@@ -2185,8 +2185,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c27_r11.webp",
-      "bytes": 15298,
-      "sha256": "597D279F962BC3CFD18E327BBAEA2096C68E936925ADCF1525319AC2F9A87306"
+      "bytes": 82172,
+      "sha256": "B8F58C62FF9D279A211DA0087E417F93F29634468346D0547EE93E47E0750FE6"
     },
     {
       "column": 28,
@@ -2196,8 +2196,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c28_r11.webp",
-      "bytes": 5554,
-      "sha256": "FA0B89EFC1D592C60EE2491B38DF6F3B17456CDF2B3FD302634D9BAEA6925AD0"
+      "bytes": 27178,
+      "sha256": "C1D3272AFFA11F161AF616F2EEB9434C892310D67165F8E1F3E0952055BD34F7"
     },
     {
       "column": 10,
@@ -2207,8 +2207,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c10_r12.webp",
-      "bytes": 6364,
-      "sha256": "1EA45463AD4C65845E1D4EBF6726FC46F8B50A9F3C10F429E440E9956B83482D"
+      "bytes": 31984,
+      "sha256": "8AF34E8364C1BC03ADCB45EECD54A12E04B80FC2797934C600BCE07500E71302"
     },
     {
       "column": 11,
@@ -2218,8 +2218,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c11_r12.webp",
-      "bytes": 14346,
-      "sha256": "296BA1E10F7DD8F55BE8CA1FABCFF29D1A3CF9D1B2B292D07DCD6E04DDE005EF"
+      "bytes": 92546,
+      "sha256": "8E8074D632FBF08403472640B50F3163A7522CE3FA6842699B77A9FBE867213C"
     },
     {
       "column": 12,
@@ -2229,8 +2229,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c12_r12.webp",
-      "bytes": 14296,
-      "sha256": "249E8B66156A9170BA10D334244FBF1C5AF9DBA98DC027E1E787BF7CA48D0A6B"
+      "bytes": 90090,
+      "sha256": "FA273918C94569D1F8116366F4055F7FBE1B5B6B60692776533C494CB746FC76"
     },
     {
       "column": 13,
@@ -2240,8 +2240,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c13_r12.webp",
-      "bytes": 9872,
-      "sha256": "88481F2056EDB3358B1ADA9384589221A01D98E16AB224CB3F975F69F41F90D0"
+      "bytes": 71928,
+      "sha256": "59B13238580AACFAC56153925D1FFEFB21ABD616E33D93952B7E75FDA482ACBA"
     },
     {
       "column": 14,
@@ -2251,8 +2251,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c14_r12.webp",
-      "bytes": 7744,
-      "sha256": "65A99DC341BCB2D9582A4C60737E6878740BAFEA125587754DC95E2D8A3925D6"
+      "bytes": 45200,
+      "sha256": "CD71854460BD0C0FF1A8BB7AD6E61EE5AA2D895747DD390F7A2D50F7BCCEB2A3"
     },
     {
       "column": 15,
@@ -2262,8 +2262,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c15_r12.webp",
-      "bytes": 8444,
-      "sha256": "7B8FB0F6B9C0258C9D6B308734D1654DF6B5CE7280D2297A319F20BEC5B80567"
+      "bytes": 49564,
+      "sha256": "63701A54DE60263B4F8F4CDBA79141698E3877D97B77C6777240629DB90BDF46"
     },
     {
       "column": 16,
@@ -2273,8 +2273,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c16_r12.webp",
-      "bytes": 5060,
-      "sha256": "B33C7E864F641320B0F884D8B154B3C6D19B896B8AD16279473D28B05B824DCF"
+      "bytes": 27042,
+      "sha256": "AACFC54120CA6D00504B4F9D91895F6BE309509E5148CC80465FC2CF53A3A5C9"
     },
     {
       "column": 17,
@@ -2284,8 +2284,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c17_r12.webp",
-      "bytes": 8432,
-      "sha256": "8C12D052FDC8F8DF43C287BD492A6E288262C16CF5F18F5268CC95EC91C86FBE"
+      "bytes": 54358,
+      "sha256": "1624330758965530DFC9D473F14F210403CC6E9B308F2BCBA549E42345436648"
     },
     {
       "column": 18,
@@ -2295,8 +2295,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c18_r12.webp",
-      "bytes": 14870,
-      "sha256": "4564EC4348F94F0C7556BBDEBAF833A76FFB2F1AF1234094ABB965168DCDB609"
+      "bytes": 67824,
+      "sha256": "C7CCC6CD40C742CA4B228ED8190A505D9412ACA517BCE9A1503BBF23AF231B31"
     },
     {
       "column": 19,
@@ -2306,8 +2306,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c19_r12.webp",
-      "bytes": 15522,
-      "sha256": "BE78CAA63B86E2085A225AF91AA0BFBF5BD39A968C6CC02A24957D919E81EBFE"
+      "bytes": 83950,
+      "sha256": "8B1DC171A7F39142CC3ACF8D6182906427E0BDAF1229A997DBF70F5A731BF43A"
     },
     {
       "column": 20,
@@ -2317,8 +2317,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c20_r12.webp",
-      "bytes": 13852,
-      "sha256": "315663C429B8EF9A0D205BEE627A44B75C3D77E1990BC87CEF817B8659EF4805"
+      "bytes": 87954,
+      "sha256": "6A893BB4C62283DC29EE2F0AE0D962B06E32BD0AB46181666F5D05EBB4E40DA5"
     },
     {
       "column": 21,
@@ -2328,8 +2328,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c21_r12.webp",
-      "bytes": 11328,
-      "sha256": "1E8F3E0CF20552779C5A9F4EBE13FF8B5627CEA1FE5A9C7D4BE87ED967E0832E"
+      "bytes": 79770,
+      "sha256": "2331651ACC6B27618FCB6EC005B988EDD426854BC3A7E772CAC43A4F4575F532"
     },
     {
       "column": 22,
@@ -2339,8 +2339,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c22_r12.webp",
-      "bytes": 10158,
-      "sha256": "4920B65DB7D335774C04B7100348B6BAE7BDC55B74D0E6ED16AD2204AD03D842"
+      "bytes": 90216,
+      "sha256": "5F77D1915490F82FD661E58C1E48FB43AD828E85F31522DE0D24AAA7E9929460"
     },
     {
       "column": 23,
@@ -2350,8 +2350,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c23_r12.webp",
-      "bytes": 12724,
-      "sha256": "A43FFF7BAF37B399D4C7D1E98EC674FB978E6B19D2E53E50296DAD214289BF9C"
+      "bytes": 84018,
+      "sha256": "F3D9D1501ADD12FE27F0F35C7A4979A45ACA05227C298856A959CAA00F40D13E"
     },
     {
       "column": 24,
@@ -2361,8 +2361,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c24_r12.webp",
-      "bytes": 10680,
-      "sha256": "9AC08DC4CD1CDC3E5CE62667F4B03D84478E0035550BC0311D30ABFED4A83456"
+      "bytes": 79774,
+      "sha256": "D79C33A75CB848F10F873369A90B1A7B40E440F5EDFA63D4A8E295A7ED17BB6E"
     },
     {
       "column": 25,
@@ -2372,8 +2372,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c25_r12.webp",
-      "bytes": 10240,
-      "sha256": "EF50B5DCB8880D78D65EE1E2A3B92F499595319C253EE15E649348A889E017BE"
+      "bytes": 88180,
+      "sha256": "01B0D7BAF655901A767E01FA9D461532622A999D25EF8670F0116096510A9171"
     },
     {
       "column": 26,
@@ -2383,8 +2383,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c26_r12.webp",
-      "bytes": 11178,
-      "sha256": "BEE076BC9616D47EF16D178805B3D86EF36F89DFE348E59A9639A6B887AB8BB0"
+      "bytes": 78466,
+      "sha256": "AD7F2E7894A07A7E80C82DE780D9FF49B8EB09783B5713F45522451ABE433ADB"
     },
     {
       "column": 27,
@@ -2394,8 +2394,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c27_r12.webp",
-      "bytes": 4440,
-      "sha256": "25CC2557494288A71E4D018A3275782C13FA9F549E8D8F4D408753A08DE545DF"
+      "bytes": 22212,
+      "sha256": "4FEE51003770226677B8438757B3EF67B5304313C835DCD103BEDDD420791B9D"
     },
     {
       "column": 10,
@@ -2405,8 +2405,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c10_r13.webp",
-      "bytes": 636,
-      "sha256": "3DB473361B28F8407A346AFD17F6EFF5EDAF5C9FDFA1EB101741F98BBE74AFD4"
+      "bytes": 948,
+      "sha256": "BDE26A5C3D1FFDE18A85E5890B40484438104AA52F23ED9CB9008417057FC2BA"
     },
     {
       "column": 11,
@@ -2416,8 +2416,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c11_r13.webp",
-      "bytes": 5858,
-      "sha256": "8257AA9B3DBCDB09987C0EAA98FDCF709326F1C3A037C9B684C91DC546763BC0"
+      "bytes": 32478,
+      "sha256": "6C703BCAFEB17DE0B5774FB82EBF37CF3864808B2967DFA3E781A04ADF948F05"
     },
     {
       "column": 12,
@@ -2427,8 +2427,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c12_r13.webp",
-      "bytes": 12346,
-      "sha256": "03DE040F8CCA0460750EFA727E0EF3386FF6FCF691ED5B4D77FFC2D32C3E8570"
+      "bytes": 78008,
+      "sha256": "9965F8B0871A4ED9AF560AB5A15B0C3923D3A6E0469BA05DEA109E7E3818FC2D"
     },
     {
       "column": 13,
@@ -2438,8 +2438,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c13_r13.webp",
-      "bytes": 13396,
-      "sha256": "1F3C4F9E67A25BB7A53CE14B6FB17A25F3A2316BC317E2033F025FE675AB7825"
+      "bytes": 85764,
+      "sha256": "08CCAFDA07693995DF2CEE77266377BE0A0AF55E33FBA7181D44F4F5E1BA4009"
     },
     {
       "column": 14,
@@ -2449,8 +2449,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c14_r13.webp",
-      "bytes": 11186,
-      "sha256": "CCE21A94CEC47E9B0013A849CB234CD85DC1984754DEA9C8B4C1B70FE60D8F02"
+      "bytes": 79316,
+      "sha256": "725FD688FDAA467316600CB1A8766E46013D35E204790A31394DAE4AD5677856"
     },
     {
       "column": 15,
@@ -2460,8 +2460,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c15_r13.webp",
-      "bytes": 7882,
-      "sha256": "F17AA4A0776C8B8D0CD224CC751296FC666D486A8FC30462E70C2F06322A0391"
+      "bytes": 49568,
+      "sha256": "83350E0AD15B4F34B19923EB9B428C8339C42393F5296D2F1D02F829FFF127A5"
     },
     {
       "column": 16,
@@ -2471,8 +2471,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c16_r13.webp",
-      "bytes": 9924,
-      "sha256": "667BEB2A0566F040F55AF93F61510A8C9A7F0685F2FD255D86D5220F993CD988"
+      "bytes": 70818,
+      "sha256": "67AD35AD4A0C73EB54D63763175F70EC6691DB69718B3247A0A30A92E5201721"
     },
     {
       "column": 17,
@@ -2482,8 +2482,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c17_r13.webp",
-      "bytes": 6530,
-      "sha256": "63FB2076D0687F1264CD883AF5895E24B5D9B3AF9B58E02B2867B4AF80F0CFCE"
+      "bytes": 50934,
+      "sha256": "0870E6847D66E298A0756ABBE175506B82AE971F64774D7E5C8A231D141DBF89"
     },
     {
       "column": 18,
@@ -2493,8 +2493,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c18_r13.webp",
-      "bytes": 9486,
-      "sha256": "9B2A829834AAAB786FC42FDF974696BCD1DE6118A36CF869DD4AAA165123B1CC"
+      "bytes": 59062,
+      "sha256": "7A0F93B68A84DAB026342CE65269E2D18F3E5C968B0AE29C05AC6DBEEE60642A"
     },
     {
       "column": 19,
@@ -2504,8 +2504,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c19_r13.webp",
-      "bytes": 11164,
-      "sha256": "0B00162900844BA74A34A7F2BEBBD997DD50C834D7295CAF0DD261081E5EBDE9"
+      "bytes": 74022,
+      "sha256": "1F271D24799D10A5E7A69981446224262AB3ED04F85785068697BB8F4E285DE7"
     },
     {
       "column": 20,
@@ -2515,8 +2515,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c20_r13.webp",
-      "bytes": 13270,
-      "sha256": "BC3213AD81A63172729FFD5C14E397EF43184F698CF147E592A9D1936628A44D"
+      "bytes": 88960,
+      "sha256": "1D7A7357525878A3BA1DE6CF4C40A9A2885944DDC19410AF4C3A30C9BC08ACE8"
     },
     {
       "column": 21,
@@ -2526,8 +2526,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c21_r13.webp",
-      "bytes": 11712,
-      "sha256": "153C9CAD25AB3D2693B425FD6F110053736B0A62C299DC0578C52EBE6407CB13"
+      "bytes": 95180,
+      "sha256": "390FB15415C21C62170517A04FBBC79D230710EDC23CE5480966F31EBCCC6A18"
     },
     {
       "column": 22,
@@ -2537,8 +2537,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c22_r13.webp",
-      "bytes": 11262,
-      "sha256": "F333EC2E1BBC107C679718D2AC96AD224FEF23D79CEF2209D1D835135623DF1A"
+      "bytes": 96700,
+      "sha256": "D67E1BAC20D13E421ED5E368173D97AD727799A30C943C9D28C11A9559F06C16"
     },
     {
       "column": 23,
@@ -2548,8 +2548,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c23_r13.webp",
-      "bytes": 12578,
-      "sha256": "6B62F42019653E99F530FA7FC0C74D5E2B3A553DD5EF181223C1006390DA26FF"
+      "bytes": 95204,
+      "sha256": "1565A0F179FF2FB1C190C1C53BB79BB85E27F1F19B600A8A24A9D95619F8741B"
     },
     {
       "column": 24,
@@ -2559,8 +2559,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c24_r13.webp",
-      "bytes": 10878,
-      "sha256": "E1CEAB0D737DC81E4FE206449BDC51AF0A6E918D3EB3D658E29A31F496ECBA33"
+      "bytes": 86232,
+      "sha256": "13B1D82D24F921950E65D2CF9AB8ED1C322AF5E405569EB70F330376787762BA"
     },
     {
       "column": 25,
@@ -2570,8 +2570,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c25_r13.webp",
-      "bytes": 8792,
-      "sha256": "794385F2C60C5D6E268FB945C3DDBF7CBDA64F9F753ED3BBB1280389CAB860CE"
+      "bytes": 86560,
+      "sha256": "B23826AFBF99D43D665B6576B65CED47F9A21F86DE5C2C5B474109E2ECFDF5CB"
     },
     {
       "column": 26,
@@ -2581,8 +2581,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c26_r13.webp",
-      "bytes": 7496,
-      "sha256": "AECD188FE387A085E7A90337AD50C0EEA22AC953340AE8C06A4786D74297974E"
+      "bytes": 55052,
+      "sha256": "7A7A87DD3541CD29CD5EAD0C1829F133216ED86D4EA803DE5EB78B87519CD024"
     },
     {
       "column": 12,
@@ -2592,8 +2592,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c12_r14.webp",
-      "bytes": 1112,
-      "sha256": "C06F41D12B18DABDDE7E2A48D68FD6BED9CDD1D4D00949340E678AE51B3B3D16"
+      "bytes": 2614,
+      "sha256": "489426597E7E1D6C2C795BCF8E692D15CE493BE5F209E5FFE5E32BCCB4AA1D2D"
     },
     {
       "column": 13,
@@ -2603,8 +2603,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c13_r14.webp",
-      "bytes": 9822,
-      "sha256": "5E84BA2E79F04F1A0B54552CE234525B81D6C4A774EBA0A04C8C5C1D69D36234"
+      "bytes": 66268,
+      "sha256": "F5D92F346ECFE935AAB53FB2607EAF04FCDE175DE04A5DEE8B19FC8F42FA0834"
     },
     {
       "column": 14,
@@ -2614,8 +2614,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c14_r14.webp",
-      "bytes": 14338,
-      "sha256": "3E4E22F47A80204F3501DF4A6638D765076198404B534F2B12239E8E72E5BF07"
+      "bytes": 100220,
+      "sha256": "0D24AF52C977426EC6BB9E636CBE15C2AA4194152749131C6DB6B58013E0A566"
     },
     {
       "column": 15,
@@ -2625,8 +2625,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c15_r14.webp",
-      "bytes": 14468,
-      "sha256": "D005E43820C6005677922ADFE641E3D7C581AA061C1167B2240B4EE2730438D0"
+      "bytes": 95584,
+      "sha256": "DDF1D29965EE79C1E164F95AB0EBE190300454D46F2C626F5DDA0A76A9BE5BD6"
     },
     {
       "column": 16,
@@ -2636,8 +2636,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c16_r14.webp",
-      "bytes": 8962,
-      "sha256": "12F49E971B23170A17A96F9939DBA7DE2599E44B311AA6A59CE09AC900C6BC1E"
+      "bytes": 56056,
+      "sha256": "3E7C021A8A2F7CAC21E35FECA030921BE853D2298CE4604DF23460A3C4562B3D"
     },
     {
       "column": 17,
@@ -2647,8 +2647,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c17_r14.webp",
-      "bytes": 4374,
-      "sha256": "BD3D97CFE08957F61BA9E0F00D2955B7DD9A26006816780AC6A2D0857C563B4B"
+      "bytes": 23862,
+      "sha256": "CBE67C96F38D39582650DB565DDFDE543E7FD6493A3B8218B15E04CED1BBF297"
     },
     {
       "column": 18,
@@ -2658,8 +2658,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c18_r14.webp",
-      "bytes": 6496,
-      "sha256": "FD672F3B48AD3C06FB283F2B9DF8D5DA5703E8632328F7BA926919109DDBF138"
+      "bytes": 34800,
+      "sha256": "47EDB9B7773BBB8FA158A7F7844CF0A06F65A8A37E36189BE798E6E007349C4B"
     },
     {
       "column": 19,
@@ -2669,8 +2669,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c19_r14.webp",
-      "bytes": 9880,
-      "sha256": "738CBBE93CA53E0C914BD5AA7183E53E0A7B84DF9C003512E4A274AF27BFB676"
+      "bytes": 83226,
+      "sha256": "3BC2A8F0DAD0273F30A4F2B07346A6C34B66777F0A29220A0634D22451B8F4FA"
     },
     {
       "column": 20,
@@ -2680,8 +2680,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c20_r14.webp",
-      "bytes": 15304,
-      "sha256": "E91378837801225C462594CCEAD767D72590B1E92097B7B72814BE7CC4BA6DE2"
+      "bytes": 90050,
+      "sha256": "C7F84910B6E65CB19C34CA4538FD9D5C5996A9FAC15621918133C3DF5E95AD0D"
     },
     {
       "column": 21,
@@ -2691,8 +2691,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c21_r14.webp",
-      "bytes": 11156,
-      "sha256": "6ED130C1BC50A8D56518FDFE25645CA35BF65716F8B05AE7A41C9755EFF48EB6"
+      "bytes": 84802,
+      "sha256": "C3FAD7768331FC9B54D7EF8042C987815EA85B78965B30FD1129AFE35FB3EE9C"
     },
     {
       "column": 22,
@@ -2702,8 +2702,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c22_r14.webp",
-      "bytes": 12458,
-      "sha256": "E9A2613000610000973290A0A511BA46FA61184BF4DB10B7ECBA6DF0DE1AB38A"
+      "bytes": 93490,
+      "sha256": "60EFC4D13AA24352FA1A1ABA39D7B96B5692B500AF5C9B277FC4F6EDBA205404"
     },
     {
       "column": 23,
@@ -2713,8 +2713,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c23_r14.webp",
-      "bytes": 12794,
-      "sha256": "890FF386E8283E6D49167F033DC2DFEED69DBF01864EE40AF6B4CC20A63B993B"
+      "bytes": 100666,
+      "sha256": "38652CBB0E74D11678344A3485A2FC4AC98082C09132B5BE4706319A1D48A464"
     },
     {
       "column": 24,
@@ -2724,8 +2724,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c24_r14.webp",
-      "bytes": 10732,
-      "sha256": "AC71D2C2479A72CFD63C38611AA73F91C5D25084081DE0C41191F0018B06B699"
+      "bytes": 90094,
+      "sha256": "C545A5FBC0F93D2D51E668CBED8FA950DC604D06795BA7A1389CD12E1614B2AE"
     },
     {
       "column": 25,
@@ -2735,8 +2735,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c25_r14.webp",
-      "bytes": 7592,
-      "sha256": "C27C0170D1F061E21261D15849D4E7A2D7FF42A72A74B71220B4B0A49A555A56"
+      "bytes": 84842,
+      "sha256": "C0EBF5026667ED05778BB85AB55CD6424F6DE0B0893E20DB257660597ABC7295"
     },
     {
       "column": 26,
@@ -2746,8 +2746,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c26_r14.webp",
-      "bytes": 7310,
-      "sha256": "E00850569877BCE305E4B1F68648AB84EA00BEDABBD121FAA4FEA8AFA971C5AD"
+      "bytes": 39838,
+      "sha256": "FFA0161016D48A2B950E2BFF5423ED594349625318E7D999FB6811E8494730EF"
     },
     {
       "column": 13,
@@ -2757,8 +2757,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c13_r15.webp",
-      "bytes": 5904,
-      "sha256": "D7233FB1524DADF697246A58302B60803CAB93610C2622F33B1BBE9B80D7508B"
+      "bytes": 38240,
+      "sha256": "6F08434CBC0AE40803A348DFC153EFB65E29563CD88BCEDBD2C8F658E69274E5"
     },
     {
       "column": 14,
@@ -2768,8 +2768,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c14_r15.webp",
-      "bytes": 16028,
-      "sha256": "BE09EDB587A28A56781B7CC0FB2AF583935F01FCFBA65B2DEA696F279CB571F7"
+      "bytes": 94236,
+      "sha256": "C8D276A1F88ED5CAB4D20C6581A18BAD1BA7133428AA3F94EDD41DDFF0888E0B"
     },
     {
       "column": 15,
@@ -2779,8 +2779,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c15_r15.webp",
-      "bytes": 12488,
-      "sha256": "96B9C09E3F7AFB0FB9BA2756AB5FEF702EDAB24451EEAFAFD3D53C4B5FFDB85F"
+      "bytes": 91110,
+      "sha256": "AA88D322CD4D077FC54F11C65CACA5B1AB0D4DA580D9C0E7C566DD9F758C0288"
     },
     {
       "column": 16,
@@ -2790,8 +2790,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c16_r15.webp",
-      "bytes": 6770,
-      "sha256": "33AD9AA1EC7EFDF3D42647AAD5A5CF98D31D377D0265C373AD1AE2FA29A576C5"
+      "bytes": 49920,
+      "sha256": "9F59A1176BC3034A01AC68F4C9270C2A4B63203F6BB900E988119183CB0795D2"
     },
     {
       "column": 17,
@@ -2801,8 +2801,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c17_r15.webp",
-      "bytes": 7162,
-      "sha256": "BC7250761FE16DC289F9C5D01EDBF3F9028882482E968822B0A74E569DAF4C5C"
+      "bytes": 57890,
+      "sha256": "D66F7E5501D2604E96BB27E18F2DE06C5E5763258A8C0908D0F28D8812C631EF"
     },
     {
       "column": 18,
@@ -2812,8 +2812,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c18_r15.webp",
-      "bytes": 8850,
-      "sha256": "6198E1BBD6AF84B3E34388FBF97920A9031D7BAD4B213607D329A2DB32DB99D6"
+      "bytes": 58524,
+      "sha256": "77454CBCF113DF501CA2C8FA5C477D4DE2633499A72F5DF6D485D539EC644118"
     },
     {
       "column": 19,
@@ -2823,8 +2823,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c19_r15.webp",
-      "bytes": 11694,
-      "sha256": "91E921E2A0D82F69E5E5B4FAB3B69929133D4901253778D33879255D87C84339"
+      "bytes": 79502,
+      "sha256": "30C56962E7EF538394F2A8E7EAA5D81DD225E281AD55834EE4EC0B60B24068B4"
     },
     {
       "column": 20,
@@ -2834,8 +2834,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c20_r15.webp",
-      "bytes": 14090,
-      "sha256": "A428F2E94878C75E7033E956AF6BD55C2808423C5E7C5E08D6D5829954052E4D"
+      "bytes": 87502,
+      "sha256": "652EBBF08CB86A7AFCF04280114489FAC392C62526AEDDC09C65C5A962BA517F"
     },
     {
       "column": 21,
@@ -2845,8 +2845,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c21_r15.webp",
-      "bytes": 11586,
-      "sha256": "CC14E9761C2D9D94A652C11F00DE6C3D6D0E316C0849465B7B70913F365D89BE"
+      "bytes": 90208,
+      "sha256": "604680912C48D2C15A03AFA23AC13791AAEF6456977F234C6240340F753A8C97"
     },
     {
       "column": 22,
@@ -2856,8 +2856,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c22_r15.webp",
-      "bytes": 11334,
-      "sha256": "1767ACF9970D07181E2B3B3F58165AC4D5251CFF21CE3A98BC513E1FD97F957A"
+      "bytes": 94156,
+      "sha256": "6F31D8C36407F75CEB0D99346EFD7B2AB38361A0C23C049495726CA9ABA89E3F"
     },
     {
       "column": 23,
@@ -2867,8 +2867,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c23_r15.webp",
-      "bytes": 10088,
-      "sha256": "DCD169800E71A1684EF0989030C8B82DB50E9818F9D60C38F7D31A5FF8DB3626"
+      "bytes": 98676,
+      "sha256": "91BAACE486478972E070FFE90D31A3AFD68B2E3AF402BB39C0484B1586B30AC1"
     },
     {
       "column": 24,
@@ -2878,8 +2878,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c24_r15.webp",
-      "bytes": 9028,
-      "sha256": "2E0D61A0D19E9A90808E5DA9E978F6B471F21BD56DF688F8A674B0EF0181F87D"
+      "bytes": 93532,
+      "sha256": "CD0FB2063DA1A13F0A0C6B5F9873EB5C1ACB8EA40E562985942264DDB5916F83"
     },
     {
       "column": 25,
@@ -2889,8 +2889,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c25_r15.webp",
-      "bytes": 9042,
-      "sha256": "21F7725834FE6C30DACD6B250DAF7330982D4055DF28788CCC4532A8B77A9431"
+      "bytes": 82750,
+      "sha256": "21C9A0F83E0C1AF6400BE073F3CCD29F36C2D72CA2FD1EFD79D9F18E9C1C7D54"
     },
     {
       "column": 26,
@@ -2900,8 +2900,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c26_r15.webp",
-      "bytes": 2530,
-      "sha256": "931628F3EDCEBA29D23ACE1DCAA1F6B302CD22F2FDF1964318598DBC32F70C37"
+      "bytes": 8088,
+      "sha256": "1E56686FC2E923A7124B07AC5E8774D8C4B24DFE783D24B22770FE023713DA89"
     },
     {
       "column": 13,
@@ -2911,8 +2911,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c13_r16.webp",
-      "bytes": 6804,
-      "sha256": "F5C8DC0F022770FEB8B4D43EBBC9CE66A19F7CD7D4DD83DA138154A155CE590C"
+      "bytes": 48318,
+      "sha256": "37C99DFD9BBB3E2A360A852F32C955972AE5F0153735853E3015C6C7DE7E21AA"
     },
     {
       "column": 14,
@@ -2922,8 +2922,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c14_r16.webp",
-      "bytes": 14924,
-      "sha256": "0AFDF40E0B7CAF6EBE1F611EEF77FA5DFD537E7693B2B851F926D38F1FF80B80"
+      "bytes": 94086,
+      "sha256": "07DC8D94CCB3A45BF8A0367A052E7EED3E8885127D6B24DDCCBBD9A8268552E8"
     },
     {
       "column": 15,
@@ -2933,8 +2933,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c15_r16.webp",
-      "bytes": 11958,
-      "sha256": "AD6304AC18FAD2112E42C12796FD8131D3006A7343B49BADDC1EA14D7ABA3561"
+      "bytes": 79934,
+      "sha256": "9AEB7B8F029BB65150ED01F7003540B3F21D083590AFF92CB586348131D94D8E"
     },
     {
       "column": 16,
@@ -2944,8 +2944,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c16_r16.webp",
-      "bytes": 8958,
-      "sha256": "115BE4598130604A0650724AED43F9D652C61A530E17871EED113143BDEA94BF"
+      "bytes": 64002,
+      "sha256": "8435776E78FA57A41FD835A462C4B9F2459B8A4FFAF3288C127F1308DB41469B"
     },
     {
       "column": 17,
@@ -2955,8 +2955,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c17_r16.webp",
-      "bytes": 8522,
-      "sha256": "3B97D30D1215E9878FED7CAF204D0558953E6E788E37AC9433EE033D899618A1"
+      "bytes": 72686,
+      "sha256": "4376D29AD5927F5FA78DAC02C60D1430177A4CDEF1A69BF74F832EC67741795C"
     },
     {
       "column": 18,
@@ -2966,8 +2966,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c18_r16.webp",
-      "bytes": 8036,
-      "sha256": "A3AF3DCA3799C7AF10A8B071A91DC55311A4222DAD408C8C6A067404D4DFB7DE"
+      "bytes": 57588,
+      "sha256": "FD763B0A1BBA3D3E6A146CE6E2CA4F89B8B77449ED1DE5280DBD70A907C5C923"
     },
     {
       "column": 19,
@@ -2977,8 +2977,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c19_r16.webp",
-      "bytes": 13462,
-      "sha256": "BE3D2423C2F47FA5C4811617502DC3E02F43FE4A32B1B2461000E84717C0036F"
+      "bytes": 80916,
+      "sha256": "3F3FAE68B3781FF547896419643BF0F010935778FBB109F75A55F9A5275E8936"
     },
     {
       "column": 20,
@@ -2988,8 +2988,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c20_r16.webp",
-      "bytes": 12474,
-      "sha256": "C5DD284BFF69878C77E99CBDF94B697DC66BDCB14A42E07BE5A7C46E5AFD3FFD"
+      "bytes": 84360,
+      "sha256": "3206B708B6A2CB47B6F5E99D6843E4917434F292DEF1A491BC0536BBFBCDAE06"
     },
     {
       "column": 21,
@@ -2999,8 +2999,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c21_r16.webp",
-      "bytes": 11490,
-      "sha256": "74DC1AE1106C4361B6943699A639A45B1A7F12A222F1A520435D1B1B63DCEF13"
+      "bytes": 88578,
+      "sha256": "E623CE30990F049EC49061CBA04421055728E6721C23078E5B4ECDC341975DF6"
     },
     {
       "column": 22,
@@ -3010,8 +3010,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c22_r16.webp",
-      "bytes": 13290,
-      "sha256": "183BD3270B294E5CCBAE3E88939484944C68D1BBE7D0F4017A6870EB9FBEDBF7"
+      "bytes": 95520,
+      "sha256": "D2B671B3C4C57251C8BFCC37D3B820BEA3B686ADAF1455E8C2741D8267CACFFE"
     },
     {
       "column": 23,
@@ -3021,8 +3021,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c23_r16.webp",
-      "bytes": 10486,
-      "sha256": "533305D87A7D050902DF6FFBB61124D48C070DEAFEF93BE45A0857475FE689BF"
+      "bytes": 85088,
+      "sha256": "396946FBED09CBD95421EFA511F84E39267A9DBB54E937068CF26379C9A8139F"
     },
     {
       "column": 24,
@@ -3032,8 +3032,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c24_r16.webp",
-      "bytes": 8194,
-      "sha256": "B9D3576AC0DE0D9510B6D07B38E47D79148FEF3067355E1F1EF6741EF0898394"
+      "bytes": 65408,
+      "sha256": "58CF692A955AA58CE683F299BC2390302AE1E7FA1D19F18C950FAB502D801ABC"
     },
     {
       "column": 25,
@@ -3043,8 +3043,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c25_r16.webp",
-      "bytes": 4852,
-      "sha256": "78B1F97B3330A4025F2A85FF928594337E6E9AB1E232DFE1587CA86905AE4BAC"
+      "bytes": 24382,
+      "sha256": "EA3ED7066EBF348FD389669FFCDC9654C0B27BE90DF4B65C8D1FC52F28D9D6FA"
     },
     {
       "column": 13,
@@ -3054,8 +3054,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c13_r17.webp",
-      "bytes": 7832,
-      "sha256": "E83DD4A64A376E08B8A6C6D6A23D7B9098FEC5DFDDD88CD8F4CECC11817C7A90"
+      "bytes": 47064,
+      "sha256": "2540BBA4FCD1C71B802050B2388B1B0B025BEB8DCD9D092728451111E6536256"
     },
     {
       "column": 14,
@@ -3065,8 +3065,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c14_r17.webp",
-      "bytes": 16848,
-      "sha256": "9E643117BBAB9325B6BC63BCFA69EFBB6915AEB0647E14F44C1CC30A292B973D"
+      "bytes": 98676,
+      "sha256": "421FE04472CC175E7BB64F609F8771CA5D13AABAF3DF1CB06921E828A236CAA2"
     },
     {
       "column": 15,
@@ -3076,8 +3076,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c15_r17.webp",
-      "bytes": 13106,
-      "sha256": "F5ACC19D32C1B0AB58AEEEAF618E635748B21290A3F6492B7D42DF56922658CD"
+      "bytes": 83658,
+      "sha256": "05548A02387813D388045B7195456BA2324112F9FBF407E71A259D17337A9B58"
     },
     {
       "column": 16,
@@ -3087,8 +3087,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c16_r17.webp",
-      "bytes": 6788,
-      "sha256": "A421B14693C9356A562FC15428A4E030CC07BB0D4B2B5DA9378D6747B0083628"
+      "bytes": 56468,
+      "sha256": "76A05445284ADBD151B2FF8EDAD55CF9B19F2BD8FB0F823471355FD3E67357A9"
     },
     {
       "column": 17,
@@ -3098,8 +3098,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c17_r17.webp",
-      "bytes": 8146,
-      "sha256": "E78FB38F5A5147E06BA0DB39A0581C1684E119CFE941E3E155BC3B7EF7AB9164"
+      "bytes": 69516,
+      "sha256": "037D4F35BE0027B410E83FADE46CD29E520430B7645F085D95ADC1E4FF9BC164"
     },
     {
       "column": 18,
@@ -3109,8 +3109,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c18_r17.webp",
-      "bytes": 8164,
-      "sha256": "47773E78A8028CCA8B50D969E2D68A3E62008C22CFBDE83419F8FCC3B8CADF3C"
+      "bytes": 54232,
+      "sha256": "6B231248BE962BB7CD6623292C5B719264448402E07083FBDD35171E40FA2B23"
     },
     {
       "column": 19,
@@ -3120,8 +3120,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c19_r17.webp",
-      "bytes": 13278,
-      "sha256": "819B0569FD474BAC7DEC7D57C024BB36BFB680C12E9D5A3183C04CA6D34F891E"
+      "bytes": 72690,
+      "sha256": "2234068A59FDC9A22C67EE854E3D33C1CB84A445A39CF0E60A4ED9081AC2679B"
     },
     {
       "column": 20,
@@ -3131,8 +3131,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c20_r17.webp",
-      "bytes": 11904,
-      "sha256": "B9CC1ACECDCEA4AC1C7EB23E5A583CA4BEBAE1E55534C3BB474F4FDF209DB2A5"
+      "bytes": 77080,
+      "sha256": "D5C0C7FB3F4E8FE2D0E8F0055B160AACC34C5E5AF7E07411973BC7F81C42D85E"
     },
     {
       "column": 21,
@@ -3142,8 +3142,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c21_r17.webp",
-      "bytes": 11666,
-      "sha256": "B6D594A37B35D7CB2B12C1EC49463891B19DF07FC014F50578C73D3C67364075"
+      "bytes": 83242,
+      "sha256": "BC078F933059A64C686FEDA9860F9605952776CBE571E57B2E1D22E16DFADA59"
     },
     {
       "column": 22,
@@ -3153,8 +3153,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c22_r17.webp",
-      "bytes": 6334,
-      "sha256": "D577DB888C5F7DCB4F034304B64DBBAAC73AAA1414BCFF15B4C1C0F8AC887E86"
+      "bytes": 32874,
+      "sha256": "8B1CA84E5EAFF695A89B96C32979E16A291C4B05ED4699E6C4554ACEA70D9BDB"
     },
     {
       "column": 23,
@@ -3164,8 +3164,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c23_r17.webp",
-      "bytes": 2090,
-      "sha256": "E60BA954CE5AB6E87719B28B3F7A45AE9372CD41E7EF9B808DC7804B45D6754F"
+      "bytes": 5500,
+      "sha256": "72C23D8E6573299401C8340326BD31DAB7A855C795034902A14AE932DD9EC4EC"
     },
     {
       "column": 13,
@@ -3175,8 +3175,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c13_r18.webp",
-      "bytes": 10522,
-      "sha256": "A9A564868F9246BF0C71182FAE517F59173388C4B1391A2965612528C5FEE5AF"
+      "bytes": 64476,
+      "sha256": "3AA23ADFB4F55CD790608D37DF4E168FE10A50B7DB2C1BAE31D6D6280BC8AC8F"
     },
     {
       "column": 14,
@@ -3186,8 +3186,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c14_r18.webp",
-      "bytes": 16704,
-      "sha256": "288A6C4F8683BF5AD3205BC09BD7103B6759B71B8A871302F57B390D70782A54"
+      "bytes": 105942,
+      "sha256": "F9E17012AFE19044CE8E566852D5D58F2CE08B1A29CFFCBA958BD2B6AADA2BCB"
     },
     {
       "column": 15,
@@ -3197,8 +3197,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c15_r18.webp",
-      "bytes": 12078,
-      "sha256": "F80BC99E2407C77D30A20B9FA61BF300CD7F228A14265A3D31D880C227BB52FC"
+      "bytes": 82684,
+      "sha256": "56340FF64C60E707B009E4D0D8DC68807929B290BBF7227DBE0657FD2EE8BC61"
     },
     {
       "column": 16,
@@ -3208,8 +3208,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c16_r18.webp",
-      "bytes": 11556,
-      "sha256": "908F66E9E1512A99AA13ED89760C21495C1DC7AE6E652C6FFB43DA3DCC089D48"
+      "bytes": 78620,
+      "sha256": "D9A42B11D9BD125487940B3E0B84E6FE20C7965F8F7EBE7B71AF9070C7BFB724"
     },
     {
       "column": 17,
@@ -3219,8 +3219,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c17_r18.webp",
-      "bytes": 9678,
-      "sha256": "D32422B1163638C3B89842D89E995B305977CB35DE6EB9069357C3CD90F52FDD"
+      "bytes": 73732,
+      "sha256": "D63DCD2489C88FEC73AC789E8E947F2AB0FD83DA8B62D87804DAFF7400F28BCF"
     },
     {
       "column": 18,
@@ -3230,8 +3230,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c18_r18.webp",
-      "bytes": 9564,
-      "sha256": "9CEEB3424751AAC7357AA0AD164D5A5ECA9DF4FC1069C9725541C2AB8C6E73BE"
+      "bytes": 60352,
+      "sha256": "56CD9E6E774883B7F81341D2BA63B3BF7A2A39AE6A5BCCCF0394EF03829046E6"
     },
     {
       "column": 19,
@@ -3241,8 +3241,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c19_r18.webp",
-      "bytes": 9140,
-      "sha256": "D7D3BFF483B22ABF95660EF08148E9BD3F9ED28203BDD47674868A141374CB80"
+      "bytes": 63528,
+      "sha256": "6872129B9C1E31AA11C4CF793217F89DFF11F4B56E317B4CE122918D2887EFB8"
     },
     {
       "column": 20,
@@ -3252,8 +3252,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c20_r18.webp",
-      "bytes": 9852,
-      "sha256": "D641673E6B0BA7571F51B58C7EF1CB1B69668F5C80B82D6DA9299214C3827748"
+      "bytes": 76632,
+      "sha256": "F1B8DEFAECC83CFE2A4F3DF7878D3332EADA6A67F7A5476D8737150C049F7F26"
     },
     {
       "column": 21,
@@ -3263,8 +3263,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c21_r18.webp",
-      "bytes": 9308,
-      "sha256": "6CC7D324E20E1B8CBCA1DA70829CE837B734652FA2C3A8AADD47BF1A4D8B7C37"
+      "bytes": 73886,
+      "sha256": "C6AE987C9705AE0CD70221F95F111690BD88DF722E2A4F4FB6AC8AC249513DAF"
     },
     {
       "column": 22,
@@ -3274,8 +3274,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c22_r18.webp",
-      "bytes": 3908,
-      "sha256": "4CF71F574F79E1830047C063E558EC301B7071AF24B5CC5C367F8B5C42B0FFA3"
+      "bytes": 15924,
+      "sha256": "EAD4A06B81EB65A15008DF86AAB51D4D021B44D77D5A14C3E47E59BB1C16343E"
     },
     {
       "column": 13,
@@ -3285,8 +3285,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c13_r19.webp",
-      "bytes": 14868,
-      "sha256": "BB740927F87E4398FAC56E1B9F2948673C219EBE755EF31BC20C121700F30E73"
+      "bytes": 86174,
+      "sha256": "806D9A2A6043246FA15278D9F74D42BB2A3F93ABB28D7B94959BEDEC10A449C6"
     },
     {
       "column": 14,
@@ -3296,8 +3296,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c14_r19.webp",
-      "bytes": 14580,
-      "sha256": "3BD0684C6019B078F9FE7DAA18661BBA62FBDE646BFDCC941DDC8661FF95B9D2"
+      "bytes": 96188,
+      "sha256": "D377A76AC7A81F84CC4AF2B1421617523496EFEB9547097E505FB604016DB33C"
     },
     {
       "column": 15,
@@ -3307,8 +3307,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c15_r19.webp",
-      "bytes": 10508,
-      "sha256": "89DA1324987CED225E22CA81915D305578F22B6D49410F43F83173286D003389"
+      "bytes": 75674,
+      "sha256": "B1C6FF9BD9775F45027C825392CBBC9CB067119F587B8B3CEF92BCF2569CEF35"
     },
     {
       "column": 16,
@@ -3318,8 +3318,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c16_r19.webp",
-      "bytes": 9800,
-      "sha256": "F8FC6BC26313D3B38F43DE3A2B5C045067553894D43115406AC6A2C1958FD5FD"
+      "bytes": 77000,
+      "sha256": "BB26170F28996250D49A7D6BAA60753B9423E1428F3EBD2314685320C5C57099"
     },
     {
       "column": 17,
@@ -3329,8 +3329,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c17_r19.webp",
-      "bytes": 10248,
-      "sha256": "4670DB60AFD5E70FF283292489D1CEBE9B1F746C694CB226B2003E72516B4731"
+      "bytes": 74452,
+      "sha256": "4A79B1D41133D338A6ADFB2E8F62BD0488AA7313355E9CAFD81500EB2A283535"
     },
     {
       "column": 18,
@@ -3340,8 +3340,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c18_r19.webp",
-      "bytes": 8386,
-      "sha256": "36122B8F5004415484FC94F5D24DF6D69C63535F2916127FBB75B4209C5AE7C3"
+      "bytes": 53006,
+      "sha256": "FB0FCF3EA035B5457D30F746C1226D2F88631A609FE6885E745300856F748718"
     },
     {
       "column": 19,
@@ -3351,8 +3351,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c19_r19.webp",
-      "bytes": 8838,
-      "sha256": "89592D4C0EA4BD82122E57F697F02E64C87B92CD66211837A0F64AA5A090B7FC"
+      "bytes": 64466,
+      "sha256": "BEA37A4DA36E87869C2D67BA460C4C02D46633042B156B6D381DFFA862842CE4"
     },
     {
       "column": 20,
@@ -3362,8 +3362,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c20_r19.webp",
-      "bytes": 10600,
-      "sha256": "B1C2CDFD3F1A17B9E5985BA871E6B4BC8BA51FC3C1057DDF141CD0AB96069688"
+      "bytes": 79204,
+      "sha256": "FE156C749BEE64F08455D99D098CE0B7F08E7448A6987F0F99D9E8DFB1A4B9FA"
     },
     {
       "column": 21,
@@ -3373,8 +3373,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c21_r19.webp",
-      "bytes": 8350,
-      "sha256": "3AB5859CFAF227E22CC9F47E57B72AD176E359018C47F1DF8174AF6420C24B1B"
+      "bytes": 43280,
+      "sha256": "4F5EDE1756A9726DA1281A055F61CAB5602C852A839AD97E7D78895DF2956CC1"
     },
     {
       "column": 22,
@@ -3384,8 +3384,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c22_r19.webp",
-      "bytes": 1188,
-      "sha256": "BF80C06075286854D50A6B170EF42EF9CC6B5878D843ED29B397531394C0E6E5"
+      "bytes": 1204,
+      "sha256": "AC78BE29C0D7A8A2494B27DD806FC45B10A5B826937161A2423888A2E90CB1D3"
     },
     {
       "column": 13,
@@ -3395,8 +3395,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c13_r20.webp",
-      "bytes": 15228,
-      "sha256": "C29D574809498992FAF2717B4AF791DEC8F7E1F9D8C75D1187F2B29AA6956507"
+      "bytes": 80516,
+      "sha256": "8180A9A768202828613AD79281FCFD9AA6042B448F48227CE0D7DDCFDCFF8E44"
     },
     {
       "column": 14,
@@ -3406,8 +3406,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c14_r20.webp",
-      "bytes": 13418,
-      "sha256": "320B000BC5F4FBCC816E6B817C3FA413D40530A73067FEBA180557EDFB2CD492"
+      "bytes": 98866,
+      "sha256": "981A2E1D6D6CDD8B58B82D4E69F68D2A2BC9C90880A91C4B5C3B9D20EDCCD3D9"
     },
     {
       "column": 15,
@@ -3417,8 +3417,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c15_r20.webp",
-      "bytes": 9928,
-      "sha256": "EEE6DA21B128E25BD4589D6B1082AE4A16BA92169F93E6BB6DF721993119000B"
+      "bytes": 77326,
+      "sha256": "54F5EB8E24C51C13BC671AD18A863C150F276CC6E158E31EF5FD094260217031"
     },
     {
       "column": 16,
@@ -3428,8 +3428,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c16_r20.webp",
-      "bytes": 9442,
-      "sha256": "8B213299F318B2EE29496EAFB7ABBA694EB379859887BF2D24BE7BD295195407"
+      "bytes": 90346,
+      "sha256": "235ED286C2D36F1CBD4B22B69DBC29460EA362543E41D5EF1D9AB40B93FD26BD"
     },
     {
       "column": 17,
@@ -3439,8 +3439,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c17_r20.webp",
-      "bytes": 10656,
-      "sha256": "D042DF424FFD548980A30FFAD1C0FAA4AF67B94B6CDE7A95A53CE12855077112"
+      "bytes": 77786,
+      "sha256": "A3DE916E4AF5E3A69AE7D3E648580458F4C777827374837A300085CCE29FDC96"
     },
     {
       "column": 18,
@@ -3450,8 +3450,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c18_r20.webp",
-      "bytes": 9346,
-      "sha256": "9E91490BBA3337B889F851B9C15110AE1AAFC10BCBC37CED9BE416DF087B16B7"
+      "bytes": 61818,
+      "sha256": "AD0E6FF6B856BDE715D34D01123C10EBBF1911ABC4405519DC4E889482BBDCFF"
     },
     {
       "column": 19,
@@ -3461,8 +3461,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c19_r20.webp",
-      "bytes": 9002,
-      "sha256": "E649827A1EE3C0654F0C6DD34B25B50377389E191C051D0A1567AB134C74D12D"
+      "bytes": 53730,
+      "sha256": "9806FE93680B7E688EF70C6C8053C2453BE49771C39272D966023BB26A1E8355"
     },
     {
       "column": 20,
@@ -3472,8 +3472,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c20_r20.webp",
-      "bytes": 9542,
-      "sha256": "FCABF7D7E98897A139320F7004A21F186412FB39B29C478E7559C7BDEB6BD1DE"
+      "bytes": 47720,
+      "sha256": "6907D7BB66BD7870B101C30FE8C5AE16481FA695A7C7F2F4A0BA5333CDD1221C"
     },
     {
       "column": 21,
@@ -3483,8 +3483,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c21_r20.webp",
-      "bytes": 2430,
-      "sha256": "D55A6414EE508C129175A3A6C35E5CC5CFDEB9BC38F8B3E90A42E358B29C1901"
+      "bytes": 5232,
+      "sha256": "ECFD36EEF80AABAE37DF4149A22F8B303F51FB91F8DE56DA4280880F0BEB7112"
     },
     {
       "column": 13,
@@ -3494,8 +3494,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c13_r21.webp",
-      "bytes": 17578,
-      "sha256": "179069A80665F468369A758C3B7B034A4AFA61F6B51DC2ADAC193F27067D8049"
+      "bytes": 88748,
+      "sha256": "D6EF016986173877320A5DAEA1925F26EC74D1EEDF5924CDA478A4F14E5CAD80"
     },
     {
       "column": 14,
@@ -3505,8 +3505,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c14_r21.webp",
-      "bytes": 10988,
-      "sha256": "A651FAF08D96AC0E999BB023615098890E3FFF7FB811A34D5CAF589DD0BCB962"
+      "bytes": 75746,
+      "sha256": "81DE8495A757A049BD7907870736CA632D551F21A439F3AD88C71CE662E9A218"
     },
     {
       "column": 15,
@@ -3516,8 +3516,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c15_r21.webp",
-      "bytes": 9560,
-      "sha256": "D2FA95071F1E21BF04BD3956B87FD52926CFF0EAC1B1707DAE36E086E4B53F7B"
+      "bytes": 67812,
+      "sha256": "20BC0ED0D55733B0691B4C3709F93736267E190526ED1CFB49CBBC71001D229C"
     },
     {
       "column": 16,
@@ -3527,8 +3527,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c16_r21.webp",
-      "bytes": 10860,
-      "sha256": "83833A563CFB1E21F2C46EDEF288684141CEFB45FB8C484FBA55B1EE681E284B"
+      "bytes": 85426,
+      "sha256": "D028BBF21F68871BF0330242572428E3F236C9338EF5AE6216C7DA01F7AB4E0C"
     },
     {
       "column": 17,
@@ -3538,8 +3538,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c17_r21.webp",
-      "bytes": 10720,
-      "sha256": "3D128185B78E3EF01CB09CCCF13CDD89049FD9B8D4A4AB89AC1731CBA2533955"
+      "bytes": 78418,
+      "sha256": "B140979E8AFFEA5C88B59A5C0D0979D7C10B71A18BE8F353F86CD66E5E4E765D"
     },
     {
       "column": 18,
@@ -3549,8 +3549,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c18_r21.webp",
-      "bytes": 7846,
-      "sha256": "78DC599648029C8A58D2B494D743C178866DB86D7E4459ADDD23E20A94F8BF69"
+      "bytes": 53274,
+      "sha256": "712BEC3A9627F51D5BBF3A6E2A8EEEC3C3D9BF03971A079E3F4BB5A872976F14"
     },
     {
       "column": 19,
@@ -3560,8 +3560,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c19_r21.webp",
-      "bytes": 7850,
-      "sha256": "5280CC4AAB64621FC45922A443BE4FBF5D177487C641F48C70BA23AA9335385B"
+      "bytes": 39402,
+      "sha256": "4D11A0145C339548E34FA18A63684EE718777456AD7980988CF030EBB8B3804B"
     },
     {
       "column": 20,
@@ -3571,8 +3571,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c20_r21.webp",
-      "bytes": 3278,
-      "sha256": "7718C06E1F3728C42CF7462715F3CC9362E59694F1D8D5628F73800B073EDEB6"
+      "bytes": 7386,
+      "sha256": "9D8085821528E37B2DE8B2E0A00466F18480A2EDCAEC99ED4D103801680B95DE"
     },
     {
       "column": 12,
@@ -3582,8 +3582,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c12_r22.webp",
-      "bytes": 2674,
-      "sha256": "4C03962391356A34B8713641B276185546EEBF78A9A73C0E53CABECC76D96F6B"
+      "bytes": 10896,
+      "sha256": "2893D7A74F6C8675D54F10C5DDE17180369D0C73723A23D599DA7D8DBBFDEB45"
     },
     {
       "column": 13,
@@ -3593,8 +3593,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c13_r22.webp",
-      "bytes": 18040,
-      "sha256": "42B5FBFDEC6916346D4D653E1FE4F8D9F11B91D2CAB240242D46783975091F0A"
+      "bytes": 100232,
+      "sha256": "633BFAF3F39BE9362D5AD92E90EECD5AEBC5D602BED973AB73B4C8D62F2A4AB5"
     },
     {
       "column": 14,
@@ -3604,8 +3604,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c14_r22.webp",
-      "bytes": 11136,
-      "sha256": "FB57F96C9A761CC6BEEE1669864E3A976E5E89DE9E965E2CF6FE378723450770"
+      "bytes": 71432,
+      "sha256": "79D7BE4A0CDF58A081FD8A14D36B4CCA6463AE2447741754D3F2D436DF5C1E59"
     },
     {
       "column": 15,
@@ -3615,8 +3615,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c15_r22.webp",
-      "bytes": 8888,
-      "sha256": "C295522F7A528588375F4B927448356173848B7BB1CFD7736461DA27A8D9334E"
+      "bytes": 57884,
+      "sha256": "AC3E5FF1C12CB9BBF2D9D4C82B288056335BF7CFBDA7165642B129A3A1D41A5F"
     },
     {
       "column": 16,
@@ -3626,8 +3626,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c16_r22.webp",
-      "bytes": 8808,
-      "sha256": "8122CFF44490BEA94EA59588DF6331AD2C22299E0E7E7D4E09328385C90BD739"
+      "bytes": 75402,
+      "sha256": "0D2A0DF22CAF126DABECEAA9CB42D3C54D84A9A5B344149D7C86EA107547C0AF"
     },
     {
       "column": 17,
@@ -3637,8 +3637,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c17_r22.webp",
-      "bytes": 6922,
-      "sha256": "8CE38EABBDC0F3A83EEB89698F2248A64F80F9D50BFEE05610F0201A27877DB8"
+      "bytes": 61712,
+      "sha256": "CA5F018736F301E2ED14287CA5F79292502B621F3E7F3CB424C74AA9EF35E687"
     },
     {
       "column": 18,
@@ -3648,8 +3648,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c18_r22.webp",
-      "bytes": 7096,
-      "sha256": "2B1BA5D64CA1539EF3A4AB8E46EF283B8D2F1A272D766F32954D4ECDE516DCA8"
+      "bytes": 45818,
+      "sha256": "E27FC2AB0131722A8BE515DE0D6973F8F13C56980AC8907C41345484E6ECDB7B"
     },
     {
       "column": 12,
@@ -3659,8 +3659,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c12_r23.webp",
-      "bytes": 3816,
-      "sha256": "CACD5F282A339F748B9973E18D9B0B4D991E612784867C0008CEB74E74E5C886"
+      "bytes": 17090,
+      "sha256": "CFC5CED0D0BE89895851F94C56CDC993ACD71C26FBB4B0A315FF6112F91BC0AF"
     },
     {
       "column": 13,
@@ -3670,8 +3670,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c13_r23.webp",
-      "bytes": 14530,
-      "sha256": "D61EBB5EB7E5AFBD1D1E2587D8A153F026D4FDE8D33BDFF81BB46C5FCDE77B02"
+      "bytes": 80308,
+      "sha256": "CCC0527C0C3B66C2F04DE135175BCBB9CA376ADCB7788AA734543A2BFE4D93C6"
     },
     {
       "column": 14,
@@ -3681,8 +3681,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c14_r23.webp",
-      "bytes": 10808,
-      "sha256": "B17696D423CAA0077D4E6B93A532C7026820344EFD6BEC6FB1CC85747A262EAF"
+      "bytes": 76992,
+      "sha256": "8CE27B24F803989695CCC49C6BDAAA451AB22AD4401C21B5AD8EB7011372F2CC"
     },
     {
       "column": 15,
@@ -3692,8 +3692,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c15_r23.webp",
-      "bytes": 7348,
-      "sha256": "369FDF08D277792C981EEE7464B03F8388E2E766063B4BC2CBD0B14ABB435EFD"
+      "bytes": 59256,
+      "sha256": "38F7BBD4D214B075EF92136E491C64D49B8B97F5F40175BDCA80AC0DA9E130EA"
     },
     {
       "column": 16,
@@ -3703,8 +3703,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c16_r23.webp",
-      "bytes": 8462,
-      "sha256": "E4F26D0C79C5A6998308C75A8EBA81385BD319080D254109F07901262CC6390C"
+      "bytes": 62018,
+      "sha256": "64891AD8EA46B5A3ECDCF9F1DE05620133912E00899EBAF3F91F0D2820903C38"
     },
     {
       "column": 17,
@@ -3714,8 +3714,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c17_r23.webp",
-      "bytes": 6254,
-      "sha256": "278D53502E55C4EEC9B32EB02B6A683C5CDF17E3EAC3C3A50AEB13E3119E19C2"
+      "bytes": 29492,
+      "sha256": "E23288D8B15883E8194CA1FC04EE5DDACF96D1DAE943D28FE6C00BC8991FA7E9"
     },
     {
       "column": 18,
@@ -3725,8 +3725,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c18_r23.webp",
-      "bytes": 3262,
-      "sha256": "2AFC42825ACC52A7A1C318DE0FC8C7836ABB5B17A45CC45B3FD63FF6D2154F4E"
+      "bytes": 13540,
+      "sha256": "4DDCEDB8B1F9CD4FC333A033F76B6C90EA5BAECFC17666BD1D6B287155A5CAF1"
     },
     {
       "column": 12,
@@ -3736,8 +3736,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c12_r24.webp",
-      "bytes": 3376,
-      "sha256": "7BB440E9172704CE5F54E93A7106A0C5A88092DD143CB72D2328C66F57FDB7E3"
+      "bytes": 16320,
+      "sha256": "027C8119813AA25626D3523E5C3E12E1497A7B4CF0F9E40352D82D666FFEE6EE"
     },
     {
       "column": 13,
@@ -3747,8 +3747,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c13_r24.webp",
-      "bytes": 14924,
-      "sha256": "6CE0CED0274F9700D8E0530AEA43B362E6E2B5395EED91B94D5D61E1FB24A24B"
+      "bytes": 80188,
+      "sha256": "BBF2811EE047FC629EE474198D4B4D3C77A4588DC79D801B6172873FE92EDD1B"
     },
     {
       "column": 14,
@@ -3758,8 +3758,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c14_r24.webp",
-      "bytes": 9718,
-      "sha256": "69ECDBA2345F0CCF7627CEE4C0A431DB3383BDF56EC09EC2732AA0FD00F0EC5B"
+      "bytes": 65998,
+      "sha256": "1AF45C03444198A0F2F51461B698F5C46FF3A9F08C5AF86FA85069552415A317"
     },
     {
       "column": 15,
@@ -3769,8 +3769,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c15_r24.webp",
-      "bytes": 7792,
-      "sha256": "68AFA246F7E310CEC08C60BC1B9CBD0E01A1605B0AB54A37B12DA8E1E6D56F26"
+      "bytes": 61534,
+      "sha256": "805DE42583BBD5E3CC12A11AFC28CAA9CBB4A5ECD8ECB6334B944F5D5EE47A8C"
     },
     {
       "column": 16,
@@ -3780,8 +3780,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c16_r24.webp",
-      "bytes": 6896,
-      "sha256": "BC8F617EEC52C40D91C5B912DC55ECBF61D3717F7A4102BCB84509F08457C7C0"
+      "bytes": 32822,
+      "sha256": "A07F89715DB874835B21751827FBDF1E4FA9C43B456422C22B9C659F539BE334"
     },
     {
       "column": 12,
@@ -3791,8 +3791,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c12_r25.webp",
-      "bytes": 3686,
-      "sha256": "B630AF4663A1F719CDAC3E2B1EE79DCF2C78CC25AAF39348320EAEACBB0D1286"
+      "bytes": 13924,
+      "sha256": "D2CB3A71F6F81D0520DA2C3266ABE4BEEFAC5895B83DBA05753C910D4B548D5F"
     },
     {
       "column": 13,
@@ -3802,8 +3802,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c13_r25.webp",
-      "bytes": 18324,
-      "sha256": "E010D8D306981573A3CFF1D9F98CA1BA7C53CC6013518D9BBA031462CF44AE45"
+      "bytes": 80296,
+      "sha256": "747748EF7FA934BE170E69B1E9843A9A1C743C14CED77BBB21FE7676BAFBA499"
     },
     {
       "column": 14,
@@ -3813,8 +3813,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c14_r25.webp",
-      "bytes": 12022,
-      "sha256": "89BFBACB2F1568F864A93B801C2B1059E65E29CEE840241F7EEFAFCBFCB7E38C"
+      "bytes": 80634,
+      "sha256": "C4175A47A44DF61E921FF08E75A23C6B441BD18478AF18DDD6A5901271C6C97D"
     },
     {
       "column": 15,
@@ -3824,8 +3824,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c15_r25.webp",
-      "bytes": 9304,
-      "sha256": "A784A624B4283D67F3B5509D1934D13022C165F7294340B776125FA203BAF50C"
+      "bytes": 64560,
+      "sha256": "8B0CB8CF3D1F483342A24CC45AA3798D55BC92166FBBBA224301AC3DF5C5BDC8"
     },
     {
       "column": 16,
@@ -3835,8 +3835,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c16_r25.webp",
-      "bytes": 3280,
-      "sha256": "CECABFE9683C4C67565180F8D2A2EC3CD0168AEFF46BDF92C60D6418AA70E66B"
+      "bytes": 9050,
+      "sha256": "8F92340B53C575E6F4F43695EDE92243D3B707F9DC70685C1D5DE818B6315555"
     },
     {
       "column": 12,
@@ -3846,8 +3846,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c12_r26.webp",
-      "bytes": 4750,
-      "sha256": "40CBA791BB8D78F28DE55BF2442D297DC5141D29EBE0EE8C21C442A74BE3E95B"
+      "bytes": 13570,
+      "sha256": "8492E95DA2A0E8ACEE42B8B7A21817FEE593C629173ABA423B38850DBA62EB5E"
     },
     {
       "column": 13,
@@ -3857,8 +3857,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c13_r26.webp",
-      "bytes": 19178,
-      "sha256": "2FB84DB5E17CFA95F0D8BF5D2404EAE5B58FA2120BA97AB114E8D3AF96D27FD6"
+      "bytes": 83938,
+      "sha256": "21C3C3F69F2A4E0620D7FD86D3CD51E84B973A9038DFCD48083BAB1EEB545A80"
     },
     {
       "column": 14,
@@ -3868,8 +3868,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c14_r26.webp",
-      "bytes": 12074,
-      "sha256": "CE5469CBFB138E8C2FEDDF3405D59D439C4E779DD8D28549A11BD7476BD688E6"
+      "bytes": 82014,
+      "sha256": "3FF180769124709C70166A7BB31C67EE1F0CEFF0CC940CCC49A10181F0294930"
     },
     {
       "column": 15,
@@ -3879,8 +3879,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c15_r26.webp",
-      "bytes": 6440,
-      "sha256": "564C821B0EEE49261C4F43DC54A22DFE06F87ABBB41BCE81684AB87A74F2ECCE"
+      "bytes": 35674,
+      "sha256": "9AE0B21075CDDEC1687BADB1B61E5FD0A4DE8F167E60B3CF73BB6861480CC285"
     },
     {
       "column": 12,
@@ -3890,8 +3890,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c12_r27.webp",
-      "bytes": 7568,
-      "sha256": "96796D2453BFB231BDCE11DE65DF6EBED6FD6F08307F7AF9410E822627CD9AE0"
+      "bytes": 30512,
+      "sha256": "EE84271573DA9D4D83D814EC3D0A9E77AB2378CE4802AD7DA293DB15F8DD11F8"
     },
     {
       "column": 13,
@@ -3901,8 +3901,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c13_r27.webp",
-      "bytes": 23964,
-      "sha256": "AB3524679F77174C8D551B3080B78A3A487F882BD6A9B95B4C031140E4B756C1"
+      "bytes": 107486,
+      "sha256": "74DDD721A551208FA93BCC2ABA0AC7386520FB5EE71440F439CA9B14B5EAF72A"
     },
     {
       "column": 14,
@@ -3912,8 +3912,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c14_r27.webp",
-      "bytes": 11696,
-      "sha256": "8C79AC5B77D5BB88D1B6C4D4153E7CA2646CFC9A881861FC2A1F26E651C3A4BB"
+      "bytes": 86388,
+      "sha256": "64AC6ABB45B0210A3C736F79E636C3C67B3A92957DFAA4D93F4DF66B18E2B9DE"
     },
     {
       "column": 15,
@@ -3923,8 +3923,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c15_r27.webp",
-      "bytes": 6506,
-      "sha256": "9E910B4D4CF009B41E11AFA430F4CB7825EA15EC71EEA3F29C55D91C0CB671EC"
+      "bytes": 34302,
+      "sha256": "87750926697A4BCB7A8DB04010AB92936FF662DABBE50FC3BF363B753C92D870"
     },
     {
       "column": 12,
@@ -3934,8 +3934,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c12_r28.webp",
-      "bytes": 9828,
-      "sha256": "5587A309F8AD2EEAFF5C40750A6C88CBBB59E069D2136880F68534CD70B152B4"
+      "bytes": 49734,
+      "sha256": "FF8D17126CB8B158DCC715494E18F23A79C6E2114B91AA589243C17B617155D3"
     },
     {
       "column": 13,
@@ -3945,8 +3945,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c13_r28.webp",
-      "bytes": 21910,
-      "sha256": "074D9FFEA925C056430EB27C37274CE5288E9E154A217B4A23855E0B2825CCEC"
+      "bytes": 104464,
+      "sha256": "D9DF399D9AA87B972A972E8DFF209E1B8761BF34E10429949601F8FDD2725DB6"
     },
     {
       "column": 14,
@@ -3956,8 +3956,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c14_r28.webp",
-      "bytes": 10736,
-      "sha256": "4EA0483D3EE77140E15911CC9086120A03B180D45F11966EB713C90489709B7E"
+      "bytes": 79824,
+      "sha256": "4764B3675E852ABE31B5A7E060E7DF5A27D3B448DBAA373EDDED28818F17D655"
     },
     {
       "column": 15,
@@ -3967,8 +3967,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c15_r28.webp",
-      "bytes": 4470,
-      "sha256": "2C9953D88AA1046DE82B827122B54477EE95A6597CB8C85C79C7B6C4F1FBECDD"
+      "bytes": 16060,
+      "sha256": "BF7CF7FA8BD540752A72501FB6B9A0024934A8B93BCF543318CD38833E6F8809"
     },
     {
       "column": 12,
@@ -3978,8 +3978,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c12_r29.webp",
-      "bytes": 6512,
-      "sha256": "D966A3EC0BDB88DD626433C7B336FEE33326CF8B47FE0BA03B8B9E2790C0D9FA"
+      "bytes": 31686,
+      "sha256": "33E114000FAFE70EB352C93C921C305E903DA5B6B4A49D1C446B701532FFBA82"
     },
     {
       "column": 13,
@@ -3989,8 +3989,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c13_r29.webp",
-      "bytes": 20092,
-      "sha256": "E353661CE3AC0EA5E88E0920EE5B620C25176C0B90F228484157EB898B47F225"
+      "bytes": 91682,
+      "sha256": "631E32BC7A150B3D4385F8376A5DE927D4476635073819AB25FB6E2D8D910E3D"
     },
     {
       "column": 14,
@@ -4000,8 +4000,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c14_r29.webp",
-      "bytes": 8470,
-      "sha256": "FAD0E4CAEC37A8BFC7B32233DDC1FE1B32AFD7255A37359A7187B63B971BB720"
+      "bytes": 45310,
+      "sha256": "BF2F87E8A38E052EE3F8B955F76CB1E522C6F62E7F834057F48B96F16E0673D8"
     },
     {
       "column": 17,
@@ -4011,8 +4011,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c17_r29.webp",
-      "bytes": 5684,
-      "sha256": "4A4C1D9B52E39422083574DA0438C2EDE14ABD3DB544C71EC79B1C7A7F56FE59"
+      "bytes": 19024,
+      "sha256": "FEAD5F87C8ED848E22B9BCFA7850FA6190245247F70C869E608CAA5297CEA937"
     },
     {
       "column": 18,
@@ -4022,8 +4022,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c18_r29.webp",
-      "bytes": 2806,
-      "sha256": "FA866E6C6D9B77EF98F743017A278B6F67E8FE08A4E9E7FD675A462BCB12A9C1"
+      "bytes": 6798,
+      "sha256": "1FC96787B98A1C56299218FAA708654974333AD7548C1D371D8EB6B679C2F1CD"
     },
     {
       "column": 12,
@@ -4033,8 +4033,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c12_r30.webp",
-      "bytes": 2446,
-      "sha256": "127A6BE20D42517CFA38158CB256234110A3CB772DA846A02D503AE733D6176A"
+      "bytes": 10562,
+      "sha256": "927F4EB819C0DA685ADBC6909DFE6D88A430C6ADFD1CD528E3D52D7EDF4B9052"
     },
     {
       "column": 13,
@@ -4044,8 +4044,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c13_r30.webp",
-      "bytes": 19118,
-      "sha256": "883952A9176D6F54CD7F86CD178C13436A00B11D12F06134EF3EC927879E265D"
+      "bytes": 82392,
+      "sha256": "4D362B5E4ED11EE272482D247F9FA7B0237CE4040DEA35612018153A4E92D185"
     },
     {
       "column": 14,
@@ -4055,8 +4055,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c14_r30.webp",
-      "bytes": 10212,
-      "sha256": "2D14675652661355E569C7C297F61AE863A25B4E1D0CBD7D13BDC7E0088F22DD"
+      "bytes": 41060,
+      "sha256": "500157AB35CB7EF5BEA95AF840251D2D92713250A0A1C69A1357BE52EC5E8DB5"
     },
     {
       "column": 15,
@@ -4066,8 +4066,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c15_r30.webp",
-      "bytes": 2650,
-      "sha256": "E84D0F67E8DA3064DCD031BC4F2D7276ED49658A93D6CA8F574179624110AB64"
+      "bytes": 3428,
+      "sha256": "057B5C9D26BD47A6D5B777AF79F481E1604B0C4F370F26265E513A348934427B"
     },
     {
       "column": 17,
@@ -4077,8 +4077,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c17_r30.webp",
-      "bytes": 2368,
-      "sha256": "521487D98BB0BAC806654128DDD94166CD346DD51A0079868DAA6D0781AF7F27"
+      "bytes": 4676,
+      "sha256": "06A798CA27687E68F4417E9DD9BBAA1A023EE33173ADD43C04509BA2850E5C50"
     },
     {
       "column": 18,
@@ -4088,8 +4088,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c18_r30.webp",
-      "bytes": 934,
-      "sha256": "C57F47B55CF4A084A6F3ED3FF73722712AE7C6418DF314E50E35C81B32B91A77"
+      "bytes": 896,
+      "sha256": "FB7E322960C3486B7B28AFFB8B1DC78C2AB8B6AE7CD8A67DA4BDA32BA418F62C"
     },
     {
       "column": 13,
@@ -4099,8 +4099,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c13_r31.webp",
-      "bytes": 5606,
-      "sha256": "97AAB49F5DD8631167275B8992CC978A6FAAD89E2199EC929E1718C6A87F9841"
+      "bytes": 24638,
+      "sha256": "F5446D6759159FD4ED6A465593C83B8F5486F7A8F368869649504A6D915CCC1B"
     },
     {
       "column": 14,
@@ -4110,8 +4110,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c14_r31.webp",
-      "bytes": 18604,
-      "sha256": "D34B7AEA4B40B0C1F8B45D2C850DAC33D6694877CEE02A3F8DA5F1A2AEA16DB8"
+      "bytes": 84060,
+      "sha256": "A1FFEEDACCCD92B86635120689E71B20E97C0E6A10E1E694153A724A46110E5A"
     },
     {
       "column": 15,
@@ -4121,8 +4121,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c15_r31.webp",
-      "bytes": 8392,
-      "sha256": "1660BA25C19465153D7D1D44FD11CDABA8D1C1FFC366454F00B14D1908C53C7E"
+      "bytes": 34390,
+      "sha256": "8CBB43185F49FDA1FEAAD74DF606E47E90BDA5805C7A40ABA6661FBBD5295D8E"
     },
     {
       "column": 16,
@@ -4132,8 +4132,8 @@
       "width": 512,
       "height": 512,
       "file": "south-america_ultra_c16_r31.webp",
-      "bytes": 1470,
-      "sha256": "A0AB1E18FA294106CF962EB34CDEA0A9B82806965E2090058E7203F2A1DF5EF1"
+      "bytes": 3184,
+      "sha256": "FC6C48BC65B0D19657A40F9E01F2A9EE74CD4E98A815154C0CF2ED3447391F17"
     }
   ]
 }

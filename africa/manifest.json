@@ -1,12 +1,14 @@
 {
   "schemaVersion": 1,
   "quiz": "africa",
-  "generatedAtUtc": "2026-08-01T23:50:13.517Z",
+  "generatedAtUtc": "2026-08-02T09:55:39.884Z",
+  "source": "ESA WorldCover Sentinel-2 median L2A RGB composite (2021, 10 m)",
+  "sourceUrl": "https://esa-worldcover.org/en/data-access",
   "sourceBounds": [
-    -180,
-    -90,
-    180,
-    90
+    -26,
+    -36,
+    59,
+    39
   ],
   "width": 16384,
   "height": 10240,
@@ -17,7 +19,7 @@
   "minScale": 6,
   "preloadRadius": 0,
   "sharpenSigma": 0.4,
-  "totalBytes": 2016364,
+  "totalBytes": 9924094,
   "tiles": [
     {
       "column": 10,
@@ -27,8 +29,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c10_r00.webp",
-      "bytes": 6374,
-      "sha256": "694ACC9E5DF9913225EEE0ECD96C8C0BCD4A5F7E866DFC2D6139F3894138264B"
+      "bytes": 27612,
+      "sha256": "2E709B92FF490546518D8F30BABBD6392AE57B33D74E330F066E47A8FFED7FF7"
     },
     {
       "column": 11,
@@ -38,8 +40,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c11_r00.webp",
-      "bytes": 13272,
-      "sha256": "051D23E4541FE45302EBB9F7203F7AB63CEBBCA92A756A643C809EBD9C0D7F3E"
+      "bytes": 62122,
+      "sha256": "ABFF903F9D84EBF18A49BEEB688D7B8DDEF8BFDCC3386769F00C6EAE09777ED8"
     },
     {
       "column": 12,
@@ -49,8 +51,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c12_r00.webp",
-      "bytes": 13114,
-      "sha256": "13B283DF9A31D80A14C3892E116B99BF21F6A64F79F9F464A1CE724C197C83C1"
+      "bytes": 67486,
+      "sha256": "7A7F2B05E75AAC72AE341C0BB2424E8ED807CD4F3AF6EED642AA0F0D09F44A68"
     },
     {
       "column": 13,
@@ -60,8 +62,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c13_r00.webp",
-      "bytes": 15148,
-      "sha256": "BB75FCB7CE38C8F952B6C74ADBE225557E9F74E59E5547F389B01A89ED00DE8D"
+      "bytes": 74418,
+      "sha256": "78CB39222D05890C7C4167C73BED90F5BC2A349826C8040A665D05CC77AEF15C"
     },
     {
       "column": 14,
@@ -71,8 +73,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c14_r00.webp",
-      "bytes": 12650,
-      "sha256": "6F04AD1C138588639FF77A0C35D6C11980D3793C2CDDCA80D04AEEF50477D648"
+      "bytes": 60650,
+      "sha256": "AADFF2CCDDCC3E626573DB530408685D3E3A421BEE2AAD2989A1118E176AC400"
     },
     {
       "column": 9,
@@ -82,8 +84,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c09_r01.webp",
-      "bytes": 1062,
-      "sha256": "22B6BDF0ABEDD3B053E35EE9F4E7BF3989093AB1ED560790332A63DCA66167C9"
+      "bytes": 2220,
+      "sha256": "0366CFCEA4ED3FDE0A039D5DD3CB8B6D05EFBF4330E428D0A619C11DE179D28D"
     },
     {
       "column": 10,
@@ -93,8 +95,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c10_r01.webp",
-      "bytes": 15862,
-      "sha256": "D54390CAE7AA1E88AB7D467E06CA6A8141F3E037D2C9D36EFE9E437711684A37"
+      "bytes": 92686,
+      "sha256": "000B426156BBCF104289BEE1EBAEC9745349F37E4E1AFB6AB48487E869E80D3F"
     },
     {
       "column": 11,
@@ -104,8 +106,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c11_r01.webp",
-      "bytes": 12922,
-      "sha256": "534C6B3B1D4A5090A6B89B66665E3EE9CEA97B180875BA41D79AE6185ABDA991"
+      "bytes": 63386,
+      "sha256": "385D7C598A3ABCED93D56AF004F42C16B5FA9CE7997C7F3833D58A568F18FF89"
     },
     {
       "column": 12,
@@ -115,8 +117,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c12_r01.webp",
-      "bytes": 6476,
-      "sha256": "3B5CA60B13EA1F5AF6D2FD98217FF42B36C97B0370BD61B35CAA8CFE314C0B33"
+      "bytes": 22476,
+      "sha256": "11BED90E1F78F5CAC8F9A5D2E68C8C2AF8AD19C636E7524A6561457814EBA38E"
     },
     {
       "column": 13,
@@ -126,8 +128,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c13_r01.webp",
-      "bytes": 5230,
-      "sha256": "C2AD9971F586D5ADCFE4986ADD1CF7967C90B0D95BD66295C324CD7A419CF165"
+      "bytes": 10790,
+      "sha256": "DFFE611EBCC63FC6CC5CE66CF276EEFA249EDEED4A79A31F25B676C056EF3D74"
     },
     {
       "column": 14,
@@ -137,8 +139,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c14_r01.webp",
-      "bytes": 7146,
-      "sha256": "564095FFAF63273A9443EFA15C375592DDA2579FF42CD1573E1961C4E15BF1C3"
+      "bytes": 18090,
+      "sha256": "D88F26A825F7C34BAC1BC92F4CECBF639C544D9C9AD10CC139E751331E1DB09C"
     },
     {
       "column": 15,
@@ -148,8 +150,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c15_r01.webp",
-      "bytes": 6496,
-      "sha256": "6FB884CE6C8B56B2F359B89C111D692231722EF9DC31E4A3D8C0088297F1DB8E"
+      "bytes": 27060,
+      "sha256": "4B6AB792D4901E554457293BDAB9A530E4F9EFBB00F358CEB0EFEEA2110468F6"
     },
     {
       "column": 16,
@@ -159,8 +161,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c16_r01.webp",
-      "bytes": 4742,
-      "sha256": "3D4C87A75A2C12D6A41E7FB96EB81163CBFADC51365923ACAD13D5BF61CD272C"
+      "bytes": 13082,
+      "sha256": "23341D7DD6C138579D6B99CE85428CA53F76947FA5E12C04BFCC5CB5B2566BB2"
     },
     {
       "column": 17,
@@ -170,8 +172,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c17_r01.webp",
-      "bytes": 5740,
-      "sha256": "E5606DC60304E04B7411FA80670864C22942C208F99689B4C7C579459EB66AB2"
+      "bytes": 18958,
+      "sha256": "C712D1A1E0AD427768CB5D07174B539445CC6DFB872A4622A4AA8C6D3AA7C506"
     },
     {
       "column": 18,
@@ -181,8 +183,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c18_r01.webp",
-      "bytes": 4300,
-      "sha256": "2C5398D45BCFFF3550E4878F12C104FF0C7A607EB152B6DBF2BDC28016D26273"
+      "bytes": 10930,
+      "sha256": "8FDACB074CFBC671215CCF370768379C98B6D6B53362CFD9A925E8A392D548D9"
     },
     {
       "column": 19,
@@ -192,8 +194,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c19_r01.webp",
-      "bytes": 6270,
-      "sha256": "6A7FAAF58F2012E2FA81B1A96C56979A88A1CCCD9A647D1A3BAFC72218947E13"
+      "bytes": 28396,
+      "sha256": "85DEB5D396F2FA3E0D2626F17A517E3A5B56AD2EFE2D5A69F91E1D3C7520E6B0"
     },
     {
       "column": 20,
@@ -203,8 +205,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c20_r01.webp",
-      "bytes": 15664,
-      "sha256": "748643EB9214DC85C8588469ECDCD58E1EFE1603964C2F48C538EDEE019D98BA"
+      "bytes": 86518,
+      "sha256": "26DD523DFDD2D654BDEFBC9B1C1A79D692912C2B49DED6BD27189BA246939209"
     },
     {
       "column": 9,
@@ -214,8 +216,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c09_r02.webp",
-      "bytes": 9824,
-      "sha256": "F3F13103D37BDE0C5456D4790FC143AADC6DE18557C9A6161C19FCAB66200C11"
+      "bytes": 36710,
+      "sha256": "B9DB15A0D8488D5AC3774478D58B409620539A9312F2BE1643163BEA83E5786B"
     },
     {
       "column": 10,
@@ -225,8 +227,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c10_r02.webp",
-      "bytes": 12272,
-      "sha256": "1A2CBEA93369578733375E11E23655F1139871BB5A443636C609F1278E3CE6DB"
+      "bytes": 56472,
+      "sha256": "C22F51F9E2010691B4115A38383C57DCC10F6F98FEB8841ACF323643427BC1CD"
     },
     {
       "column": 11,
@@ -236,8 +238,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c11_r02.webp",
-      "bytes": 9470,
-      "sha256": "8736644A736630219009106485B7FFC0A7D94335D23DFCF946911A9546D5C1F4"
+      "bytes": 40166,
+      "sha256": "9753416613665920E49062C769665893A90670CA34C0EEFA4BE14FC81393535D"
     },
     {
       "column": 12,
@@ -247,8 +249,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c12_r02.webp",
-      "bytes": 8922,
-      "sha256": "807E6AF3A8FC8D11FE59DF4E536764C6D2F3FF1600DFD6117E764D76CBCA1200"
+      "bytes": 36396,
+      "sha256": "B8740540313DC6182AB4885E64D40EB88A172A8D9F85907965A0FC201D4E269D"
     },
     {
       "column": 13,
@@ -258,8 +260,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c13_r02.webp",
-      "bytes": 9008,
-      "sha256": "F4459713ED0BE31590F801819679644F255041FE879B25963FB3CC1000BE29D9"
+      "bytes": 32052,
+      "sha256": "40DBAAEC2C5FD97A04E90CAE9C5FE4E60D8C08D106D2ADA9FEB200894ED9C798"
     },
     {
       "column": 14,
@@ -269,8 +271,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c14_r02.webp",
-      "bytes": 7814,
-      "sha256": "B67680B798859E7A8B724B92E6D39D6C58392F2B37C28810DAE9E492725F91FD"
+      "bytes": 35498,
+      "sha256": "54E3CCA7F57569A06A17343870614321B9F86F8F4B081C910A82B132D01402BB"
     },
     {
       "column": 15,
@@ -280,8 +282,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c15_r02.webp",
-      "bytes": 8194,
-      "sha256": "0D351A892F9D27A41D2970953C576A3E10A64A94E95951AD1C7C760AF51CF311"
+      "bytes": 38444,
+      "sha256": "2E81A92ED36F70CEB61B9F99E07698D28A2283174DF0E7E73AB8CF86973237CB"
     },
     {
       "column": 16,
@@ -291,8 +293,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c16_r02.webp",
-      "bytes": 7758,
-      "sha256": "7522AB90E1452D4C1388AA79D09AB5E68919301B730E65E693490FA445C38D9A"
+      "bytes": 30038,
+      "sha256": "C2F34AB76676B35C6EA9B6CF85812CDBD2A391ACF2097398508692FA57DBB4CF"
     },
     {
       "column": 17,
@@ -302,8 +304,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c17_r02.webp",
-      "bytes": 4236,
-      "sha256": "3C59916D9C9AFF49B4AA5D83DEF28C6D4A827877506C20EEEE4CB8EDAFDD2C04"
+      "bytes": 7164,
+      "sha256": "89FBF7F7D218C2D12ED986ABEC4B1794D0DC739B8833476D6CF113F65D785E6B"
     },
     {
       "column": 18,
@@ -313,8 +315,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c18_r02.webp",
-      "bytes": 7472,
-      "sha256": "DDCC12E0FDCCEFB71FBC2184E16CFC85AC3FC8336C82B5D2400D8B90EC5F73C2"
+      "bytes": 15260,
+      "sha256": "2BF791A88933530DA8CEB997B6D6EC6B971A45B5D0CC8637B6E36E1A328952F7"
     },
     {
       "column": 19,
@@ -324,8 +326,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c19_r02.webp",
-      "bytes": 13636,
-      "sha256": "C6311DB9FA1BCEE48E1B6F933D2E5A47BA1246F9389D1F17C0C6D42139B5B786"
+      "bytes": 54982,
+      "sha256": "E453671169686496DD730D4DA0018C4DE035D10FA45570F00CF77855724505C0"
     },
     {
       "column": 20,
@@ -335,8 +337,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c20_r02.webp",
-      "bytes": 15708,
-      "sha256": "2DE36652569C2313330C4AD8A77A848FF9A420774DF8A02EF2212E4D5AFF91AB"
+      "bytes": 77042,
+      "sha256": "2AABC1FD49D206CA9CA4E159FDE4BE7E57745E85312DDC5725D64EA24F086F0D"
     },
     {
       "column": 8,
@@ -346,8 +348,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c08_r03.webp",
-      "bytes": 4796,
-      "sha256": "ED20282DB39D0F87F92D2AA0B70B4FF2488A2116ED1DB395E4A15D1F3FE8364B"
+      "bytes": 9024,
+      "sha256": "087AA4F9DE1A2DCB316D0CE87A2DBFD4CC0B1DEDEDB17623DE5FBD1123757078"
     },
     {
       "column": 9,
@@ -357,8 +359,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c09_r03.webp",
-      "bytes": 8810,
-      "sha256": "4606EB4D07854C506C8C9D39B53159D58D6FB661D243EECAD85C291F8D1CCD4C"
+      "bytes": 25986,
+      "sha256": "2FC9659718141D1F992A32667514E2C74F374AB14826915A95EDE7460CD12DB9"
     },
     {
       "column": 10,
@@ -368,8 +370,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c10_r03.webp",
-      "bytes": 8900,
-      "sha256": "B9A886FA4CF79EDE46B00EC4DD663823F3A49DFF34A296A99B0CE929B5890F06"
+      "bytes": 26528,
+      "sha256": "0292A9E92C0F3533A467E326EC28F060B669F2980F3C82FE9E8FCADE093BAE3C"
     },
     {
       "column": 11,
@@ -379,8 +381,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c11_r03.webp",
-      "bytes": 8404,
-      "sha256": "C5E0613564C4AE87F7989E25671B65D662384336556CC4AC4335A8D8EB641A98"
+      "bytes": 24538,
+      "sha256": "131D539899F43318771D50FD36D6C2AFBB984B16407CC4F4BFD888EFBF82C068"
     },
     {
       "column": 12,
@@ -390,8 +392,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c12_r03.webp",
-      "bytes": 8702,
-      "sha256": "B64EDA26BE7792A9DF67B35A10D13CC117B3AF9A0DE6C26A1659516A981DCDE0"
+      "bytes": 26134,
+      "sha256": "306FB85F6BDB0C9B3302A0909F8155993CF2E6310D53886AF8C4D8CB352BB767"
     },
     {
       "column": 13,
@@ -401,8 +403,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c13_r03.webp",
-      "bytes": 15808,
-      "sha256": "2F89BFEDA1ADE5C18540AEE2B6CED980FEFC7DA1FED7954C7B5F5D37FE44A711"
+      "bytes": 68694,
+      "sha256": "331D53F1AF02D535779681D0FCCD2D3C755FACB2C116C5EFC604D06A1D7810F1"
     },
     {
       "column": 14,
@@ -412,8 +414,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c14_r03.webp",
-      "bytes": 13014,
-      "sha256": "293958E14814F9E8D2FC723780F53794DD74EC8AA759B7E0C1575C22778CA31D"
+      "bytes": 60190,
+      "sha256": "D7465E3979A231D7FAD4FCFD6465C0154D6ADD44A187BA75B929CDD502A5F240"
     },
     {
       "column": 15,
@@ -423,8 +425,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c15_r03.webp",
-      "bytes": 6980,
-      "sha256": "58838C94BB9029CFA0464D581BD61B816FE45AC5F898683E0924BBCAAA7A53C4"
+      "bytes": 25388,
+      "sha256": "7C9CBC7FE04C29E565DA487B230DD12BABC1B851FB935290EA211D958A39A424"
     },
     {
       "column": 16,
@@ -434,8 +436,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c16_r03.webp",
-      "bytes": 7522,
-      "sha256": "1BBF72DD7A12BDC5DF8A4BE9DB3D125E8E9D91B302D38D3C723D9274FA38199C"
+      "bytes": 21316,
+      "sha256": "D8E8B78381BC2F3C83211C1D529934822B3FEA08DF15D282304F1B8BC47A2FF7"
     },
     {
       "column": 17,
@@ -445,8 +447,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c17_r03.webp",
-      "bytes": 7018,
-      "sha256": "E0EF39521196E3579B1EA4C3BF6247AAD93F36DFC9949435DB94EBCB859A732B"
+      "bytes": 22436,
+      "sha256": "5AD2CDDB754BDC60F7AE4654F9338BFCF1B5513FEED3A0E810557002E9CBCCEB"
     },
     {
       "column": 18,
@@ -456,8 +458,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c18_r03.webp",
-      "bytes": 7154,
-      "sha256": "69CA8EE81024F55AB92B943A3E966C5873E0205E8FD0EA579FB60709327B5E5C"
+      "bytes": 22364,
+      "sha256": "50F2584036EFF96F752E4E92F1AD2E99C96FB20E708211DB02A54AF624D836DA"
     },
     {
       "column": 19,
@@ -467,8 +469,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c19_r03.webp",
-      "bytes": 11360,
-      "sha256": "484CB9C2A953F7C4596CD008FE63A1F36B0D87CB941ED67A3A35BC1C2A6B6961"
+      "bytes": 36058,
+      "sha256": "5FD197D1D6A47C51C5ABA6E12E9F7EF41CB13DE42EEF38E2CA5642445FA81C28"
     },
     {
       "column": 20,
@@ -478,8 +480,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c20_r03.webp",
-      "bytes": 11238,
-      "sha256": "FDA07C05D858BC449BB5498AFCFF9D1B285FBE9E3C3D63EE296D967E05C788CC"
+      "bytes": 49686,
+      "sha256": "ABD3627A389082F43405E991E0F6B8BFDBB55DE094D8106DEEA510F6A4B44636"
     },
     {
       "column": 8,
@@ -489,8 +491,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c08_r04.webp",
-      "bytes": 8424,
-      "sha256": "7641FD4FF9599191C3793A349C41ED9BC999A5D75CC09533726074E07DB55494"
+      "bytes": 18200,
+      "sha256": "FC5A7B2E293449069DB9A0345AF8499736D55B1B08DDA826009BDE8408CC3625"
     },
     {
       "column": 9,
@@ -500,8 +502,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c09_r04.webp",
-      "bytes": 9830,
-      "sha256": "80467CEFFCDEE15A6F46158FF51409AD147BFF62346A666D31883C20EC6CF2B8"
+      "bytes": 26334,
+      "sha256": "58ABE5D9DD6B725FAFC8A581FA30F428520033E016E92612264A4BA35D70620C"
     },
     {
       "column": 10,
@@ -511,8 +513,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c10_r04.webp",
-      "bytes": 4820,
-      "sha256": "E0AC4422DD2F669E1387239E5EC2B1220EBF489F8E396D9C9E904FCA7F9D6CDF"
+      "bytes": 10032,
+      "sha256": "28C40B62422D3AB6B5F86A6D8D8F78E38225A20BE02AB127EDB9E74FBEF71CEA"
     },
     {
       "column": 11,
@@ -522,8 +524,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c11_r04.webp",
-      "bytes": 5596,
-      "sha256": "E45FD927BC84BC9359E1F13F17995B7ED2E305E61AF29874015DB5B9CDA47AC3"
+      "bytes": 9080,
+      "sha256": "8AC60E15F3B6D47BCFCC282D4D13AB5FB6AB0A87100D0748B1112832CD785CFD"
     },
     {
       "column": 12,
@@ -533,8 +535,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c12_r04.webp",
-      "bytes": 8724,
-      "sha256": "DCEEE07A804370B760CD97F3F31D389BC469A84A356893FBC8AE9097C771FBD2"
+      "bytes": 27442,
+      "sha256": "1492395BDED77DC588DD9C62C294D681728E6E81E431A1D6908BFF918A4F47D5"
     },
     {
       "column": 13,
@@ -544,8 +546,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c13_r04.webp",
-      "bytes": 8078,
-      "sha256": "D61B853A457B9B864BF99790C1C49194E2977314F8728C734832749C28E540A7"
+      "bytes": 27944,
+      "sha256": "4E9553AA0FA781FC120C3870023BB56A14934BA5D4C632680811B1E561189846"
     },
     {
       "column": 14,
@@ -555,8 +557,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c14_r04.webp",
-      "bytes": 6660,
-      "sha256": "8041C6B657CAB510191A96A76CBC381AD55D4ECB00E54F0AEAFB928E17C11FC6"
+      "bytes": 20046,
+      "sha256": "56FD86BAF42DF93B780478F73A94DB92CF230E60FB19D06DABD0054DF83D516E"
     },
     {
       "column": 15,
@@ -566,8 +568,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c15_r04.webp",
-      "bytes": 9850,
-      "sha256": "4AC24CDC18EC83835B29B2D2187D11F2C0FCDB6A3088A0E2087F195DD35130B4"
+      "bytes": 40224,
+      "sha256": "E938EDA7DCA93A1986BD3A49A3FC3E998105EBB698CFFBF4F7EDEA4714A21635"
     },
     {
       "column": 16,
@@ -577,8 +579,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c16_r04.webp",
-      "bytes": 12924,
-      "sha256": "E7D623D037AF50A8346A973FB756728C1D8D257CE06B9C488EE53F7430B1EF2A"
+      "bytes": 69308,
+      "sha256": "2CBB8ECED4D2FE7EE392CD7445986B0BC516F38975884FBA9211B925591FA173"
     },
     {
       "column": 17,
@@ -588,8 +590,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c17_r04.webp",
-      "bytes": 7088,
-      "sha256": "402AAE69175EBFE6DEDB2161CF5BD99FBDB461E2D6FF626946D8229883B12F0C"
+      "bytes": 18134,
+      "sha256": "3F9FB361160D663B0A803A133EBC495437720CC242097958690F87DA9A9B650B"
     },
     {
       "column": 18,
@@ -599,8 +601,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c18_r04.webp",
-      "bytes": 4896,
-      "sha256": "23691E8CEBFC1FE6FA7CFAE9E192ED8DBBE60F4B6FB84E2F54FCAD2FC595A6E3"
+      "bytes": 12776,
+      "sha256": "8DE91B00C55339A1A3B0B17F3CAC42B20EE7A9AE8ED797B1D710117FCEB900CF"
     },
     {
       "column": 19,
@@ -610,8 +612,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c19_r04.webp",
-      "bytes": 9912,
-      "sha256": "2805E61800A8DF6710271F4DED2809CC9D3F2D7E91859651A8E23592A50A675A"
+      "bytes": 37088,
+      "sha256": "421407FC906F31A93C780AFD4BE1E5B6827AD3A82A5A787D1A0855E6D4B578F3"
     },
     {
       "column": 20,
@@ -621,8 +623,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c20_r04.webp",
-      "bytes": 16120,
-      "sha256": "3C1B072635BA573041F4A12F90BDCF399B51AA280BEC3E209FDDF51C821F5CF9"
+      "bytes": 75260,
+      "sha256": "298A10A5C9757EBC1C6908C6C95FB24AB9F7C1716561A5694FC2A73230C95AD9"
     },
     {
       "column": 6,
@@ -632,8 +634,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c06_r05.webp",
-      "bytes": 1814,
-      "sha256": "FCB1CA0EE3ACE467AC2D8FEDE452617C266415620AF6042421B72E19EA213BB2"
+      "bytes": 4796,
+      "sha256": "2919151E2D6A6D68ACE9B894B66CD8112B2CDC6D7C41AA50B3FAB1C928DA924F"
     },
     {
       "column": 8,
@@ -643,8 +645,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c08_r05.webp",
-      "bytes": 7580,
-      "sha256": "43BE5C274AEDBA9F001B08103C099FC8B9658724E4AD8F329FB79A5408E41858"
+      "bytes": 32282,
+      "sha256": "93CCD7BC384A784FB00DCF2ECA7FB321F03A5764B4D1F29CFB7753D094896FA5"
     },
     {
       "column": 9,
@@ -654,8 +656,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c09_r05.webp",
-      "bytes": 10052,
-      "sha256": "1D11C52251D24FAEEF00BBA06B5170C1D95554A89501452843A52E6FF7FE8C4B"
+      "bytes": 45596,
+      "sha256": "3E265D1C87E478EC7F62ABB22F3A5EAF69398D09895CD41326381D5E4518310A"
     },
     {
       "column": 10,
@@ -665,8 +667,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c10_r05.webp",
-      "bytes": 6564,
-      "sha256": "0A9AF194DFF7505CDDC95978C24350312A0EE80EC7681EEF4DB57614D7097F18"
+      "bytes": 22124,
+      "sha256": "F7D15EE065856BF5097BE71078BD9D5170031DD959680F8E47DE87B29323FB2A"
     },
     {
       "column": 11,
@@ -676,8 +678,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c11_r05.webp",
-      "bytes": 6744,
-      "sha256": "62E8B6728359DA453C379F14436708518E319C4F12154A46CF7A672631C50689"
+      "bytes": 25350,
+      "sha256": "884AD05EDC0D12A3D4133187DD771EE9FAE6B1F152727FB3AC2025E8CAD76882"
     },
     {
       "column": 12,
@@ -687,8 +689,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c12_r05.webp",
-      "bytes": 10198,
-      "sha256": "64011E273986D0065FB5CE0F9964B8D9B23AF5D61F2621DE6A677A374B7A9C51"
+      "bytes": 54372,
+      "sha256": "C75478483DCD3C5E7603F932884F099C8241A8402BA234F273FF0F490FB32C93"
     },
     {
       "column": 13,
@@ -698,8 +700,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c13_r05.webp",
-      "bytes": 6818,
-      "sha256": "3FEA943883230A4FA68692B2022F92F45AE93C1941AC1B9A27DF84B95F0C1322"
+      "bytes": 33858,
+      "sha256": "279BDB7FDFB28B26936B8406ED1B95FCC15CBF7392F4BBB9CAD343A16D27CF49"
     },
     {
       "column": 14,
@@ -709,8 +711,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c14_r05.webp",
-      "bytes": 8910,
-      "sha256": "E51ACFCA060112FBF903DA7DD1CAE429A0FF85D817067EF03D8CF52C639E9976"
+      "bytes": 35716,
+      "sha256": "59E808EA5B13759A5BB0EE153610B24E4595ED47C130302972C9F645657C10AE"
     },
     {
       "column": 15,
@@ -720,8 +722,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c15_r05.webp",
-      "bytes": 3804,
-      "sha256": "435516289478F913F0AD49417FEACFAC7CAB71EDE0EC9651A9E4BE391194E21B"
+      "bytes": 4484,
+      "sha256": "21CF3390B6CCF6EEE8B12080D4553D17E41B0DC75FC049E960763438C2C3DEDA"
     },
     {
       "column": 16,
@@ -731,8 +733,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c16_r05.webp",
-      "bytes": 6700,
-      "sha256": "03D4A1FE90108BFF79768ACC6626BD62083837A6F35205D6D5B16676DF54DC68"
+      "bytes": 19570,
+      "sha256": "ECFE70BC98DEEF70537BF71B87C5A5D1ABDAD86C2AF3EFB64E6139A91CCB411A"
     },
     {
       "column": 17,
@@ -742,8 +744,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c17_r05.webp",
-      "bytes": 10976,
-      "sha256": "405F2B2AE927969D708A8CD2C6D86175EF660BD58D589148A45C246FFD15B608"
+      "bytes": 47484,
+      "sha256": "F4A23BA9A084D0907C0A93E62ED4F870523C96CBCDAB3B5E7057CFFEA0D47437"
     },
     {
       "column": 18,
@@ -753,8 +755,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c18_r05.webp",
-      "bytes": 5694,
-      "sha256": "B727FEDA5F755BA81E0C5BCCEB4CB9C74F2C0F5882066B0D90AE3CB4404FBDE0"
+      "bytes": 13234,
+      "sha256": "04E22E4A8135222A7225D8A4AE3D8BDAA381A043DBAB675F9CD35F1E071FF5B9"
     },
     {
       "column": 19,
@@ -764,8 +766,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c19_r05.webp",
-      "bytes": 10368,
-      "sha256": "94EC9D9B28CE58D45475CCD0A88E54A3F8E8E527333D4BACF71B74C5BB678926"
+      "bytes": 40306,
+      "sha256": "58D288D3B437830B97DC7F394DE4FDD9EE92290C05FA88816B76502ACA4F0ECF"
     },
     {
       "column": 20,
@@ -775,8 +777,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c20_r05.webp",
-      "bytes": 12712,
-      "sha256": "1A99D242756CBDBF7DC7FB30CED3B2A0F4EDA6669BABB38F4BE39126024FCEAC"
+      "bytes": 67448,
+      "sha256": "5E11326F540A844F988D3BF16ED52D572C61E12F2DE561C0EFB9B5C87DDDBB4A"
     },
     {
       "column": 21,
@@ -786,8 +788,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c21_r05.webp",
-      "bytes": 9102,
-      "sha256": "CAE069A919A19F079FF8FB9ED85A5DB028A5A83F142D5C989D7CA779A3F9B0AD"
+      "bytes": 41614,
+      "sha256": "4E363E685E94490A53FCA5AE5DEE190561734FBFF3B48851D0C3DA39E3C27256"
     },
     {
       "column": 6,
@@ -797,8 +799,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c06_r06.webp",
-      "bytes": 1366,
-      "sha256": "53601897C6196B046AE21711C93C1B96A20F2C76D7E271143A9149BE11129CFA"
+      "bytes": 3528,
+      "sha256": "21BDEE5AC9B1277DF98248D82BD90C4A8443F9954647C539F704EF04B059A8C1"
     },
     {
       "column": 8,
@@ -808,8 +810,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c08_r06.webp",
-      "bytes": 11540,
-      "sha256": "0B91E7850BF33A484A8202A06E8564DC04C7175C49BE32F2DE04B781F5A87F3B"
+      "bytes": 66056,
+      "sha256": "93D8B615A0F13C598136CF6864395BB99C4F52AB21A4858D7FBB3009DD7ED370"
     },
     {
       "column": 9,
@@ -819,8 +821,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c09_r06.webp",
-      "bytes": 11514,
-      "sha256": "33D58AB9FA9674F06EB22D4389EB3BA1C60A686D69DB57E67CA55DD2D4F05BCD"
+      "bytes": 77602,
+      "sha256": "399486C9D4CBF60DEE0BE0F8448C84B871F4D58F2E120CD7E94A6169E3D05FBA"
     },
     {
       "column": 10,
@@ -830,8 +832,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c10_r06.webp",
-      "bytes": 12770,
-      "sha256": "CE0629A09D206ED45424044FDAA13C53EB99C68A82270423A1564F10434A4DE8"
+      "bytes": 97342,
+      "sha256": "78C951308FCA4083619597DE9E5AA06A09A4C3ED6E76B0F8EC07F1170839D940"
     },
     {
       "column": 11,
@@ -841,8 +843,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c11_r06.webp",
-      "bytes": 12920,
-      "sha256": "77EC77979E38F1B4B5E753B1468F75B68B2581D4C573C72D778DE5D0D989089C"
+      "bytes": 104084,
+      "sha256": "F988527E84FFD76707A6C30F38534C84FAC8507CB7CB5DBFB1A26966C85FF277"
     },
     {
       "column": 12,
@@ -852,8 +854,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c12_r06.webp",
-      "bytes": 9290,
-      "sha256": "D963E301BC80F59820E6E83932E6FAE00434A0F97DDB8CF2BADC2D935779AFA2"
+      "bytes": 96750,
+      "sha256": "D173CCEDD1C9AB6F2C28C32F0EE3E5F8E7692AB616A96B8621FDFF5E2B32CE44"
     },
     {
       "column": 13,
@@ -863,8 +865,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c13_r06.webp",
-      "bytes": 10246,
-      "sha256": "8D19364F625966FB7948E23059D875E8B1D38E727E41CD54DF2A738FA762A219"
+      "bytes": 85972,
+      "sha256": "8EA84A9053282B85A10651A710C9E3A019490BBAF68D1E3565525531FF8AB5E5"
     },
     {
       "column": 14,
@@ -874,8 +876,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c14_r06.webp",
-      "bytes": 6292,
-      "sha256": "B78658226ADAFBECB7EF9245BA6A7EC456675A78C81E25A9729D9C0E27916A4B"
+      "bytes": 63404,
+      "sha256": "82D3470874262CF9940775ACFF4FB3749E5C60D5D9913533776A4E38859FDC09"
     },
     {
       "column": 15,
@@ -885,8 +887,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c15_r06.webp",
-      "bytes": 8540,
-      "sha256": "2A3955894EFA04D432CF8FBDE0B82D8A2BA9BC93453884F343158EDFDB26A7C2"
+      "bytes": 56618,
+      "sha256": "715BB4EFDAC2CFEC5AA85ABE3E7A6D833E3DA68DB48DA51D6CD031002D190769"
     },
     {
       "column": 16,
@@ -896,8 +898,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c16_r06.webp",
-      "bytes": 8006,
-      "sha256": "080129B8408818E424C7D91ED466DCD5E26056E19D7684C50DD2EC2661F5FD9C"
+      "bytes": 60660,
+      "sha256": "4DE7EFA942B295247D654C1711A4E7493AD50C43150E0FE0F9F33AA2B37501A2"
     },
     {
       "column": 17,
@@ -907,8 +909,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c17_r06.webp",
-      "bytes": 11240,
-      "sha256": "108406797E93B979A6226B52CE87A2BCFF58F632D6BD5B61E109CC9658526B25"
+      "bytes": 93046,
+      "sha256": "7901DAA6D3C8956302B703D4895571F56C68D282FB7C13D8D064523715458A90"
     },
     {
       "column": 18,
@@ -918,8 +920,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c18_r06.webp",
-      "bytes": 9762,
-      "sha256": "E415EA4365FB5BA1FB772ACB2269CA4D2CB5F785AD9B87200E3751302221D93F"
+      "bytes": 70526,
+      "sha256": "8F8D9D0C6705CD2EB0059D4687D6517D83EA8FA9362ED92CC3AB80D31B6318B3"
     },
     {
       "column": 19,
@@ -929,8 +931,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c19_r06.webp",
-      "bytes": 9734,
-      "sha256": "8615CFCD35C717F335AA813FFED61C2B25E021E2467FE01000486C16AB31A112"
+      "bytes": 65822,
+      "sha256": "57804B6493986657E82934350A73352D6177C3E4A415C47F244DCB6E239620CD"
     },
     {
       "column": 20,
@@ -940,8 +942,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c20_r06.webp",
-      "bytes": 13634,
-      "sha256": "B8165A67B1BDC4CDBE7C1AF8216B4BEB9083B766EB43AB6AF7D068D1AD562096"
+      "bytes": 74998,
+      "sha256": "B608C7C2E1D73B3100E63CF9CCDCE318FB95486FA4BCF7736547B60558E2AB51"
     },
     {
       "column": 21,
@@ -951,8 +953,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c21_r06.webp",
-      "bytes": 16398,
-      "sha256": "AA75225154DED8E18792933413822EB9FDC058A20FC9CF815B68FB47F7DCB127"
+      "bytes": 91734,
+      "sha256": "B1BF54A24E54F3F8155153AB32BD5F6664ED8C6D6A6556F6C5E11A1637E0E990"
     },
     {
       "column": 22,
@@ -962,8 +964,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c22_r06.webp",
-      "bytes": 13606,
-      "sha256": "B98B148724BE4A9586D31E880D85E309C6D53AC8817D446AE576CD0A1998D49A"
+      "bytes": 65948,
+      "sha256": "C70C9C01D15DA53E6E1C92FD8EA1C4F83AB4B098DC43601A210378F81DB78F91"
     },
     {
       "column": 8,
@@ -973,8 +975,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c08_r07.webp",
-      "bytes": 6812,
-      "sha256": "AF94A844BE1F7CD93B43A556742009E7908BBCCD06EC27346726B89EC8FDC0EE"
+      "bytes": 18658,
+      "sha256": "9E0DF812C7010E9D2D49B6374464DC49E9EACC324BCD8B707367DF82F191347B"
     },
     {
       "column": 9,
@@ -984,8 +986,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c09_r07.webp",
-      "bytes": 10632,
-      "sha256": "7F0AFAB7914FB717AFB2F4A0DD63F3152F83C2E689C03C2356607A372CB3DF3F"
+      "bytes": 54476,
+      "sha256": "AF1B7804ECC0B8596DAB1FD893A9060EDBA9C1C7D002B9679FB237F96B9C5035"
     },
     {
       "column": 10,
@@ -995,8 +997,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c10_r07.webp",
-      "bytes": 11628,
-      "sha256": "786585FEF5BF2B11E9D2010EC1306D53F698DBA554195C33182816F3A8631CB0"
+      "bytes": 84688,
+      "sha256": "9B8A5D7D6C24275EF71486ED00022359463180DF8D5DFAA6869CB0447ABA2D97"
     },
     {
       "column": 11,
@@ -1006,8 +1008,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c11_r07.webp",
-      "bytes": 11598,
-      "sha256": "4387EB0281B2940F7B9C51C746D0A37636F41D5E0EF66E1DBFE7C4ADC1C56CF4"
+      "bytes": 81498,
+      "sha256": "B6E8696FAF0EA2422404B3B80BD96770398C75A8B55DA27EF476DC9AD60368F0"
     },
     {
       "column": 12,
@@ -1017,8 +1019,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c12_r07.webp",
-      "bytes": 10826,
-      "sha256": "23DF6AEA40B716AD698B04FC73FA27E6AFF796075CBC14EB080742BCFDF57538"
+      "bytes": 78044,
+      "sha256": "D0582FF6E7BCD35F12F9B28E552994C4EE13F9AF56759D2E71AA0AD8B1B20003"
     },
     {
       "column": 13,
@@ -1028,8 +1030,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c13_r07.webp",
-      "bytes": 12680,
-      "sha256": "540A406FDDA4784065298AE4D14BA6CC259A0E4E127D31270865A75D0725C123"
+      "bytes": 83956,
+      "sha256": "0BA0499603506A2125B01E9F43FECC52502030138B25CAB947F25D5E331493CE"
     },
     {
       "column": 14,
@@ -1039,8 +1041,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c14_r07.webp",
-      "bytes": 13264,
-      "sha256": "B268368118492D3F64FC27D564CBC7B9A5474F1AFA47E16FDB658F976788C49D"
+      "bytes": 92524,
+      "sha256": "9C5B741CF2EA356E8FF9B03AE889F0FC5DFF59865DD64CE22462E04F3ED3B37E"
     },
     {
       "column": 15,
@@ -1050,8 +1052,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c15_r07.webp",
-      "bytes": 13362,
-      "sha256": "95F74F8AD56426F2DBCC359642295F2380B482F3434551D87B8CB87BF5929C5C"
+      "bytes": 85742,
+      "sha256": "B18CD5F973E1B34EF3DA3581EECBDE8842979200C1D3A760077B29B5A5B03C8E"
     },
     {
       "column": 16,
@@ -1061,8 +1063,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c16_r07.webp",
-      "bytes": 11208,
-      "sha256": "58C3CF6FE827739AC4ED85C5C418299E3A960AA0F7521AE11B7013F96F233895"
+      "bytes": 75592,
+      "sha256": "D0F33879E706FC2BD88D416DD51598687F2E3FF07C9E115CD8E625D272C93550"
     },
     {
       "column": 17,
@@ -1072,8 +1074,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c17_r07.webp",
-      "bytes": 11406,
-      "sha256": "C56B4874FDA8CBFA3E58073DC8C384DFDB66DBAE8FAA33A6613B92BA055BC3B3"
+      "bytes": 65634,
+      "sha256": "3D7CDD56124880B4E9C40A14C7A7AD44D0BB40E4DD78D55519461F7A161099BD"
     },
     {
       "column": 18,
@@ -1083,8 +1085,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c18_r07.webp",
-      "bytes": 10192,
-      "sha256": "9E9218ECDDA2E58DCC2ED70B90FD55BD91A2775323783778DE4EB5243D3CDFA5"
+      "bytes": 77312,
+      "sha256": "EF8BDC55D04ED95A0E82DC4DEB316EAE93B31829171BA1CBFC4DC700175173CB"
     },
     {
       "column": 19,
@@ -1094,8 +1096,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c19_r07.webp",
-      "bytes": 14724,
-      "sha256": "E01A4A379C12DB11165AB8F6553393B95EB246F0F6E44F98D6A67C34B78172DA"
+      "bytes": 65108,
+      "sha256": "E9EFFD0BC0E9CECCF6A23FDF6EB1398B982A63A0E4BFD9D36368B7DFA1440C8A"
     },
     {
       "column": 20,
@@ -1105,8 +1107,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c20_r07.webp",
-      "bytes": 13188,
-      "sha256": "D1F1F2DB2119363B6293B749B8B4124177D7675B1DEB5769F49360136B382D6C"
+      "bytes": 55434,
+      "sha256": "35B3BEADAD32CF8B77E18FEF854F7127E6FAFB00BD6842F7833986C8BE9D12D2"
     },
     {
       "column": 21,
@@ -1116,8 +1118,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c21_r07.webp",
-      "bytes": 14616,
-      "sha256": "E55E3D0FC3BE87137A5396CC9A8E7E8AE49A2E833790C6069B324665D92A5DB6"
+      "bytes": 83720,
+      "sha256": "F79964215540877F148A1CA12252B8CB54EAAA617E90926CE1E0B0C0D4B4BACA"
     },
     {
       "column": 22,
@@ -1127,8 +1129,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c22_r07.webp",
-      "bytes": 13742,
-      "sha256": "0D6007D45624B79CA8A36EBBF3D58AA957A71CF79B3169BDF388E1B64C949E9F"
+      "bytes": 70608,
+      "sha256": "00F770B3F3CC547D4DBD7DA6A652863B40636A63D9AEDD814022606A3FE35430"
     },
     {
       "column": 23,
@@ -1138,8 +1140,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c23_r07.webp",
-      "bytes": 10068,
-      "sha256": "33554016DCE375BC66C547F2B49A325E1FACE8AC2079AA866C115E6EA416D910"
+      "bytes": 56416,
+      "sha256": "A4BCABE208E180326FC40C0035C0803596CD95B162D5D4869BCF3B27D654DF58"
     },
     {
       "column": 24,
@@ -1149,8 +1151,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c24_r07.webp",
-      "bytes": 5294,
-      "sha256": "BB6ACE7DBD446481213C6870C80770097C7FF8A0BE9FB97E6F7B7398D92D3EEE"
+      "bytes": 24768,
+      "sha256": "D4B28C184C2C98CB6DB93F8366C89AED8FC2378A81167467CB9C55D9A3C88E31"
     },
     {
       "column": 9,
@@ -1160,8 +1162,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c09_r08.webp",
-      "bytes": 5740,
-      "sha256": "3DCF4E6FCFE9C35490AF528A8CFB86EA8306127CF82E9D689A763BCC3F2C71CC"
+      "bytes": 24546,
+      "sha256": "2895EF09426C6968884E23A03AD3FEEB6A752831732A392DA13929A33C26A55C"
     },
     {
       "column": 10,
@@ -1171,8 +1173,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c10_r08.webp",
-      "bytes": 11004,
-      "sha256": "D162652810E88752CE7B64D1731EE3DF885B92BB6BB5F41188BBE684C931FE1D"
+      "bytes": 56224,
+      "sha256": "5421E9DC4F1CC7C3B03B8C6709C6461E14BF8E31AE63C1293FA1370148F928FD"
     },
     {
       "column": 11,
@@ -1182,8 +1184,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c11_r08.webp",
-      "bytes": 10908,
-      "sha256": "DF2FF423C1B3C99A8BDCE9C9CC5B38965697E166F6CD626EEDF48D17596398EA"
+      "bytes": 61908,
+      "sha256": "B8A230F11EC67E7C6086E7C10E0B595E07D05A5EAB9A87609C0C8303C4A02E3F"
     },
     {
       "column": 12,
@@ -1193,8 +1195,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c12_r08.webp",
-      "bytes": 10386,
-      "sha256": "D5D042172AD2820B4F00D0DC614E1C63ADBC9243751824A795CF08AF5390529E"
+      "bytes": 43518,
+      "sha256": "1A6A5506EBFD24883BD8CAE9C590B9AD1AD660B503CEB5DDD75A3F61CBF62206"
     },
     {
       "column": 13,
@@ -1204,8 +1206,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c13_r08.webp",
-      "bytes": 12948,
-      "sha256": "91ECA2DA8ECC36B115AFB5DCC9A7FBFF0A33D0F86226CE083D0B41976FA4D5D4"
+      "bytes": 56098,
+      "sha256": "387B314B07C6302B6C7032A11B457F3D0B2F3355D7A0BC0667E113BCB156FC42"
     },
     {
       "column": 14,
@@ -1215,8 +1217,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c14_r08.webp",
-      "bytes": 12554,
-      "sha256": "9E8B0D67D125D10C8F49AC29975C69353BE7178CA11A593269FC206E28D05A35"
+      "bytes": 65602,
+      "sha256": "1F734BCD393F39CCD24BCB0D972A320D8A2B3A8113AA6A866651924BD9D0BAF3"
     },
     {
       "column": 15,
@@ -1226,8 +1228,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c15_r08.webp",
-      "bytes": 10840,
-      "sha256": "E59211247D9DC89AD1CB73D965CD456E27B70ECB94662A49368AF70E4A94BE45"
+      "bytes": 48486,
+      "sha256": "CA918617658971874681F8D74440E36C6220230D0F747D55468C88DA94A7D64A"
     },
     {
       "column": 16,
@@ -1237,8 +1239,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c16_r08.webp",
-      "bytes": 9096,
-      "sha256": "AB371253033010FB10543429A3C38C1F6F6E6DF7F4222F59EEA7FA6ABE00BFE2"
+      "bytes": 34372,
+      "sha256": "FA313C443C5F6407A61597A956DAAE5A33E77367E08E370A7AE9C6B0FB7F235C"
     },
     {
       "column": 17,
@@ -1248,8 +1250,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c17_r08.webp",
-      "bytes": 8882,
-      "sha256": "62AEDB0D2C50D6C2B5F76B14FF6B4E6B31D30A02BB7CB27F14D3A4EF9A10535E"
+      "bytes": 27738,
+      "sha256": "1BB8DBB369C83F0FD1A6C838F1487B31355C93C7CED017B288ABF7038698C8C3"
     },
     {
       "column": 18,
@@ -1259,8 +1261,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c18_r08.webp",
-      "bytes": 8038,
-      "sha256": "C32C381E1C5AFD95DC8D9C935D2A848ECE4904CD584FEBD853117951F35EE855"
+      "bytes": 29216,
+      "sha256": "0B3D78D0EA72E948537B92AD8B498F0DC02163AB2485A3D7C38D3B6FD6587B40"
     },
     {
       "column": 19,
@@ -1270,8 +1272,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c19_r08.webp",
-      "bytes": 11300,
-      "sha256": "BDC917C16DD2E0B53362AE9FBE1B9EC223E98A24BD56F42C846D3BE1FFF8AB17"
+      "bytes": 32030,
+      "sha256": "6FEEE8B1E52D782629D15CCA5CEE19EE94C48CC1905E66AEF1CE24BC516A1426"
     },
     {
       "column": 20,
@@ -1281,8 +1283,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c20_r08.webp",
-      "bytes": 13282,
-      "sha256": "8F1B518A4B31C281422B8F7C70E13460AAEEABFD5106EC508CB09CCEAA65B402"
+      "bytes": 44076,
+      "sha256": "013FF6BCBA36F4D56774470B243CCF14127D93A1B65C0AA334CAD580F21567E0"
     },
     {
       "column": 21,
@@ -1292,8 +1294,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c21_r08.webp",
-      "bytes": 17430,
-      "sha256": "DEC5AA38F112B17FC20C78FD17CCC74519828F2E7BAC27E72CEE9F99D835946A"
+      "bytes": 80496,
+      "sha256": "C7916418F3810651DC0EDE70C50C072BA509C2E7413C14A7886267C0D47A815D"
     },
     {
       "column": 22,
@@ -1303,8 +1305,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c22_r08.webp",
-      "bytes": 15338,
-      "sha256": "6D7B4062E6A3BD30C331F369DF13950187F7AB8C4BB969A7F046CDD7D9637DD3"
+      "bytes": 96592,
+      "sha256": "3FE52F175F4D74398CCCCBA46D6E75A3BD8446FE3C1E9407EB3906D580F306F4"
     },
     {
       "column": 23,
@@ -1314,8 +1316,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c23_r08.webp",
-      "bytes": 10808,
-      "sha256": "CBACC9C3673F0B3C8EBF3BC7FBFF8B6F30435C1C1C4648D3D5ACC1D342C42CD3"
+      "bytes": 63966,
+      "sha256": "85D203FBCC0BAFAC4D1F4E3D192ED52F161E8A22BB80B84E811A31AE2E089934"
     },
     {
       "column": 24,
@@ -1325,8 +1327,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c24_r08.webp",
-      "bytes": 1588,
-      "sha256": "71EF82E0A5FE66AA7160509802E9D8989FEC1967A82CA7924C5C824C8CA76E83"
+      "bytes": 4550,
+      "sha256": "E07848D2051E18838656D0F6D2E608E97F803F024EDB3B99B95A916E342AE4ED"
     },
     {
       "column": 10,
@@ -1336,8 +1338,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c10_r09.webp",
-      "bytes": 2070,
-      "sha256": "5458DFFE00C8E18B26241F4F3C6695235C4CA1EDB4AE7D7A4EFCF8AB023DDA9E"
+      "bytes": 4554,
+      "sha256": "8136BC8AC2439BC2D933E65B7DAC89BA61B9F25585053506E8BB02F8DE110033"
     },
     {
       "column": 11,
@@ -1347,8 +1349,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c11_r09.webp",
-      "bytes": 978,
-      "sha256": "50450D66FE2669796EB362D5EFC9F78381C438ED4CDF7C8F6A29240E0F4129E9"
+      "bytes": 1292,
+      "sha256": "7DEC4E545FDD35F9C395D117FC580E2E45671334F7A081D4A5C29F3646065BAA"
     },
     {
       "column": 13,
@@ -1358,8 +1360,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c13_r09.webp",
-      "bytes": 3814,
-      "sha256": "2CF935339CA528059306EC7633422E61E5F01E96625C5452CD2E00345E1BE349"
+      "bytes": 5926,
+      "sha256": "BC8C1C77E31A7AB9F38DDA0ED2474E237FFA91B2AE6235B14D14704CA5944A6D"
     },
     {
       "column": 14,
@@ -1369,8 +1371,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c14_r09.webp",
-      "bytes": 8412,
-      "sha256": "01EFC74C68D4B7F35013A2CE699785E81D160070671B02E2D00B63B0ED3211FE"
+      "bytes": 40656,
+      "sha256": "FEC752BE807BEE22C58980F11235EBB6247C19E3BFBD96FC2E7D4D50F6E4854A"
     },
     {
       "column": 15,
@@ -1380,8 +1382,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c15_r09.webp",
-      "bytes": 7062,
-      "sha256": "73BA08FD22FB52CF518E1279E51883E8D2932932B88C1F6CA24A0480CFDCA453"
+      "bytes": 50778,
+      "sha256": "321CF858F3DFF70F9DBDBCCB0632C9FCD6CAAEFBDDEA80D0BA4419995E3745A3"
     },
     {
       "column": 16,
@@ -1391,8 +1393,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c16_r09.webp",
-      "bytes": 8526,
-      "sha256": "D50B3F2A7B481220AADC1FF931B5A338BCB40BA26EF4A56A2A422FCD548DCBE6"
+      "bytes": 28394,
+      "sha256": "9CD2DB1C14856E80E31FCD608C11BA54A1BC776CF223C9E5C2AB5DD53A55768E"
     },
     {
       "column": 17,
@@ -1402,8 +1404,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c17_r09.webp",
-      "bytes": 8218,
-      "sha256": "368FF1084D4F6739A973E24114867633FA0E3C03CDD218EC8D22B608F4EB4ACD"
+      "bytes": 27726,
+      "sha256": "6BB98917CFE5037718FDAAAB000D276DCC799969D7EE5AEF3360C1A8F468E8CC"
     },
     {
       "column": 18,
@@ -1413,8 +1415,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c18_r09.webp",
-      "bytes": 6516,
-      "sha256": "A3ACBCB4135AAB552E7DE11850D8E76BDC868CE5DE07DA10F68BA592AB26DD88"
+      "bytes": 24052,
+      "sha256": "93858CAFEF7F10155C9C60CAD55A39472A0DEA087C9DC71E64CB7A3AB5DC76F0"
     },
     {
       "column": 19,
@@ -1424,8 +1426,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c19_r09.webp",
-      "bytes": 8748,
-      "sha256": "30D7604B79B21150206C5B7FA29F1C930B468DFAD71E86DA1077328ED86C24DD"
+      "bytes": 31992,
+      "sha256": "3F7297E3776FC10EFF4EDB5AE572EF6261CF6565C419316A8802C546A81E571D"
     },
     {
       "column": 20,
@@ -1435,8 +1437,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c20_r09.webp",
-      "bytes": 15452,
-      "sha256": "8C33F67B453D68CB22C77E166E1EE0C2DB260B76CC5647D496199767E6EDDF62"
+      "bytes": 67456,
+      "sha256": "391E991DD7BDB771C82A981BC9B08675E582DC6DE01FE794848C4BB7AF5F69C8"
     },
     {
       "column": 21,
@@ -1446,8 +1448,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c21_r09.webp",
-      "bytes": 15872,
-      "sha256": "8FC0018A87197012B57B017F2C4CF21D321D17AA8634D31314420CB5CEE56E1C"
+      "bytes": 78198,
+      "sha256": "B16ED21EA03A2B6ECB3FE679A77151D1EDC6E9E66BB01F7548EA5B4B65B5416A"
     },
     {
       "column": 22,
@@ -1457,8 +1459,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c22_r09.webp",
-      "bytes": 14450,
-      "sha256": "ECAEB56BB0A9D28D482A81D2069E66AED36FF603F4C8B386EA9F23E6D012BACA"
+      "bytes": 82050,
+      "sha256": "F433AFE8CB941F5B8D9EE1091DC7262DB24D5FD88336F3E2D2F21164F50422A7"
     },
     {
       "column": 23,
@@ -1468,8 +1470,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c23_r09.webp",
-      "bytes": 7288,
-      "sha256": "3D1F4A0E522A19588B3621B118B8606BF34118DE2BADF2D06FC8E25F01AE4A29"
+      "bytes": 29156,
+      "sha256": "602282119BFF4354D6E162D980197C286FCA2F467FDA2D3EBCECC2FC2D495A78"
     },
     {
       "column": 13,
@@ -1479,8 +1481,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c13_r10.webp",
-      "bytes": 788,
-      "sha256": "3DCF117D3EDA44D6F7061746DC40735849A31C429E79B54B734765A6B74B58D4"
+      "bytes": 1744,
+      "sha256": "D5C59C19AF584DF8401622100235CF99E3910AE400A45703D76CF8076AEE2ECF"
     },
     {
       "column": 14,
@@ -1490,8 +1492,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c14_r10.webp",
-      "bytes": 8178,
-      "sha256": "D0381E725BF24AA295BE45BE0D52722F3DB19BB81E5CDE940BA00189B35B9DE5"
+      "bytes": 47630,
+      "sha256": "35946E8F05762056597024B22DA0EA45D1B100193C61633E9F9E81C2DFE8F47D"
     },
     {
       "column": 15,
@@ -1501,8 +1503,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c15_r10.webp",
-      "bytes": 9784,
-      "sha256": "34EE7E8FEF02FA5ED3F5D06F986C31936A9352706190AC510E9C2BA1CBF592E9"
+      "bytes": 68702,
+      "sha256": "550C1965CD225CE249BF88778B0B4AAF3973CA452CB61E2C0C341A1F6010AF41"
     },
     {
       "column": 16,
@@ -1512,8 +1514,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c16_r10.webp",
-      "bytes": 7960,
-      "sha256": "270B996421107B860AAA8E5ACE0946191FE18089FFFBD9FFE380587710A60E4E"
+      "bytes": 26946,
+      "sha256": "C3D4E77E7F491E1ABDC3101A6AC179E189B66B15DA50095C452556EA6CD00015"
     },
     {
       "column": 17,
@@ -1523,8 +1525,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c17_r10.webp",
-      "bytes": 4540,
-      "sha256": "7B4861F1AABE57DBB50A91355F1C9B7A98E36B07105BFDE405EE3DEB1E345B03"
+      "bytes": 18228,
+      "sha256": "0420EADB1F388A00159A789AE3A75EF61600F13522A0A9500CD5D5056F4FC777"
     },
     {
       "column": 18,
@@ -1534,8 +1536,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c18_r10.webp",
-      "bytes": 4684,
-      "sha256": "697B004BE47D0BF945EB5E490664FB1EC688223D4EEC0422DB896018C4AD8110"
+      "bytes": 16634,
+      "sha256": "1AC60DE6197A5848200E5A7F8F588450CC3EF20C397FAAEAA5A356EAA9FAC83B"
     },
     {
       "column": 19,
@@ -1545,8 +1547,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c19_r10.webp",
-      "bytes": 9758,
-      "sha256": "2A5D36F92F29A2E002441AE099EE00B1EC4356BF101F793C412AC976F583FC9A"
+      "bytes": 50838,
+      "sha256": "BC9835D09A06F59C163E541EAEE09A6704A0194596365FBB6F722D8F6CA34770"
     },
     {
       "column": 20,
@@ -1556,8 +1558,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c20_r10.webp",
-      "bytes": 12206,
-      "sha256": "BB82160DDDDDFBEAF8DA315C48DDD70616FDC423807C8BA451EF1CAC67990D3C"
+      "bytes": 58722,
+      "sha256": "917FC15A40B2093CA404F12887B1FA7DA475DE276BCF1C06FEDF2F5FA086694D"
     },
     {
       "column": 21,
@@ -1567,8 +1569,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c21_r10.webp",
-      "bytes": 16564,
-      "sha256": "5C01E34C995CA6F252BD70BCE5DF52B88FC86F9667FBA3F37B40A54C49F00562"
+      "bytes": 85088,
+      "sha256": "251E64F5F34B449AEA039F3AC3A041DFB0DA4AB52C2776AD9F88BBA2501685AA"
     },
     {
       "column": 22,
@@ -1578,8 +1580,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c22_r10.webp",
-      "bytes": 6942,
-      "sha256": "9DB5146D4ED9ABACF034CF38C1648A65505EF53685942C0480F551BF23CDA57F"
+      "bytes": 28012,
+      "sha256": "1CE5B54C893F01B96DBAB76EF50585D6953D15E87FCF329C0362251274208D88"
     },
     {
       "column": 14,
@@ -1589,8 +1591,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c14_r11.webp",
-      "bytes": 3338,
-      "sha256": "CA3274060277A91CFC6E6DF9D5E2DF61033CF388A8992BF990C135F66E7339F0"
+      "bytes": 13254,
+      "sha256": "D92437B355062D83B93F63A4D59E8EAFE8384748948CC80ADF288B99182479F5"
     },
     {
       "column": 15,
@@ -1600,8 +1602,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c15_r11.webp",
-      "bytes": 12624,
-      "sha256": "9A922BBCE0C199A3D3D54105C66840442F55CB5D134205A86CC3FA30BAC3C5FC"
+      "bytes": 75098,
+      "sha256": "A192C7404C00B01AE882A1332D6DDA01A958C4384E7289DD6D23AAE0255F207B"
     },
     {
       "column": 16,
@@ -1611,8 +1613,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c16_r11.webp",
-      "bytes": 11684,
-      "sha256": "3E9947AFBD2F5FB41BFC12197EE4C00CB8D4AAF3E77619928BF94E2F950AC3EC"
+      "bytes": 46744,
+      "sha256": "1C90A42593EBBDB9139C9251AC03B1861E26F2D9D9D20EAB3F7786E5718204CA"
     },
     {
       "column": 17,
@@ -1622,8 +1624,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c17_r11.webp",
-      "bytes": 8922,
-      "sha256": "D522D276F10D30395A70F3B03904F62E415A75C03E935D528463612550ED4E72"
+      "bytes": 32128,
+      "sha256": "36B294F0A35574151E8C5EC99D65C7AA78BF0BB66A94EB2E03CDBD39C1494773"
     },
     {
       "column": 18,
@@ -1633,8 +1635,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c18_r11.webp",
-      "bytes": 9004,
-      "sha256": "1D58EBE5BB9B90C0248E4F7E8DA27C55424197E5A10DF8C444251552B7F48EF8"
+      "bytes": 37184,
+      "sha256": "BA9ACAFD231B1882B9BF1EABC9F928B3DB1261B59334EAA184F9C0661717169B"
     },
     {
       "column": 19,
@@ -1644,8 +1646,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c19_r11.webp",
-      "bytes": 10582,
-      "sha256": "17BEAAFF31A0129EE392C04996EDD9D4A0439F3687E077B2E5B940463BB941C5"
+      "bytes": 55482,
+      "sha256": "5BB797E3FB373910A72F9FE92E398ADDF79F3476FA59FB9B862DEB190EF49C44"
     },
     {
       "column": 20,
@@ -1655,8 +1657,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c20_r11.webp",
-      "bytes": 18082,
-      "sha256": "6D4E6A57973234F490E7E86D0C13930B44829AA82C7914A4E2F64450494036AF"
+      "bytes": 85076,
+      "sha256": "C7C64DD11E4277D8CE8D5FD2FFA701A8D922B5FC23051B6A17F492FC0D86CE28"
     },
     {
       "column": 21,
@@ -1666,8 +1668,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c21_r11.webp",
-      "bytes": 13540,
-      "sha256": "7CEA29493B39C90D66074431B5C5CADB87964A5124E4E6715C8E3B5194C45138"
+      "bytes": 50850,
+      "sha256": "9BDC1A26A36DF394D404C7EA6766E27C9A791B37C17B397A3B5D2B4F81D3CBC3"
     },
     {
       "column": 25,
@@ -1677,8 +1679,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c25_r11.webp",
-      "bytes": 1236,
-      "sha256": "45442987B9ED4ACD4621441005CAFD97B33E0AC71D440813F9FC65C931FCA3EB"
+      "bytes": 2404,
+      "sha256": "3A512E66F54378A37469C987ECA03F8DEA98C8D4825D86510215CE0B873C6E34"
     },
     {
       "column": 15,
@@ -1688,8 +1690,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c15_r12.webp",
-      "bytes": 8446,
-      "sha256": "3B089CE49B270E8B34F59883E01E7F1E019E29F2B108DF9507DA400C5F8C10B4"
+      "bytes": 42316,
+      "sha256": "010E37A6D4F0E5FAF03CE8D078F2D2F9516286A35F1856E05E7EBE71EB2C8AAC"
     },
     {
       "column": 16,
@@ -1699,8 +1701,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c16_r12.webp",
-      "bytes": 9720,
-      "sha256": "BE8F4F9EAAB050195A75AD7A772F51CAFD7C21A52EBDF96D3EA82CA9C86EC5F9"
+      "bytes": 38272,
+      "sha256": "2F43DDD659449F1201A557E702D5618B9E873A49202EFEB1FC63709D254AB11C"
     },
     {
       "column": 17,
@@ -1710,8 +1712,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c17_r12.webp",
-      "bytes": 8494,
-      "sha256": "40314DFA0BA2AAADFBF6C62C7A97B6C2D09D8AA2CF776CE0D6F69F1D817D675B"
+      "bytes": 41712,
+      "sha256": "3880EFA63EBB199A8A329E3239AEF0D3955E4EF4E30DC2DDB3CCF83FD13476FD"
     },
     {
       "column": 18,
@@ -1721,8 +1723,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c18_r12.webp",
-      "bytes": 8600,
-      "sha256": "9B4F8A064C5D7FC9DDDCA2A22614B4E4EB88BB6A1754F6451C4B564EA8CFCAAA"
+      "bytes": 37144,
+      "sha256": "7D29BABAD0E30092A4E750729A5FEF39E3E208B3A942A274ECC403B24299F88D"
     },
     {
       "column": 19,
@@ -1732,8 +1734,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c19_r12.webp",
-      "bytes": 8992,
-      "sha256": "A896860E44942B5E6952C3028EA55F401C02E46D05B3D27008A211340FC41150"
+      "bytes": 47308,
+      "sha256": "95393065521FCF7258E3E959D41D87C77E66E1CA8446209F3F18184DBABE9E35"
     },
     {
       "column": 20,
@@ -1743,8 +1745,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c20_r12.webp",
-      "bytes": 13528,
-      "sha256": "E41A8F4EB218DFF0726ACCE7588BBED2932C57E50D4A82B7E5AF16E6D399C81F"
+      "bytes": 73026,
+      "sha256": "D193FF8ED45B86F3A50D701CC98EB03E9E95631D2B8856B0B32719CEBC740C5D"
     },
     {
       "column": 21,
@@ -1754,8 +1756,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c21_r12.webp",
-      "bytes": 8922,
-      "sha256": "F51037ABAD4F4F825B44771DF1D0198BDB006F44419D80EEDB25478C3A1DB192"
+      "bytes": 42282,
+      "sha256": "A2853C6068C30AEEC369B1CBFEE2BFB2044AFF6FECD2A422A2485EB8AA3F30CA"
     },
     {
       "column": 15,
@@ -1765,8 +1767,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c15_r13.webp",
-      "bytes": 7228,
-      "sha256": "A76DCE9AE52287531349741241B95FA29B6538D6B633B10682A9C287911AC9D6"
+      "bytes": 38014,
+      "sha256": "E1263C934BA573FA85BA37A7DBA90B85676214880A97695329A78F52F9ABBBF4"
     },
     {
       "column": 16,
@@ -1776,8 +1778,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c16_r13.webp",
-      "bytes": 9248,
-      "sha256": "1E05631BB19FD0C8F1774D3494B357A788B072BA6D3DEC4C675F78A2A521750E"
+      "bytes": 46350,
+      "sha256": "451F8C4D3C2C7F2F3D6706DD8544F1E3A46921213AFB63DC43E6A14B3B8CA104"
     },
     {
       "column": 17,
@@ -1787,8 +1789,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c17_r13.webp",
-      "bytes": 9160,
-      "sha256": "23A5C915CABEC9E3ED070A2BB7B09E4753131F69631698E92F67096F7E1517D9"
+      "bytes": 38394,
+      "sha256": "3700AE1CAC4885A003A43E9C2D8F35E6DA1F7F6A960B8F8DF90F7FCD21B42658"
     },
     {
       "column": 18,
@@ -1798,8 +1800,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c18_r13.webp",
-      "bytes": 7312,
-      "sha256": "A6A022C1BF43357D3009E130AA6F5D0891957294B1FC42C0E4F7F378C2B5AAA3"
+      "bytes": 42794,
+      "sha256": "587A8576254197DD3C241E13C296A3C037A9D2FD3878367E449E7D1F6D3E1767"
     },
     {
       "column": 19,
@@ -1809,8 +1811,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c19_r13.webp",
-      "bytes": 8870,
-      "sha256": "DF71EAB8F4706BA5D06F269028ACE3E5189D6820C82A77B879FD21668AEB073D"
+      "bytes": 54432,
+      "sha256": "C21792F5818BB64E03726F30D91FAF5441C4316E6DF1C21E98CC497B5661EA66"
     },
     {
       "column": 20,
@@ -1820,8 +1822,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c20_r13.webp",
-      "bytes": 9276,
-      "sha256": "74150E23DA682B3137D9DB0A785432F43422136CBF9098DDFD6F10A181104825"
+      "bytes": 56740,
+      "sha256": "6D8D9746BC4D0CD6C4BFA5ED7700CF513DE28E67229ADE980BCEAFF9193DC677"
     },
     {
       "column": 21,
@@ -1831,8 +1833,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c21_r13.webp",
-      "bytes": 8564,
-      "sha256": "61DC3DC74435DF131427BB5E12C57FA8DC9452EBA675B287AD828AAC54779D8D"
+      "bytes": 49292,
+      "sha256": "09E2807A2197A56A2E9E205FBD4AB64AF2C18603DA1B2DFDA93AFEAAA4EF003B"
     },
     {
       "column": 22,
@@ -1842,8 +1844,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c22_r13.webp",
-      "bytes": 1252,
-      "sha256": "D2592E1021B4D80FB793FCF6DAAFB6FC7D771586BD8A2D8E03E1FEA2BF4238E3"
+      "bytes": 3498,
+      "sha256": "7C1CCBA132C054E906C870B3614DAD860BB5902959EE11B12ACC59CB82B807D6"
     },
     {
       "column": 23,
@@ -1853,8 +1855,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c23_r13.webp",
-      "bytes": 2340,
-      "sha256": "BB03EFE3A0D84D101C0544BAFDD392390BC1BAFECF66746E5605FC548B0737E2"
+      "bytes": 7932,
+      "sha256": "02782CC7F54E3F3D492532A39744CC65434258227D4686FF746EFE2DEF1CF186"
     },
     {
       "column": 24,
@@ -1864,8 +1866,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c24_r13.webp",
-      "bytes": 868,
-      "sha256": "D9D72A637319D29C524B1A1BC93D00EE7DFE9258BE58CEBA9B71D0536FCE0A69"
+      "bytes": 1378,
+      "sha256": "44C8A983046078F85492307C595D3DA314BFACC6BC357E9BA44DD9572BC0ABA8"
     },
     {
       "column": 14,
@@ -1875,8 +1877,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c14_r14.webp",
-      "bytes": 854,
-      "sha256": "A6BD27A14A80C759BBD0C929C2AD91192FE9974E85B20F88D8D6AB734A79D89A"
+      "bytes": 1222,
+      "sha256": "DD2B0EA833C243B82FA1CE38B7DD6F5C32EA015B0BB6F18A17274B8918196A37"
     },
     {
       "column": 15,
@@ -1886,8 +1888,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c15_r14.webp",
-      "bytes": 13978,
-      "sha256": "59F49F36391B5C96F8C421FD8B8238E3902C47FD143C964B380A8C70C67C9AE4"
+      "bytes": 86968,
+      "sha256": "EC67A344A11EFBAA733ACDC5293FE0A833140A3A3AE39CAF1D936C4C814ECA67"
     },
     {
       "column": 16,
@@ -1897,8 +1899,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c16_r14.webp",
-      "bytes": 15740,
-      "sha256": "EF95EA01FFCFEA7CF81B533DF66E68FC56004F3C34071A131E43A06C58B53FAC"
+      "bytes": 76280,
+      "sha256": "AC40630AD713482D223B9CE5FBDD2CEFD59D65DA937D1BFE9FC658BAB7FAA22C"
     },
     {
       "column": 17,
@@ -1908,8 +1910,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c17_r14.webp",
-      "bytes": 14622,
-      "sha256": "511F9D18F1B739006F245F801D6A48EDA7B260D65C52D245F51FE980256DE460"
+      "bytes": 77160,
+      "sha256": "FAFBAD64C75199AF3B95D17E863E2E6F6E741E1BE07793607F56CF1006E4CE36"
     },
     {
       "column": 18,
@@ -1919,8 +1921,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c18_r14.webp",
-      "bytes": 10388,
-      "sha256": "156F56B56E5189B382A0E203C02D88C3DAB7ADF7CC86178EB03C789929283CFE"
+      "bytes": 68430,
+      "sha256": "47A21495DCFD02844967A186DCCE1A9E7E3327B4597517594F8D8A20BB46ED51"
     },
     {
       "column": 19,
@@ -1930,8 +1932,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c19_r14.webp",
-      "bytes": 10946,
-      "sha256": "8BB330C836D046C7AB3B4B457146DEFE6C6D1B0256205C96BA2B6B183A520A98"
+      "bytes": 72828,
+      "sha256": "11D568D182553AC2497967DF63FF8C44F3BD8F69F9BF301B6BC1B7E9BA6F1FB1"
     },
     {
       "column": 20,
@@ -1941,8 +1943,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c20_r14.webp",
-      "bytes": 10116,
-      "sha256": "B670F580B903112D3E9683720FE30211EEBCF41F8E395ACBDAAF6F9ACE8B3F0D"
+      "bytes": 61800,
+      "sha256": "AB2A2B218F7AB49E77A49BF4968A9F142A4628BCEDEEA75E8B05A8FBD029A579"
     },
     {
       "column": 21,
@@ -1952,8 +1954,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c21_r14.webp",
-      "bytes": 8720,
-      "sha256": "9CE7579CE35AE9F5D6BF34CB6200C06999851D455C5FD63DA095B5E3A14E4EEC"
+      "bytes": 52406,
+      "sha256": "0DA0EF63598C2349633E42DCBC35BE087DB45973B0D73202F081ED9F948C4082"
     },
     {
       "column": 22,
@@ -1963,8 +1965,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c22_r14.webp",
-      "bytes": 2236,
-      "sha256": "EFAA1F39C8CDC8B4AB26AC163E72D58BE32551F622C104670D605DB37AC9C8EA"
+      "bytes": 6716,
+      "sha256": "2FD3C0AC108078E97BB4D62A7324E81C54F484DB786C764688B655C774738E19"
     },
     {
       "column": 23,
@@ -1974,8 +1976,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c23_r14.webp",
-      "bytes": 11840,
-      "sha256": "F675A0F957384CAF09156D5EB55A16917A51621A886CFE19194D8568F5779583"
+      "bytes": 55084,
+      "sha256": "F66F62BCBC9258728D0A7875C9E9C9FDE9279C9FF39B62D2389A13A5C5FE2AAE"
     },
     {
       "column": 24,
@@ -1985,8 +1987,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c24_r14.webp",
-      "bytes": 1772,
-      "sha256": "B3D6BAD38A6DE13D70507621611677BC2EEB3F7B6665DDD3809B0B52A80D79FD"
+      "bytes": 6246,
+      "sha256": "F42C6999457DC8F0D9B173609E75A8201CCF394EECC0185217011285CEE5FDC9"
     },
     {
       "column": 14,
@@ -1996,8 +1998,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c14_r15.webp",
-      "bytes": 1082,
-      "sha256": "BAC2BCDE2ED12045CC6FE995C0265CCF1DD995DF6F269D42E837FEC01247C13F"
+      "bytes": 1774,
+      "sha256": "A42BEDD9A5E11BB5E2D80280DF1B74514F28E9437FA9BB77EC4CF26899BFC3E7"
     },
     {
       "column": 15,
@@ -2007,8 +2009,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c15_r15.webp",
-      "bytes": 15186,
-      "sha256": "2873E4BF0B44D4477C338A917C1B0A0461756C8FFC15F497024A6BCF4479142E"
+      "bytes": 85206,
+      "sha256": "558A9749ADC7AD3F3B4849A6CA1D044C4B2A03E239CE510C73B75D1DD98E8EF2"
     },
     {
       "column": 16,
@@ -2018,8 +2020,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c16_r15.webp",
-      "bytes": 13892,
-      "sha256": "64429B5BB547CE578B833C4514EA5485B5CE4493450197D163FCD1E89722F715"
+      "bytes": 82800,
+      "sha256": "7D6F3F0F75D975D80E361B7CFB8439711D47174B29A8F34EFAAFC4DCBAD5165B"
     },
     {
       "column": 17,
@@ -2029,8 +2031,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c17_r15.webp",
-      "bytes": 14116,
-      "sha256": "BF98A62CA9285C1BA35CBDE522CED4709D9EBCF7910FF8F0537F4ED28B3ACA56"
+      "bytes": 79330,
+      "sha256": "1930DA854C37931979FDE0E1B54534CEC5E7728683EF6F4F6E318C03E003DFB5"
     },
     {
       "column": 18,
@@ -2040,8 +2042,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c18_r15.webp",
-      "bytes": 14724,
-      "sha256": "617DF9353AD76345C2CBB25FA9B8B037A3EC41BEB8AFF13CCF363248E2E0C297"
+      "bytes": 85810,
+      "sha256": "37645018CE46A36D8AABF8B3D679419C071FDAAF47E5F42CD7B08D18CCDC49F8"
     },
     {
       "column": 19,
@@ -2051,8 +2053,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c19_r15.webp",
-      "bytes": 16898,
-      "sha256": "C62E0C60B73DFCD7E55DAD951C1172FC0637D4082F55C938E3A71067DCD9F9B4"
+      "bytes": 96592,
+      "sha256": "D4B172FEF87DCF7A16CAD73FA41A8F00B7DB988913DD6EAE08AAA20DB314DF64"
     },
     {
       "column": 20,
@@ -2062,8 +2064,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c20_r15.webp",
-      "bytes": 7750,
-      "sha256": "3CCB0F0E244E9731C8F4AD778A54CA3B8D0FCD9CA837B17B7FC66CF3AC6D78CC"
+      "bytes": 39274,
+      "sha256": "1FCDE53092C706FC1C7981A288842EAC75B480060E95E5DFB159C8B0E9190001"
     },
     {
       "column": 21,
@@ -2073,8 +2075,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c21_r15.webp",
-      "bytes": 2014,
-      "sha256": "8C4C544DE3B49FFBB69017581B9A015EB45324AD278A4C7BC41C3C38BA09D7C7"
+      "bytes": 6622,
+      "sha256": "46A2995445A03E5CD57F0ED6D42394257AFCEDDBB04BD7669192B441BFB6241D"
     },
     {
       "column": 22,
@@ -2084,8 +2086,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c22_r15.webp",
-      "bytes": 7644,
-      "sha256": "6A201AB87ADA131569C462394B9BC56EB2A8570D1058F1E4918A8B1762246713"
+      "bytes": 37064,
+      "sha256": "2A3B32264E2EAF8ADE337AD5DE90CE2F03BCE73839C3CE411E3DE38C8F64C54C"
     },
     {
       "column": 23,
@@ -2095,8 +2097,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c23_r15.webp",
-      "bytes": 9650,
-      "sha256": "CB3A7B91AF14D0A3244BC2F80C4309F2B10F708AF29863B6A33F04C174927D35"
+      "bytes": 58788,
+      "sha256": "167354F9FE506930A91BC441F0D9EF64D2D002170008AD9C381397558EEF41DF"
     },
     {
       "column": 25,
@@ -2106,8 +2108,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c25_r15.webp",
-      "bytes": 934,
-      "sha256": "CA8F06522CC27D8AE7DC4FCF7552C5B9B05677EB3885A318A7FB1C4836DFAEE2"
+      "bytes": 2126,
+      "sha256": "CBD4E90E34EABF85EC33AC0E5CEAB7C3CA7A8236E44FAC4502D06F2132587C90"
     },
     {
       "column": 15,
@@ -2117,8 +2119,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c15_r16.webp",
-      "bytes": 8906,
-      "sha256": "A6E8F65D206092CB35619C0045DED6D11FDCCF937A9C2DD5BF4FC705ED69A17B"
+      "bytes": 41876,
+      "sha256": "DD30F98220BE30B4B41677C77ADCB09B07ED72BA34D1A4EF151758671F7E42EA"
     },
     {
       "column": 16,
@@ -2128,8 +2130,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c16_r16.webp",
-      "bytes": 13270,
-      "sha256": "4CA742EB45B27BCDC6B8BCD6E353005E40F55EDC0A634DB15DEE761748770498"
+      "bytes": 78208,
+      "sha256": "7B9DA6B4D2266BAA91EF875DDFBF6403CB2BCD28083C218658AE6CBF6C0FA8CA"
     },
     {
       "column": 17,
@@ -2139,8 +2141,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c17_r16.webp",
-      "bytes": 14294,
-      "sha256": "8EAFC9917C4FF84FEEF2F517018C1D475CEDC083CF57094EA55D9924120A8AA5"
+      "bytes": 62984,
+      "sha256": "A798F9CC7836ED2B4F775E13CE0D8CA6EB3CFD1E97A781C7F136E185290F9D89"
     },
     {
       "column": 18,
@@ -2150,8 +2152,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c18_r16.webp",
-      "bytes": 16208,
-      "sha256": "AF14264FA624DB705E01855F0D29411FB77A97B56F04854CB1CCDF3078BE88C0"
+      "bytes": 82204,
+      "sha256": "F386AEDCD277CBD5985120D2E1CD0DEC73B94F2E14273553C7DCFA5310B29B2A"
     },
     {
       "column": 19,
@@ -2161,8 +2163,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c19_r16.webp",
-      "bytes": 12482,
-      "sha256": "C2DEF0EC30AA774D9CAE4C90EC49C975E465DEA40FF146BFF448DA64E0C6CCCE"
+      "bytes": 70172,
+      "sha256": "A04202D33A898A66E1C3E667864751BEC0756170C976668F7B65CFC0F34AC634"
     },
     {
       "column": 20,
@@ -2172,8 +2174,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c20_r16.webp",
-      "bytes": 5914,
-      "sha256": "074C558BD50EE4F2C0C075766C96CBBC873CDC4504F4E08346F5775A00CE35B1"
+      "bytes": 31452,
+      "sha256": "916C897316C5B6111ACC1F7B8032AF0AA74F960F0682F2605403F1F7FC6D1894"
     },
     {
       "column": 22,
@@ -2183,8 +2185,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c22_r16.webp",
-      "bytes": 12024,
-      "sha256": "BD6EDE4FBB2BC00B13C659F7105AB23625F00036C596BB19C86B17F9511B0630"
+      "bytes": 62844,
+      "sha256": "7C67DB5FCE30FF1859BA027EA8776395A7BAA54FEA6CCBFD52BF0DB2D2216408"
     },
     {
       "column": 23,
@@ -2194,8 +2196,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c23_r16.webp",
-      "bytes": 6202,
-      "sha256": "E87DB83FA82DD6E207C7E8F15B59678C66C143D25D6123F008A72147C1F7047D"
+      "bytes": 31398,
+      "sha256": "D82A6948D23B55D234383326C402A5D7E163E7B97AA66E18C1AFDB0A137A1508"
     },
     {
       "column": 25,
@@ -2205,8 +2207,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c25_r16.webp",
-      "bytes": 1174,
-      "sha256": "2DFD761E773D0079DA52F04B2535F2879D3D535C66CDEB2B463B0EDF87C7F62F"
+      "bytes": 3296,
+      "sha256": "366AB76D585A103915267F3EC7BDF54F127134FC59B76F0B067723BB854BCD20"
     },
     {
       "column": 15,
@@ -2216,8 +2218,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c15_r17.webp",
-      "bytes": 5986,
-      "sha256": "BAE2C654868C2EEB448A5ABC74004A99E6A4650DDE79697F6810B4A29494AB52"
+      "bytes": 22098,
+      "sha256": "9D9F792D76FAFF57DBCA12639AAC12300AD72FC741D219EF891C2EC99AF02780"
     },
     {
       "column": 16,
@@ -2227,8 +2229,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c16_r17.webp",
-      "bytes": 13976,
-      "sha256": "6682770E7DD00FDD2C2EE3ABF6008EB3AD7BE55B0269D5DCC854991D74F1396B"
+      "bytes": 86460,
+      "sha256": "1FCC1F59AF697C3BFB919E0920CB3098B15591D2C6B7D5BD9FCB54FF9F1EE114"
     },
     {
       "column": 17,
@@ -2238,8 +2240,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c17_r17.webp",
-      "bytes": 14346,
-      "sha256": "E942B67CD0844CDD22BFA0C14211FB75F3632AC8D9D48402644008BAA490A2A4"
+      "bytes": 79686,
+      "sha256": "E39E9772FF5B0EC711165503CA8EF5B7119693DA117047FB47ED7C5D3CB6B1B9"
     },
     {
       "column": 18,
@@ -2249,8 +2251,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c18_r17.webp",
-      "bytes": 13662,
-      "sha256": "990B8CDC92F0AFD82730AF5EC4A11219C43BF8B6969A879DF4383EAEBFC7CDE1"
+      "bytes": 84874,
+      "sha256": "36F7355B672597B3821B1BB15B74E32A6F43C058B081E3C323D9D975EB00F231"
     },
     {
       "column": 19,
@@ -2260,8 +2262,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c19_r17.webp",
-      "bytes": 12332,
-      "sha256": "A77F59504391C91A3F9BE4497B829A02186BED3DEF06338C5C007FC91AB05C9E"
+      "bytes": 66052,
+      "sha256": "486F2A1A514A601DCD8A0455A3917897CED80A1C3D958D6EED279AD66046D816"
     },
     {
       "column": 20,
@@ -2271,8 +2273,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c20_r17.webp",
-      "bytes": 2510,
-      "sha256": "E2B110A1FACB3FF4BB1F848FD13654E7F8EEFB9AE15DD641B5D40373FA4A5607"
+      "bytes": 10038,
+      "sha256": "1027B28C57963612F0E4EE51E5B7F99B197475DC9D24528F3FD189467588F947"
     },
     {
       "column": 22,
@@ -2282,8 +2284,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c22_r17.webp",
-      "bytes": 5230,
-      "sha256": "3DA33930CD42DA7CD0DCD70D4233FD0DC1D0F62C73A5BF99184111CF0087B553"
+      "bytes": 24372,
+      "sha256": "4CBFE1DDC435C4F24025E0C9CBFCE37C7143D1833244300198A0C901525FDE79"
     },
     {
       "column": 23,
@@ -2293,8 +2295,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c23_r17.webp",
-      "bytes": 1906,
-      "sha256": "7E94C32EE4C0E463A7FF1466E68C3F55CBD1BAC815F7543DCCA8D3DF68A981D7"
+      "bytes": 5824,
+      "sha256": "5E2C5070B17507D52B1D8798CF08A66C2B66C4133AA226CFBFF16823FD52E628"
     },
     {
       "column": 15,
@@ -2304,8 +2306,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c15_r18.webp",
-      "bytes": 1780,
-      "sha256": "057AC34303ED6B7112BD541533450B5B26C069E0A3FFC5BA302C0CA5D32C6DA5"
+      "bytes": 3350,
+      "sha256": "8B676043820D816B8796C1135FF74BB493E41C99506CFC3918A772B976D020D8"
     },
     {
       "column": 16,
@@ -2315,8 +2317,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c16_r18.webp",
-      "bytes": 15950,
-      "sha256": "75CAC38A552E29AA785EAB88C7081ACA1FCFEEDE0AE67E37DF3A32D24AE7913D"
+      "bytes": 88562,
+      "sha256": "101B1DB6A73451473EBA9EB59AFEF4EA27652C55F2BA929516016C260BE4707A"
     },
     {
       "column": 17,
@@ -2326,8 +2328,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c17_r18.webp",
-      "bytes": 14732,
-      "sha256": "F99097B1D569312F074371CF2DA47593ADD1C45980967AD0AC5D1B8AEAA46149"
+      "bytes": 84166,
+      "sha256": "D5D93C01DE3F7A332C83C363DEB6514669C087F3C4174138757E3B69913C7D8B"
     },
     {
       "column": 18,
@@ -2337,8 +2339,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c18_r18.webp",
-      "bytes": 15744,
-      "sha256": "A130DB984229282BEC511C4FACD109A9A950B889BB0EB945DF63A0A0D11CBFF2"
+      "bytes": 84046,
+      "sha256": "EDDBC17383D62BCA951CE07E48C812156177800602A75B3BDC9CB2FB1AE21DEE"
     },
     {
       "column": 19,
@@ -2348,8 +2350,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c19_r18.webp",
-      "bytes": 7340,
-      "sha256": "89B06AFACE45898FE564C18A97682FB1F844500EFE3CFE2BDFE66473A8F80881"
+      "bytes": 30968,
+      "sha256": "A66B5495554F697C546771AD74A0BD85EF52F85F47F216DB5BA9E4471A1F388B"
     },
     {
       "column": 16,
@@ -2359,8 +2361,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c16_r19.webp",
-      "bytes": 13898,
-      "sha256": "BC041B199E26E7EFDC0DC0531044BE3ED1A5AA0943749636899533FF074FBAD4"
+      "bytes": 60828,
+      "sha256": "19BB1FB0AD500D6CC1EE2ED083884D525748E956D48AC66AF3AA72C71519C699"
     },
     {
       "column": 17,
@@ -2370,8 +2372,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c17_r19.webp",
-      "bytes": 13298,
-      "sha256": "CEC55B9F3AE33CCC559FAEA7C09D944C3A52E70D68F6561BBED6C91268D18AE9"
+      "bytes": 72136,
+      "sha256": "15E030D8AE7AFBC56584D3232128651DCD688D8050C37F68EB685BE3CC157934"
     },
     {
       "column": 18,
@@ -2381,8 +2383,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c18_r19.webp",
-      "bytes": 9086,
-      "sha256": "C0246EDA3E7172E79B1591EA6D1E20761C6580EBFFDC6BD57CE65C9D5707D6FD"
+      "bytes": 37540,
+      "sha256": "3BD5E3BB38EB8D9F8A809D746985885CD2877D941F5C4E310582A8EB088960B5"
     },
     {
       "column": 19,
@@ -2392,10 +2394,8 @@
       "width": 512,
       "height": 512,
       "file": "africa_ultra_c19_r19.webp",
-      "bytes": 684,
-      "sha256": "2C68CC767C8B104B88F70882DA521311FF9EAE37FB17AEDB8A73D1901C7885E6"
+      "bytes": 1022,
+      "sha256": "3310FED6CCDDB282A5F087B962EEA0C86AE871CAA9BAB99D33E952AB5548C100"
     }
-  ],
-  "source": "NASA Blue Marble Next Generation (April 2004)",
-  "sourceUrl": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/bmng/bmng-base/april/world.200404.3x21600x10800_geo.tif"
+  ]
 }

@@ -1,12 +1,14 @@
 {
   "schemaVersion": 1,
   "quiz": "canada",
-  "generatedAtUtc": "2026-08-01T23:54:31.122Z",
+  "generatedAtUtc": "2026-08-02T10:32:59.665Z",
+  "source": "ESA WorldCover Sentinel-2 median L2A RGB composite (2021, 10 m)",
+  "sourceUrl": "https://esa-worldcover.org/en/data-access",
   "sourceBounds": [
-    -180,
-    -90,
-    180,
-    90
+    -143,
+    40,
+    -50,
+    83
   ],
   "width": 16384,
   "height": 10240,
@@ -17,7 +19,7 @@
   "minScale": 6,
   "preloadRadius": 0,
   "sharpenSigma": 0.4,
-  "totalBytes": 3492452,
+  "totalBytes": 20041760,
   "tiles": [
     {
       "column": 13,
@@ -27,8 +29,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c13_r00.webp",
-      "bytes": 1740,
-      "sha256": "45726921A430DB098C4D0D4F3CF62D7CFB0E10E59FBA215CC29C1A3EEA7DA416"
+      "bytes": 12086,
+      "sha256": "DEFB56F3E861A00A648601F7D3D896BB824FA790FAA6F3A0567186FB053A613C"
     },
     {
       "column": 14,
@@ -38,8 +40,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c14_r00.webp",
-      "bytes": 5936,
-      "sha256": "4745C9A1870824DD13A00EA88CB11165FCCB5373052E58A16D34381F3BD32F3E"
+      "bytes": 84214,
+      "sha256": "5E44C891E37A5499BB1059F39F944B612D46ADA57C75EBCA8302E7F8B596FC08"
     },
     {
       "column": 15,
@@ -49,8 +51,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c15_r00.webp",
-      "bytes": 10272,
-      "sha256": "9B668F9CD26C8CCC84990A1881FA63251980217ACAE8C6EC47E0568A6C2BB854"
+      "bytes": 111432,
+      "sha256": "69B4500F13562B19E560FFB2127032B05ECF718CD6A8770259F6EC1DBFDC73AE"
     },
     {
       "column": 13,
@@ -60,8 +62,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c13_r01.webp",
-      "bytes": 9984,
-      "sha256": "7B95E3CBA722DFF833EBD953B14F69DD6D4DF6DE6094CCF2C3B998D59EB15206"
+      "bytes": 89528,
+      "sha256": "0CE7AF0F8A99267F659E50358B03959AEE0B061E2A121302771E1E3DB63B5C95"
     },
     {
       "column": 14,
@@ -71,8 +73,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c14_r01.webp",
-      "bytes": 6706,
-      "sha256": "F0A0D68C5DDEBF5133658117BF677235545A414BF6B330AA215BABD87152EDE4"
+      "bytes": 106292,
+      "sha256": "8D29B7AE2B5ECF9011D83EE6956BF3869BE365C1F390378AC3784F296E9E6C94"
     },
     {
       "column": 15,
@@ -82,8 +84,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c15_r01.webp",
-      "bytes": 10180,
-      "sha256": "FE355EA4D3D337C0AF2BABBC418E69DA7156686A9F6DD46ADDB54683BF420D2A"
+      "bytes": 89972,
+      "sha256": "2D5FEC41B13094398DB789EF470BE5BFEB7C589B25395640152250A4392676D6"
     },
     {
       "column": 11,
@@ -93,8 +95,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c11_r02.webp",
-      "bytes": 846,
-      "sha256": "B6AAA02B7626AF5E671D03B53969E27220AEB673D78CAB218C2EFF265B34179C"
+      "bytes": 3576,
+      "sha256": "1F74B566D86384A983697230564002D6B6BE3A6DC475BA649A16AA95F71F583F"
     },
     {
       "column": 12,
@@ -104,8 +106,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c12_r02.webp",
-      "bytes": 3330,
-      "sha256": "82514BAA86AF6547254F011F72E0387C3750D7266A0FC03F236A1CF96FBCDB21"
+      "bytes": 23774,
+      "sha256": "391C9FBC66024FFCA1C6DA0EB5F0FA246D5EB1B9C459DC5CDF6B92F0ECC727BF"
     },
     {
       "column": 13,
@@ -115,8 +117,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c13_r02.webp",
-      "bytes": 10050,
-      "sha256": "D487DA35F527DE65A751AB4FC2A497FFBF91E1A506F43D6AA15ED1A238532A5C"
+      "bytes": 108414,
+      "sha256": "6893BD92A70B9AA1875DFDEFE20C0F61442E2DD5CB6A2B696B887C61B2D5842E"
     },
     {
       "column": 14,
@@ -126,8 +128,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c14_r02.webp",
-      "bytes": 12052,
-      "sha256": "3A35A2E4B53BA3E8153CA3F0017F350B1B0EAFE0D87038B9B329E883646A152F"
+      "bytes": 116690,
+      "sha256": "A11A64F2579BB399CAEE1504A42C29530C407E34C3E18E6C71F76EAFD113B1C0"
     },
     {
       "column": 15,
@@ -137,8 +139,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c15_r02.webp",
-      "bytes": 10446,
-      "sha256": "87E2AD83F9428CBAB265CA8DF8A7A91BD3FDD92D252EE9DE972E02FE7F009AC8"
+      "bytes": 67512,
+      "sha256": "142DEE5BC37D33EA05B33BFF0D112AAE140355DD7B6D53848AC7416CF29F072F"
     },
     {
       "column": 10,
@@ -148,8 +150,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c10_r03.webp",
-      "bytes": 3320,
-      "sha256": "35516799F0FE7EF316BA3276B5B559CF51CBAB955DEAAF05FDF4CF38AC5A7C8F"
+      "bytes": 42536,
+      "sha256": "82756B2E3438D6922518887AE490864918C13927E9750297042B23B7880F3E34"
     },
     {
       "column": 11,
@@ -159,8 +161,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c11_r03.webp",
-      "bytes": 6146,
-      "sha256": "22E45F3BF02C693161F6A87D2CEAA4ACE7CE4D8ACC818481470D7D1FA78BFFB6"
+      "bytes": 55412,
+      "sha256": "CA2B22192A1E407EE2C2AFB0DCEDFE94F9D8CFC6B59093B5C4A4454A00ED7D6E"
     },
     {
       "column": 12,
@@ -170,8 +172,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c12_r03.webp",
-      "bytes": 4932,
-      "sha256": "BDB5D5094E6EC9F99CE6C5298E3C10750215D6E7E1A9D6E0834E1F0B24EBF214"
+      "bytes": 41188,
+      "sha256": "C1A75A31F26242A30114B36A6BC3D94DD5AFBF6AB1DDC82AFBA98F4543966055"
     },
     {
       "column": 13,
@@ -181,8 +183,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c13_r03.webp",
-      "bytes": 8292,
-      "sha256": "99CB3D5E2B988B09C76E46DF1447157BF4BBB525387F8D053FC5D2CF4D41FDE7"
+      "bytes": 63978,
+      "sha256": "EC5ACD41F6C50A91B47DB279595E51686D28C1A67E3E9EB76A5F5884D220EACC"
     },
     {
       "column": 14,
@@ -192,8 +194,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c14_r03.webp",
-      "bytes": 11786,
-      "sha256": "5558543FC260131823E5D4195230DC0AE4558F2AC0B7426E16D8AF44E9E96095"
+      "bytes": 97938,
+      "sha256": "575D71C71FA04392691975DBC8C32DD229C7D2854031EDBC6E9FAC967FB564C8"
     },
     {
       "column": 15,
@@ -203,8 +205,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c15_r03.webp",
-      "bytes": 7998,
-      "sha256": "8CED704576E43AFE22F090EA1383FB4B26B19E9C766AB9D8DED3683EEE81296F"
+      "bytes": 37616,
+      "sha256": "793DC9B716E783BC102D913435F3E66ED826689D41AE6F1477D3AAAD03895339"
     },
     {
       "column": 9,
@@ -214,8 +216,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c09_r04.webp",
-      "bytes": 1474,
-      "sha256": "E9B27CCEC4C1A847D01389E97793067526AB5EB8131F99822B6349B7044BDBD5"
+      "bytes": 13930,
+      "sha256": "A98B8B29771BC208A9639F22DFADEEA895C3B26EC9F332A203ABEDDB9C04FFB6"
     },
     {
       "column": 10,
@@ -225,8 +227,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c10_r04.webp",
-      "bytes": 6270,
-      "sha256": "CDEE6B84886D4B0E4DB5B5346D908B8AC7A1C1CD94CC7C02063C06E955560AC4"
+      "bytes": 55112,
+      "sha256": "15A41DD51AAF9D07374A35869E79CA048391043C40724A4D79E209CEA42EF915"
     },
     {
       "column": 11,
@@ -236,8 +238,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c11_r04.webp",
-      "bytes": 7574,
-      "sha256": "558A75D2EF2425A66854166E1B906989EDD43E5F840553D3B6A1BC740876948B"
+      "bytes": 100808,
+      "sha256": "37389585E0CD37B91AC349FE85B355DBF929E85AA1F1B20EE65DA075A5C670E7"
     },
     {
       "column": 12,
@@ -247,8 +249,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c12_r04.webp",
-      "bytes": 9752,
-      "sha256": "83AC836FEB6CDE1ED66AF0DC2A59A5D810FEECE2E92470A2097AD440121749C3"
+      "bytes": 79962,
+      "sha256": "214CFF8674AA687578664599B6FCA1E0E35474C410DEB489993B2A47A4E2EAE9"
     },
     {
       "column": 13,
@@ -258,8 +260,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c13_r04.webp",
-      "bytes": 12168,
-      "sha256": "0EF2E14091D7F2072F0278EA127C0D75B6E27FF7E3A78CCA465D3F7DA6FA2E35"
+      "bytes": 94626,
+      "sha256": "8571735B585F15D6A0B150C79D381F9E62FDCF0D20542FB65C200C2CDC2DE646"
     },
     {
       "column": 14,
@@ -269,8 +271,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c14_r04.webp",
-      "bytes": 9304,
-      "sha256": "E52468FBC060251460714C65105E07EB2DBCDE53DEA6EDF06EBABB4B5D177582"
+      "bytes": 77144,
+      "sha256": "B4BA42B06BAB4F9196B783F41FB6B55FD171721D6A9A02EDE525A987A0ABBED1"
     },
     {
       "column": 15,
@@ -280,8 +282,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c15_r04.webp",
-      "bytes": 5876,
-      "sha256": "95EB3E632DC211A0A215F7AAD1B2968DFB1B97EDDDC76628A3645CEB08125112"
+      "bytes": 27962,
+      "sha256": "D14166D069999ABD485FFA3E4B7079F87D93576CF8DCF38A9D73CBF6B13C3B85"
     },
     {
       "column": 16,
@@ -291,8 +293,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c16_r04.webp",
-      "bytes": 988,
-      "sha256": "5977EC83468C538BA1FC39CABBE2E071D6D9CA2E3371120E06EF46097BAB3335"
+      "bytes": 3540,
+      "sha256": "38D51FA1A48F8405483B27BC5E67AF16C83190FD3D93DD69B1B20DAD8D650EE6"
     },
     {
       "column": 6,
@@ -302,8 +304,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c06_r05.webp",
-      "bytes": 4274,
-      "sha256": "D24FC3CA20C173A8AAECC5EFF9CAA4CC51BC8299221E4EFC72F2E6938EB65163"
+      "bytes": 27592,
+      "sha256": "D6D189F8F04660232A748AF0F678CCA1A93BBCAC4733C9BE1D0308C190BE42B0"
     },
     {
       "column": 9,
@@ -313,8 +315,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c09_r05.webp",
-      "bytes": 4194,
-      "sha256": "1139E7CE66D3B9513A14A010732A3CA0D0149CE83794BD4B81F9F71A9302D9F2"
+      "bytes": 77836,
+      "sha256": "C69D7326A7B1757B0D6474089E4F34B394BE2054BB8B159FC399E45920221F91"
     },
     {
       "column": 10,
@@ -324,8 +326,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c10_r05.webp",
-      "bytes": 5964,
-      "sha256": "7C2426ACC952D540D87B25527033D3A79D7592CB08BA6C58A569642A08CDB39D"
+      "bytes": 97750,
+      "sha256": "595770C0B7D239D4CD1CFA7F09C934C6ACD2050B2D8E36BCF0F7BDFD4118E6D1"
     },
     {
       "column": 11,
@@ -335,8 +337,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c11_r05.webp",
-      "bytes": 3430,
-      "sha256": "DC540CE2312397551227EBDDBC688B6B510D0D0FFC68C3D4F81FD76A5AB40035"
+      "bytes": 32474,
+      "sha256": "53C17285E61E014FE012D5292FD6136E0C9643919D9161627A319F59E8E6E33F"
     },
     {
       "column": 12,
@@ -346,8 +348,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c12_r05.webp",
-      "bytes": 4294,
-      "sha256": "D2E2FE9879911DB70D1AF870FC43BC2C0AF2D789B9230B5E10C42C4E1712DEB9"
+      "bytes": 37848,
+      "sha256": "24B4515C67800EA099598DF204A3706709DA2F8487747DB7ED5EC36FFB023378"
     },
     {
       "column": 13,
@@ -357,8 +359,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c13_r05.webp",
-      "bytes": 8126,
-      "sha256": "88B481ABF668C5D4C68952203D08FD0C64B1DAE00BA014FCF1C73F45998A80D2"
+      "bytes": 88890,
+      "sha256": "9E29B3F5CBEE8CE504AB2E9D2A9971A8E5A213C4B9773D848A10A331A4F0EBF7"
     },
     {
       "column": 14,
@@ -368,8 +370,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c14_r05.webp",
-      "bytes": 7510,
-      "sha256": "710CFA1C653D577F79FADE25C41ED87BB8B255032E463896E92D2C922C57F1EE"
+      "bytes": 56344,
+      "sha256": "31B54596D4AE04C5B82735255BF8D88F740582DC352A1DE989270FA4C6F6978C"
     },
     {
       "column": 15,
@@ -379,8 +381,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c15_r05.webp",
-      "bytes": 11278,
-      "sha256": "ABAE15DEBD363C98581C989CB5375B001014F5658B10B67DCCA6AD0DC8EB3F8C"
+      "bytes": 124486,
+      "sha256": "78E37FF02614A7DE8F595F5F30A79D2AB29631E3977A45ACF0CD6607F598ECE6"
     },
     {
       "column": 16,
@@ -390,8 +392,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c16_r05.webp",
-      "bytes": 9650,
-      "sha256": "57A8D8D13D06E2C8924D58358C6CED3826D04CF5860ABDF3F14042463D9149AB"
+      "bytes": 110344,
+      "sha256": "2DC034DB3D667D5770588C4EE66E035CFDE82C4A168E8B35D52000ED3FD69686"
     },
     {
       "column": 17,
@@ -401,8 +403,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c17_r05.webp",
-      "bytes": 7286,
-      "sha256": "06D0086461F748007AA4C7EF76240F85CD9A4D46211BAEA662CDB89ED86EF501"
+      "bytes": 67494,
+      "sha256": "DB1F31818E65291A0A6507F84091AB712BCD198B85E9AC65A3DCF1CC188B8685"
     },
     {
       "column": 18,
@@ -412,8 +414,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c18_r05.webp",
-      "bytes": 3298,
-      "sha256": "2EDA05259DD1B0F9AE48B10FDCD3ABC97CA606A5197737B8DAC295C754F45CA1"
+      "bytes": 16050,
+      "sha256": "E827BB19942D4679973E0E2010008603713F3514A87F29A5F054CF2C1171C642"
     },
     {
       "column": 5,
@@ -423,8 +425,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c05_r06.webp",
-      "bytes": 11830,
-      "sha256": "B9462A15A6B5AA839B97739BD0612E56534E84E3EAC18638E63FA964B817877E"
+      "bytes": 43132,
+      "sha256": "401306A171A2233CE6052FA786EA01EDB999BF3FD23CB2F4F6C69D0697152372"
     },
     {
       "column": 6,
@@ -434,8 +436,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c06_r06.webp",
-      "bytes": 7812,
-      "sha256": "5149E46557405A2E5594398821E40E37366813BB4B3D4DFAAF08A16EFB0A1F86"
+      "bytes": 89276,
+      "sha256": "54FA4AD163AB340DD052580E8DCEA2FD1EC755F911E2294297BC4D272DC7A8AC"
     },
     {
       "column": 7,
@@ -445,8 +447,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c07_r06.webp",
-      "bytes": 8894,
-      "sha256": "DC5B17FCA521A21FFF2A51F2F9F427EB039E3B102CF928F6EFEC55992E8856A2"
+      "bytes": 51550,
+      "sha256": "A48DCBCBDE777B6642C66962C12546DDA7B99D7466839AB8B3E8A4FC6872838D"
     },
     {
       "column": 8,
@@ -456,8 +458,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c08_r06.webp",
-      "bytes": 7488,
-      "sha256": "1F2BA2153A1B2ACB24F16B44EC4CC65FD221C1A4B692841F8B901C102B7153AA"
+      "bytes": 39172,
+      "sha256": "E94464487080F41B94362EBACF51780D58F4EA8352B65005C70CE42FB2E59FD9"
     },
     {
       "column": 9,
@@ -467,8 +469,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c09_r06.webp",
-      "bytes": 4560,
-      "sha256": "A73C9B98CF77311C6A1B991C32829B2035E83AA69F62C11DD4C0DC512338D86D"
+      "bytes": 29372,
+      "sha256": "9EA4B4FF7199AFD0889097F58B9E75476751D173919099C7F3A44965F7ABD098"
     },
     {
       "column": 10,
@@ -478,8 +480,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c10_r06.webp",
-      "bytes": 6438,
-      "sha256": "9538AC4DE8917C22DDC9DB3BAF140E211003E852986F42A9B898CF67CA3DCF2D"
+      "bytes": 110596,
+      "sha256": "9889DEB532A770EC18660C6BA7673EF35D4252A9B850B64725BB4913DF04EA63"
     },
     {
       "column": 11,
@@ -489,8 +491,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c11_r06.webp",
-      "bytes": 6674,
-      "sha256": "5FE265ECB83FBF976B038A2ADFF4B7710D76A0F5D682BAAE60053C201C21D0C2"
+      "bytes": 130720,
+      "sha256": "547D85BE1C01F27E84829497FFBBAAF92F0335F5958C0F7FD022CAF357A7D467"
     },
     {
       "column": 12,
@@ -500,8 +502,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c12_r06.webp",
-      "bytes": 4078,
-      "sha256": "19F6A7AECF398428A5140432C57C71C0DA14828C08EC8A5C24BB2834E58C966E"
+      "bytes": 59280,
+      "sha256": "F35AA2B0B8C0C79AA586C14020B045D7269407B0A7F767BB730E19C576671E6C"
     },
     {
       "column": 13,
@@ -511,8 +513,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c13_r06.webp",
-      "bytes": 6764,
-      "sha256": "37F8F80DD4E5E32781DE5ABA5D18B13A46F52AA55C20A2BFC30D6F3917B9E1EB"
+      "bytes": 94734,
+      "sha256": "A02962664AFC7916AA5ACC18F54E9D439D8C75FD8F641EC6BB8512976FBD5F86"
     },
     {
       "column": 14,
@@ -522,8 +524,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c14_r06.webp",
-      "bytes": 7166,
-      "sha256": "3BCF194678A6228C55002C7FE96C951DEBF787F5585DB23B1AF554C55EF038CC"
+      "bytes": 53318,
+      "sha256": "074C50C6A226A57D5D565CC42E811D84EFCAE1179CB5483CB4772DAE2B108324"
     },
     {
       "column": 15,
@@ -533,8 +535,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c15_r06.webp",
-      "bytes": 6678,
-      "sha256": "6B8000DEDFB7CDBB2FB0C5935CD21C6F0D542102758EFACFB0F4D67601DAAC52"
+      "bytes": 128558,
+      "sha256": "2F8E22461B4D5908084E30C7B5DF212211BCD5A7E74F2C3E45FD5A3D06ACC036"
     },
     {
       "column": 16,
@@ -544,8 +546,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c16_r06.webp",
-      "bytes": 12018,
-      "sha256": "808E5C1D3DE71F010B3E5E4E143D865F9998280C89AE0B490CB8EFA679DD5433"
+      "bytes": 123542,
+      "sha256": "54F11F8F85A2F214B8224CB11DB134ABB65A162A60020072E44F3DED04C116FA"
     },
     {
       "column": 17,
@@ -555,8 +557,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c17_r06.webp",
-      "bytes": 8296,
-      "sha256": "2262D33AD0B3E22402938427AFCDEFFC8D4DFE7130466F6884D0DFDB7616B91C"
+      "bytes": 135154,
+      "sha256": "E05E7BE3278A8EC54B21723CB17AA903FE3E4AB39F186A314D4E7A2653A0EE68"
     },
     {
       "column": 18,
@@ -566,8 +568,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c18_r06.webp",
-      "bytes": 11048,
-      "sha256": "5D2AD9F5A3643930D8526139C81AEBCBAC6554278B8ACE3CA4053FEF3296CF98"
+      "bytes": 125492,
+      "sha256": "13DDEE7B4A88C27AB611EF740E31582A57EF6DD2CC66140E6BD6925B062E7185"
     },
     {
       "column": 19,
@@ -577,8 +579,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c19_r06.webp",
-      "bytes": 8704,
-      "sha256": "94968336616819A686B4EDF6BAA64B95010A27DABEAB88483DD2DD988475E675"
+      "bytes": 77734,
+      "sha256": "A61508605641534D67FF0FA08D5373996649CEB2DDFAB49F3D0D1BD715B1C35A"
     },
     {
       "column": 20,
@@ -588,8 +590,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c20_r06.webp",
-      "bytes": 3536,
-      "sha256": "2BD20A9FDEDCF3ECB378A3D8EB627D575375AA455AC0D3E440221F40047CF3B4"
+      "bytes": 12780,
+      "sha256": "4D55BCA4ED6165F9FC7980989977EFB56C0952CB8324CFAF13192A364184625F"
     },
     {
       "column": 4,
@@ -599,8 +601,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c04_r07.webp",
-      "bytes": 17944,
-      "sha256": "F12C0FE5D403AB344737F1699172055FC92BF7B862BFEF322472E9494E121B21"
+      "bytes": 24202,
+      "sha256": "EFB2376985E046146BF7EEA74012F4FEF8F937F6C2E3B2C409AB1B95EC7A572D"
     },
     {
       "column": 5,
@@ -610,8 +612,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c05_r07.webp",
-      "bytes": 13256,
-      "sha256": "347E88512478BB013A7EC5FFD47E98D3D4A21B8FDD3B194B3D7704C2EE4F53A4"
+      "bytes": 116124,
+      "sha256": "DF44A70FFD0FCF5C555DDBE598C3592BE68E5C6A873354BBF0C4C92759C762D0"
     },
     {
       "column": 6,
@@ -621,8 +623,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c06_r07.webp",
-      "bytes": 9708,
-      "sha256": "B6B0444AE27443C1E0AD1873B0C371AA5681E0418075426EA3E496A9371CE6C8"
+      "bytes": 87624,
+      "sha256": "025F984E9DFEF849ED60FCF959A5D8A9E94EF1271819E02CC99B6571EF19E0E0"
     },
     {
       "column": 7,
@@ -632,8 +634,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c07_r07.webp",
-      "bytes": 7802,
-      "sha256": "73E03A397E887AB88511210810F59A3EFD75A04E87698B87528A15176201A574"
+      "bytes": 68484,
+      "sha256": "1CCCD92CE56436813698E9A5FE48DBE870EFC699B34A82B2E0C923BBA66C335B"
     },
     {
       "column": 8,
@@ -643,8 +645,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c08_r07.webp",
-      "bytes": 5908,
-      "sha256": "76B6C741D32ADC0BD379D40469C1A3B85D957D1A418C323CB17D2E780C091067"
+      "bytes": 86094,
+      "sha256": "D10A31C14AA6D708C0C512D84F6C2B1E9551BA790C3B90482DEBA5A120103736"
     },
     {
       "column": 9,
@@ -654,8 +656,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c09_r07.webp",
-      "bytes": 4514,
-      "sha256": "D669D413DB371682C39BADB09DC6D89CB74EDAE000A406C61EAAD7E79300CE0B"
+      "bytes": 92410,
+      "sha256": "EF8657BC625B22E08FB466A94767961399546BAA5F96FBCA7ED0BC3253A2A3DE"
     },
     {
       "column": 10,
@@ -665,8 +667,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c10_r07.webp",
-      "bytes": 7498,
-      "sha256": "4F761072FF9B96918F7FE0130D9E4F729257CCFAB01F4D7721F991A89FA0370D"
+      "bytes": 103194,
+      "sha256": "4383104E72F6C2E7227B7C6F402DB73705DD143B901C9C122D43FE459880FB18"
     },
     {
       "column": 11,
@@ -676,8 +678,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c11_r07.webp",
-      "bytes": 8210,
-      "sha256": "BDEBA0BC3B65A0E0DDEB961EEF6A342E028CEF382B045FAF109D85F09EBA0F20"
+      "bytes": 127202,
+      "sha256": "17F08D8DCC4735B944C7D3C3C7F72935CD0054218D8E92FB0DEB36CB9A2EFC67"
     },
     {
       "column": 12,
@@ -687,8 +689,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c12_r07.webp",
-      "bytes": 10372,
-      "sha256": "C7E4B76FF904A8171F525C34794AD31AC4A65288D62E1508B4D9F0CBC05C0497"
+      "bytes": 110456,
+      "sha256": "639083F3762B783715DFE99931DC4061021E0B4228BDF6DC3D4A6D2EDD38C6EB"
     },
     {
       "column": 13,
@@ -698,8 +700,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c13_r07.webp",
-      "bytes": 7032,
-      "sha256": "245DDE0AB0CA627EA37278DCCBCDF0978C5A85BFE9E1CC4FE6F29FF8B7040F82"
+      "bytes": 77406,
+      "sha256": "C62CB5440104973DA904896BD744FFB452C827BA839E4EB6ED0F1B6869379473"
     },
     {
       "column": 14,
@@ -709,8 +711,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c14_r07.webp",
-      "bytes": 9660,
-      "sha256": "B00FA74EB6A1C7ACF6AB9E2BBDC91D795CEB1389AF02AFFAEFD6AA0A664DCC32"
+      "bytes": 100902,
+      "sha256": "7EAAA6837E0C2DDFB616383352663AE0BC6CB10930530B0EDDFD6C2D920AEFB5"
     },
     {
       "column": 15,
@@ -720,8 +722,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c15_r07.webp",
-      "bytes": 5808,
-      "sha256": "CF90BDD0B1B46B0A089610B6A85A8C26525DF8B7E60BB260FFA0ACD26924C822"
+      "bytes": 85016,
+      "sha256": "5A270EA0B49163E490A5AEBA9C8AA24AFE9E87A7AB5B41188EEC08D17470F79D"
     },
     {
       "column": 16,
@@ -731,8 +733,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c16_r07.webp",
-      "bytes": 12264,
-      "sha256": "25B3B1298515A3736EFBB235DA63DA3EC46C33B1D7F44CF945A992BFCBDE2257"
+      "bytes": 60486,
+      "sha256": "3580F0FDF9DD3514D4F5C71E88EAD3F939B10BD9A5FAF7D765A228E6ED2C1338"
     },
     {
       "column": 17,
@@ -742,8 +744,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c17_r07.webp",
-      "bytes": 11658,
-      "sha256": "3C902E2F60EE25A0AC9362690F63EAF14210F3339E4A63FEAAA25EC0DC3DEA13"
+      "bytes": 53306,
+      "sha256": "761EB78714AF47FFFC20D376CBAD800AC952EC3798E109F5B9C26176EDA1124A"
     },
     {
       "column": 18,
@@ -753,8 +755,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c18_r07.webp",
-      "bytes": 7808,
-      "sha256": "65B60276AD54FD8C1A51BD52F28B22617FE0DD376E48B3B8CE6CA10DFB8CDDE6"
+      "bytes": 121520,
+      "sha256": "6BC6CF888949BAB3750FD22446B02516FF3D279FB57C6766BC5015B29CC68EA8"
     },
     {
       "column": 19,
@@ -764,8 +766,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c19_r07.webp",
-      "bytes": 10274,
-      "sha256": "40292A9DE6E738292E9A8FF04B3EF327FE240268590F3A9DC008F5C5E123C182"
+      "bytes": 116700,
+      "sha256": "5DA6D5E78496828F94D77E6756DBC03D10D56523A63231C20E0AC28C6AB80CF6"
     },
     {
       "column": 20,
@@ -775,8 +777,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c20_r07.webp",
-      "bytes": 6314,
-      "sha256": "0EFE91CB890063B6A52A7CDB4F809D5786E43A4FF015CD7547B570ED89BFB3CE"
+      "bytes": 25450,
+      "sha256": "CA70E9C9C3C6139ADB006898A4ECC803A0929272CC8CFDED573604FA26B5734D"
     },
     {
       "column": 4,
@@ -786,8 +788,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c04_r08.webp",
-      "bytes": 16376,
-      "sha256": "BE343944074163A2006194AFA687DDD94878A4C7872B9C189696331F61C8350A"
+      "bytes": 94026,
+      "sha256": "4434BAA0EBAD9B099416125ECFEF7F6916D1DF4E99CAB51A0AFA70FD76506A2D"
     },
     {
       "column": 5,
@@ -797,8 +799,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c05_r08.webp",
-      "bytes": 15486,
-      "sha256": "4B3CEEA98B93193D0129BA8BBE7E6AC2C0AFA3C3F742E54D653146162B8E4A0C"
+      "bytes": 116014,
+      "sha256": "6E6EEB6E8FA49352FC3039740A0870338D78BB0FD979235510F44BD31AD8FAC7"
     },
     {
       "column": 6,
@@ -808,8 +810,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c06_r08.webp",
-      "bytes": 11576,
-      "sha256": "3F75D928C68DD632C0D2B3FA64260FEBB6C8DBD06EDF479713191570DD96009E"
+      "bytes": 127834,
+      "sha256": "B6200CCFA15B4BCEA624602AD59B7ADA70A86F505D3014DE701DC7880E5115E7"
     },
     {
       "column": 7,
@@ -819,8 +821,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c07_r08.webp",
-      "bytes": 11440,
-      "sha256": "37BFA3B046C0B72563457F1DE86A116ADB8B13FC7321B98FB458C2F27895F89D"
+      "bytes": 90840,
+      "sha256": "30FCB5BEEF7EEF4C0900411E09CC126A29CF979D7A584E796509BCE4B249B396"
     },
     {
       "column": 8,
@@ -830,8 +832,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c08_r08.webp",
-      "bytes": 10436,
-      "sha256": "B5E9A57B0236E3CD87316CB7CF676989B4A979D06692B75C73277E7A95F5C2CD"
+      "bytes": 76046,
+      "sha256": "B40B289532A22898FC220BF020B246A4A712F3089306DAF06A4450319C5CF3B1"
     },
     {
       "column": 9,
@@ -841,8 +843,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c09_r08.webp",
-      "bytes": 5146,
-      "sha256": "20CE27B3EF3ECECF79E5C311D151A60348F7AAEEF46892B87F782B4E7D66E903"
+      "bytes": 88434,
+      "sha256": "A1F1BD64D15013E8FAAD223389DD28EF156FA0F4C0C8C04C38F2094810A71451"
     },
     {
       "column": 10,
@@ -852,8 +854,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c10_r08.webp",
-      "bytes": 8088,
-      "sha256": "6F3A9CD1B079CD1099431ABD4054EFC6FE9288F4E71921809CAC03A355450545"
+      "bytes": 111902,
+      "sha256": "8BDC77619041D1BB3F01668CA0A6DD447A03C17AF83FF6056BA017959D46002E"
     },
     {
       "column": 11,
@@ -863,8 +865,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c11_r08.webp",
-      "bytes": 10584,
-      "sha256": "F8C1E151085F5AB9466F91164D03DA411E389DE1C647ADC3698D1B2EF8C9BB79"
+      "bytes": 109890,
+      "sha256": "F0F645498E06FA05DBCD107954B9749C904F208F7651168B36FCEE5C8D9EAFA6"
     },
     {
       "column": 12,
@@ -874,8 +876,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c12_r08.webp",
-      "bytes": 8710,
-      "sha256": "7AD973144AF6C69389C8723324A67EBE6CAB4DF9BC2F3C5853311D48F089367C"
+      "bytes": 92090,
+      "sha256": "DF1F5901E7DB1E67C3292F0446CB3A9D0A8BFA0B6B89FEE6B511871E06835A2A"
     },
     {
       "column": 13,
@@ -885,8 +887,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c13_r08.webp",
-      "bytes": 11920,
-      "sha256": "1AF0F1A201E2E5238450A155C9D925E1335FB4E84392C8F504B36C0EDD687B3F"
+      "bytes": 108654,
+      "sha256": "0BC912949D5FF84936E525C3632FDA82A5CD72861F1CEA4DA7D0ED9F08C36FBB"
     },
     {
       "column": 14,
@@ -896,8 +898,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c14_r08.webp",
-      "bytes": 4394,
-      "sha256": "DEA2AF4AB1EE10E8000846FC978368BDC5798B41775849599B89B1953CE1B551"
+      "bytes": 124870,
+      "sha256": "E26DB2CD996560FEAFFE63B4CCD2AF46CC8807EB3CBBC56F5F1D4F14FC2992EA"
     },
     {
       "column": 15,
@@ -907,8 +909,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c15_r08.webp",
-      "bytes": 5824,
-      "sha256": "F826DB0728E8CEBA1E411B4582128288106DEF3E129CB32ED12BB63756CF5C12"
+      "bytes": 126992,
+      "sha256": "C98512CD69EF40099FCA64B5DE36709D06075CF8219BF1919AE1711B49E4C2D8"
     },
     {
       "column": 16,
@@ -918,8 +920,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c16_r08.webp",
-      "bytes": 8830,
-      "sha256": "BF602AD9E662BA4224E333629E94A11956A1464D97C4FB16382C96F2286761D6"
+      "bytes": 63966,
+      "sha256": "A97ADBE5799B7D6F9CCD2B63888A3FDC15DB742E30B2A097921667E4E4750371"
     },
     {
       "column": 17,
@@ -929,8 +931,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c17_r08.webp",
-      "bytes": 7036,
-      "sha256": "B4239F7392A0E9ABC5CB658117000D3D9FB65F61972A0FB92A07887D4FB63484"
+      "bytes": 26682,
+      "sha256": "0D6BCF2204B8B8000B4233229451A4A46AA437DE477CCD3F281A50C82A438F92"
     },
     {
       "column": 18,
@@ -940,8 +942,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c18_r08.webp",
-      "bytes": 10602,
-      "sha256": "702250FC3159D85708768461DA74BCA7406950AF93FC89051BE6A88CAB70DA15"
+      "bytes": 124110,
+      "sha256": "BA9B0BBFF03ED41D5833B4ADDF0653848FE6870AA0F9632FBFC8484DED1BE7DC"
     },
     {
       "column": 19,
@@ -951,8 +953,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c19_r08.webp",
-      "bytes": 5700,
-      "sha256": "82E979365EF8B606A70C17D76AC357FEC130981849DB33ACE00F9FF984D93A15"
+      "bytes": 136868,
+      "sha256": "2C15B543B60C0015C52414D80EA3BDC7D7DD2C9CE61B07E32B30857057FA822B"
     },
     {
       "column": 20,
@@ -962,8 +964,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c20_r08.webp",
-      "bytes": 8832,
-      "sha256": "2A3A5C252F0485D3E440A45F8735546FFB6BEFF199955FD06B8A1047EE8514A5"
+      "bytes": 79256,
+      "sha256": "4734E656F690A880FF31408108B70666D73AF348DD1D8A4E36B3F831E052E85B"
     },
     {
       "column": 3,
@@ -973,8 +975,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c03_r09.webp",
-      "bytes": 9114,
-      "sha256": "0FE3B3E6A33EB981BB25A971E3B4EC9C4657D2C8D39550CBCBCD8C98414E620E"
+      "bytes": 44584,
+      "sha256": "52AF7405C420DB572A7C5AE03F4A80F7CCC75B4D5A42E4232D68DCA628AEB07B"
     },
     {
       "column": 4,
@@ -984,8 +986,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c04_r09.webp",
-      "bytes": 14940,
-      "sha256": "542044EFA1BA9573814586FF498D38C58F6AA806CE3A74F2A41B962D814DA42B"
+      "bytes": 128764,
+      "sha256": "3DED418136D770D3289FBD6F27C8D9F762B21B0E1CDDFD01C22C3AA705EB8AD8"
     },
     {
       "column": 5,
@@ -995,8 +997,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c05_r09.webp",
-      "bytes": 17610,
-      "sha256": "9AD0BE909A6E4869F604E7F6F13AF63A49C2894A63A3F4A940A73037D7A8D5EB"
+      "bytes": 104950,
+      "sha256": "FB9890F07C6262EEDBA9AF4CF2B14D6D0ED61E90EC74E239F31AD94E888B2A15"
     },
     {
       "column": 6,
@@ -1006,8 +1008,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c06_r09.webp",
-      "bytes": 13802,
-      "sha256": "E741F98BAA2BC1DB454DD75987C8963A75B3AF424EF2435554A47E1E417A44A0"
+      "bytes": 121282,
+      "sha256": "153E1607A6E3A8256A5EDEDAFB4B0501009E17916C096312BD9F8921EDA61494"
     },
     {
       "column": 7,
@@ -1017,8 +1019,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c07_r09.webp",
-      "bytes": 12098,
-      "sha256": "5D4ED3B47CC6F50467D84B3C4AC22FBB51012E773A0A2DBB785D8148FE7BCE9D"
+      "bytes": 126210,
+      "sha256": "7AD91803C298DC0E72BF2892DCC71B0E929607325C82F56E0E0BF5EB0BAC5C13"
     },
     {
       "column": 8,
@@ -1028,8 +1030,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c08_r09.webp",
-      "bytes": 12954,
-      "sha256": "D64FF7FD9E7F2D9ACC02D3CD6EAE7EF5D13FCC5FF004E932E154035FEC01356A"
+      "bytes": 73006,
+      "sha256": "5DE88959331E7AFD39EC49F5EFC291F66E7EBE6F45E7D296540524B72CC30D15"
     },
     {
       "column": 9,
@@ -1039,8 +1041,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c09_r09.webp",
-      "bytes": 13564,
-      "sha256": "B1F0616EE1700458D59391D1C6F66600A625EE7D81ACE6593DF1BFF215F0A3E9"
+      "bytes": 81018,
+      "sha256": "8F90A9870BA7CA1B60C2BBF5ED8CD5AC65148BF5F38862635FF4AE7E16D12DAB"
     },
     {
       "column": 10,
@@ -1050,8 +1052,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c10_r09.webp",
-      "bytes": 8500,
-      "sha256": "347E3230334E21F9C669C8A9855B0BD3A52A2AF36E2F3E4B15D48BC47EDB11C8"
+      "bytes": 96910,
+      "sha256": "AD9FEBB1C631D35BD3D6AD12C3BE967ED54A0F0F10250132C6C5549AEAEE40E6"
     },
     {
       "column": 11,
@@ -1061,8 +1063,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c11_r09.webp",
-      "bytes": 6648,
-      "sha256": "BB3CF2CCB5373822B4EA11F23DB012E6FE58961376C43E136C2ABD21C625D1A0"
+      "bytes": 102254,
+      "sha256": "9A08D75CF10523A593C56A09E6F310B03E23C8FD34DA74A11F5C54045A968466"
     },
     {
       "column": 12,
@@ -1072,8 +1074,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c12_r09.webp",
-      "bytes": 4808,
-      "sha256": "86744F2F6024963555098D80845DCE81291008D411C07E0ADC6534A0A69CCFC0"
+      "bytes": 115106,
+      "sha256": "C65F9FACBACFDFFBC6970DDDDE01C23CF8DECB3B448C2F6F25201E8C8FF554A6"
     },
     {
       "column": 13,
@@ -1083,8 +1085,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c13_r09.webp",
-      "bytes": 8672,
-      "sha256": "059C88227C98D13929A59B8EB7858C6C0EACCA6F936F6C53EAC085875ED7C4FA"
+      "bytes": 124728,
+      "sha256": "8224B2F29E5B0B7A9AD77965DE2AE9B8008762F359999262068C9AC4B7903CC5"
     },
     {
       "column": 14,
@@ -1094,8 +1096,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c14_r09.webp",
-      "bytes": 5200,
-      "sha256": "37AF9D977E126FE67FA46CA82E7D2B3FE5E11253FE5CF7E9DE310FF087966925"
+      "bytes": 114880,
+      "sha256": "C505BC353012873525AF869CCA5F19F1D3316F5C9C7BCAD4D8AF54C272A22EA3"
     },
     {
       "column": 15,
@@ -1105,8 +1107,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c15_r09.webp",
-      "bytes": 5848,
-      "sha256": "81106D8A9F89172D33A065A510B60F2DC7334BB42380D5DE0D6772EA0E651DFE"
+      "bytes": 100324,
+      "sha256": "31402642E4B026BF4018491238C19B9936CDB28C8DA9BF6010CE5BCC95578CCB"
     },
     {
       "column": 16,
@@ -1116,8 +1118,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c16_r09.webp",
-      "bytes": 6262,
-      "sha256": "8411DBF7623EF06A58E6D6E564DCEF8478524363E1414E88BF46436BA6221DB6"
+      "bytes": 93766,
+      "sha256": "DD69245D82927233DFA532025D54C1D9A75FB041EF4B47A1E333A35A0D43A166"
     },
     {
       "column": 17,
@@ -1127,8 +1129,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c17_r09.webp",
-      "bytes": 5942,
-      "sha256": "B1BC2FA31B4E92A07F8DBD03710DDDB1D5D558AD61AD669DD40CB83E69942B5A"
+      "bytes": 33844,
+      "sha256": "9536E0ABBB2B2330C9C48B89F397FDA725A0E07BE04DA2EB8C7D9075540AD360"
     },
     {
       "column": 18,
@@ -1138,8 +1140,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c18_r09.webp",
-      "bytes": 5600,
-      "sha256": "F5B4A6D741577855420AB3D51EA7CEE0755FE2C703C201E2FA75E6C13BA8594E"
+      "bytes": 34422,
+      "sha256": "7280D5279638F135AC190887F69DEBEE5EB6383060DE4E5D6C5C94771C62E290"
     },
     {
       "column": 19,
@@ -1149,8 +1151,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c19_r09.webp",
-      "bytes": 7040,
-      "sha256": "EC63D91DFAD8A9F13DF6CB97DE8C8C3B785141BACE7122F16617F0CD32F293EF"
+      "bytes": 55430,
+      "sha256": "8A4179871584AA4118C295242EA83ED705C4FF60802E2B7D819E61778B5BAE33"
     },
     {
       "column": 20,
@@ -1160,8 +1162,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c20_r09.webp",
-      "bytes": 5318,
-      "sha256": "67FF5F211266A4FFC501353D96C0ACCDD081E5762C446BF558B0207629FE6132"
+      "bytes": 23216,
+      "sha256": "0712837856742903F119334EC28602F5CA2834968A0A3C5771B9D045AEFF36E2"
     },
     {
       "column": 21,
@@ -1171,8 +1173,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c21_r09.webp",
-      "bytes": 5702,
-      "sha256": "AFE49E84B7C08B2A767D5EA5288C2D71F92571F62F8DF9A2755CF41EE34F18E7"
+      "bytes": 42028,
+      "sha256": "34A4069D6D005283132D57A0EB3748B7369C1F82ADD23DF44978D86BEE4AA1E1"
     },
     {
       "column": 22,
@@ -1182,8 +1184,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c22_r09.webp",
-      "bytes": 2492,
-      "sha256": "11079B76DB4C4C3AB8BF449F849E7CD08BD823CA0BB0FA535D7CEE18354837D4"
+      "bytes": 6102,
+      "sha256": "B11FDD47941AAF7A6F8256841E6D0CB353C8FB4CF5B0629F6CF5E609E595D092"
     },
     {
       "column": 4,
@@ -1193,8 +1195,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c04_r10.webp",
-      "bytes": 14876,
-      "sha256": "D7B73915E5F0BAD7C7131993D1B45E95C9848687F69D1174A7E83DC3B385D9F2"
+      "bytes": 120446,
+      "sha256": "C00032E5129EF3D66FBF23FF8084807335A2C4BB2B6BF413AB4A5F0165F29278"
     },
     {
       "column": 5,
@@ -1204,8 +1206,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c05_r10.webp",
-      "bytes": 20318,
-      "sha256": "4286229A85132A924404D276FD39F608F3C8CD58135C486E81677C69FF7BBB74"
+      "bytes": 108812,
+      "sha256": "A0F397E88AF50021DE282064920AB9CE4C0DA3BC3AD5EF6F02FE25E38B4F602C"
     },
     {
       "column": 6,
@@ -1215,8 +1217,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c06_r10.webp",
-      "bytes": 17836,
-      "sha256": "66D8F808669ECE06330EA98BA3D499AD302F4A0FDA9CC8800FF3C0F24B8DA1FD"
+      "bytes": 114662,
+      "sha256": "B38DB1A13172BDFA81D75AFC4D663E1D7D6C5ACB01372F89447E5DB32638BB67"
     },
     {
       "column": 7,
@@ -1226,8 +1228,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c07_r10.webp",
-      "bytes": 16872,
-      "sha256": "2A252996F88455A2CBA5DFB5074DBFF875D86939964A34A889E5020D9EAD523A"
+      "bytes": 122062,
+      "sha256": "E185751BE1C99E5BFDE7605469BEECC81D532A0261D1591FF0503855716A847E"
     },
     {
       "column": 8,
@@ -1237,8 +1239,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c08_r10.webp",
-      "bytes": 14232,
-      "sha256": "28DFC497C0BEA9A7B3BB787B80D1FFDFC5C604890FC720B25D0FE54818425AF4"
+      "bytes": 62686,
+      "sha256": "95100AB1329EE871AFBF5951B20DDF783478F89DE03F7E3E190926DCC2D6BA0F"
     },
     {
       "column": 9,
@@ -1248,8 +1250,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c09_r10.webp",
-      "bytes": 13968,
-      "sha256": "AA17FC97D15B916E576E98B1EBBE11A0F0E2466ED9F4119BECC0843C34F18146"
+      "bytes": 73888,
+      "sha256": "D9E3B002EF625E4B22BFE07E00FBE8F669FF6E2871CF4B14E46D883032B84A16"
     },
     {
       "column": 10,
@@ -1259,8 +1261,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c10_r10.webp",
-      "bytes": 11694,
-      "sha256": "675A612081438E92F2CA0C3973BFDD3C15F92998CB6B18EBD943FB17E0163468"
+      "bytes": 87078,
+      "sha256": "B0E4B7A79BBFDA007596BD32863FC1DF0B33C5028FD44E44BC2E7335E22C9A8E"
     },
     {
       "column": 11,
@@ -1270,8 +1272,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c11_r10.webp",
-      "bytes": 10576,
-      "sha256": "EBB2A17D768D0D3E43CEBB35DC791C199EA1AF059FC8B7A28F0F8718D0834ACB"
+      "bytes": 100072,
+      "sha256": "F3B33FDB5EF1ABF5CE2362DBF6A7AA9AD4EA983F123F341CA4EFB9A28028AC3F"
     },
     {
       "column": 12,
@@ -1281,8 +1283,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c12_r10.webp",
-      "bytes": 4840,
-      "sha256": "0423A942A0F2171A4A416EB0A3FEC40F8D467079759C30C497D8A4A23F682C3C"
+      "bytes": 95388,
+      "sha256": "C6C08BC7D935D53CD0E97293BC917D63FE995465FAE998539BD96B2896DC3C24"
     },
     {
       "column": 13,
@@ -1292,8 +1294,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c13_r10.webp",
-      "bytes": 10020,
-      "sha256": "C5A93239C8ADC7D3637AE09DE6D54E3C0A9A2ACBA907F73CF3046826E62D3CCC"
+      "bytes": 100642,
+      "sha256": "1C3DE0EB159AEF03F4905108C9CDBDF3B33AFA9700254FAB8A7B2FF052DFDFDD"
     },
     {
       "column": 14,
@@ -1303,8 +1305,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c14_r10.webp",
-      "bytes": 10136,
-      "sha256": "FE80D9639BCA8144BC7F9EA654B4F375A6F26E2FE066DB16E244E1057B1E4537"
+      "bytes": 102700,
+      "sha256": "55A1AE450BD1F532F1C73197EE95273073E586A9457C5794DC3601EE7C404997"
     },
     {
       "column": 15,
@@ -1314,8 +1316,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c15_r10.webp",
-      "bytes": 4912,
-      "sha256": "BCF5FE646D3B79C5E23E88D9BC4EE9AF614AF2523F301E871882E372552CE4BF"
+      "bytes": 29522,
+      "sha256": "6535605FAB81102DEC0255626481B2B26C07D2A16732CDB26F1F0D6C4BB7D78F"
     },
     {
       "column": 16,
@@ -1325,8 +1327,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c16_r10.webp",
-      "bytes": 3928,
-      "sha256": "D0E8342280FDABC9AC963EFDF539DD7D66F2471926646ACB2E6A2A7058C0A986"
+      "bytes": 23832,
+      "sha256": "C736C23C596B873F8776941B99D837B3D4104EDD71068068BAAFDC5D4030DF64"
     },
     {
       "column": 17,
@@ -1336,8 +1338,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c17_r10.webp",
-      "bytes": 3384,
-      "sha256": "B688707140C1FA1940537DEF3D6F8B16EE40FA68C40AAD5B81F7349B2CB74817"
+      "bytes": 21604,
+      "sha256": "E2FFDC3310B698B77A0EB260C451D1745BFF92CF25BE02773D333F4C51ECE7A2"
     },
     {
       "column": 18,
@@ -1347,8 +1349,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c18_r10.webp",
-      "bytes": 5824,
-      "sha256": "D7605FAC28A3EEE7D8EAFF793FF5332E4F706F788C28D352E56C7412348A3582"
+      "bytes": 99764,
+      "sha256": "205231B1C5211706BC3169E775595BBCE6B45B5DD003BD33A830946C2E077517"
     },
     {
       "column": 19,
@@ -1358,8 +1360,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c19_r10.webp",
-      "bytes": 7670,
-      "sha256": "1A40E4295273BF0AEA62AA9A8AA6B64A94E499163A88F5A3F7EBA93B48EF901D"
+      "bytes": 127880,
+      "sha256": "DC8A21F5D3FCF104FBC19F3BBC255C3157A720BAC4305F9078D734532513C253"
     },
     {
       "column": 20,
@@ -1369,8 +1371,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c20_r10.webp",
-      "bytes": 6646,
-      "sha256": "DBFA2043D1F81E7C25EE76CA52CA8DBDA4F1B252EDF8B1E9E006B500FCEA085A"
+      "bytes": 67638,
+      "sha256": "28900BA56F1279E9B9413D3184EC845248CD2A1DB13CDB0BCB97A4F0B73DA689"
     },
     {
       "column": 21,
@@ -1380,8 +1382,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c21_r10.webp",
-      "bytes": 8072,
-      "sha256": "F8D27AEFDF29D8DEC8F2D90E51583D4609DA4DF3CBF8947B5152DCD640B21BA1"
+      "bytes": 88920,
+      "sha256": "E351BF45D46632CE7BE1CD65A2516503374C614150D9694D8B8B14DCD0D4FE29"
     },
     {
       "column": 22,
@@ -1391,8 +1393,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c22_r10.webp",
-      "bytes": 9334,
-      "sha256": "051718E321A992F56F78BEDFF3BC6D5BC86B5659EDA85369835F980F074D3934"
+      "bytes": 123924,
+      "sha256": "C6A72E428C38D4B820BFCC54195D4A8406AF53B299D4C871B2996D2041CEF8DA"
     },
     {
       "column": 23,
@@ -1402,8 +1404,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c23_r10.webp",
-      "bytes": 10228,
-      "sha256": "27AAE45014E8C2465DEEFBD04CD9EBC26686A3B6A13FCEDC7BB316D1D54F2667"
+      "bytes": 43564,
+      "sha256": "4F091707D9B2C25916202010E1A313D5F255107DDD0AC9727E7E34946530BF2F"
     },
     {
       "column": 24,
@@ -1413,8 +1415,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c24_r10.webp",
-      "bytes": 8962,
-      "sha256": "8261C95FB0AB1FF817F8D1D435C833EDBD2078C45433599EEE4C5338D1549702"
+      "bytes": 29144,
+      "sha256": "DE1ECAFD4C233C69478F456C8219BC505A8E84B63358A0A39F5767AD9A8481F6"
     },
     {
       "column": 25,
@@ -1424,8 +1426,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c25_r10.webp",
-      "bytes": 4358,
-      "sha256": "4499F78CC2103672A50FB8FF16D43A14F8946A23194524C3A3CA617D31645B1E"
+      "bytes": 9206,
+      "sha256": "585C5BA8A988CAD0CE856936A2E358678D65A99E90CD5A74B17859639BCBE71E"
     },
     {
       "column": 4,
@@ -1435,8 +1437,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c04_r11.webp",
-      "bytes": 17404,
-      "sha256": "ECAC20DBA844F50BB1962E32E6D46D6ECF4F42B3259878EF913F0D8A0712A1C6"
+      "bytes": 64990,
+      "sha256": "7A6F1EF6A7738F4651DE33C485E4DB16759F06C3DE43F1B4664B77DA75D50C45"
     },
     {
       "column": 5,
@@ -1446,8 +1448,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c05_r11.webp",
-      "bytes": 20268,
-      "sha256": "59B525E8A1C844D33FADEA608E7AD4B477F14001652C899FBF91E1727FAFB461"
+      "bytes": 118810,
+      "sha256": "FE7B3E0531B8D61D30AE78D87E471E84B49AF067F15852E4ED3E6A88BF441F6A"
     },
     {
       "column": 6,
@@ -1457,8 +1459,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c06_r11.webp",
-      "bytes": 24642,
-      "sha256": "C2766587B7AACD7A7FA553681D88954CB700500B12CD10E1CF2914FE89689E57"
+      "bytes": 104630,
+      "sha256": "7E07AB2E208A095B7529A9EC89B72CFE3DA46B3AE3279A91916D4FDC5FF7E8B8"
     },
     {
       "column": 7,
@@ -1468,8 +1470,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c07_r11.webp",
-      "bytes": 23218,
-      "sha256": "FC8E99F364907013BD0C67EABD8E076782F784E84EC964E1102003DED14BAF17"
+      "bytes": 70270,
+      "sha256": "2500DC1151AE44F15AC673CD6B6F573AB6146A83A12826F90702C5D79AF169DF"
     },
     {
       "column": 8,
@@ -1479,8 +1481,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c08_r11.webp",
-      "bytes": 18704,
-      "sha256": "EC10C54FF4FFAA729859394ECB1EAB9E823FE76943AA2D3709C92A50483733ED"
+      "bytes": 52618,
+      "sha256": "D8700AD6C82E8DB6E4883C43A8AC6ECC21D319273077D2513E6134AA3427935E"
     },
     {
       "column": 9,
@@ -1490,8 +1492,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c09_r11.webp",
-      "bytes": 16262,
-      "sha256": "5C8EC7E590CA633382325C9BDF4605E0CB4FA2238F96AE278A8017023CEC8215"
+      "bytes": 57710,
+      "sha256": "FB790A8FCCFE6D8E1BDFB3A9AEE0113C029996D1E222FD6C69DA2231600E1A27"
     },
     {
       "column": 10,
@@ -1501,8 +1503,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c10_r11.webp",
-      "bytes": 15918,
-      "sha256": "574F66900B4012EC73B4F66938ABCB061520D4A367145ED66C87254AA4491109"
+      "bytes": 68492,
+      "sha256": "F0486CA4A3AF41DC63CFD72D85E68E50B8A3C3E9FC58F5DF9EB0DDE4CE0EF1E1"
     },
     {
       "column": 11,
@@ -1512,8 +1514,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c11_r11.webp",
-      "bytes": 11680,
-      "sha256": "00DF534567778B920848D91C61C8E7AADFB55749A0BF390F52425BF831E6471B"
+      "bytes": 81812,
+      "sha256": "D80A7ABAC3C2222AB6C3F1A794D1AB0D06220ADF74BF2C950E00D638FB0B0150"
     },
     {
       "column": 12,
@@ -1523,8 +1525,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c12_r11.webp",
-      "bytes": 11862,
-      "sha256": "1A6DBA9C479E0404D92C4F332F2BAD18FD3E4FAE0CFF9803ACE5695620742E5B"
+      "bytes": 92914,
+      "sha256": "CEDE91398A220A02084CF3A4DE3A27841F3DEF5DA8449B2C80290E96EDD5E435"
     },
     {
       "column": 13,
@@ -1534,8 +1536,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c13_r11.webp",
-      "bytes": 8642,
-      "sha256": "2084F04DB3CCEE46A4B94739CFBA09C2E54E369D2334DF4A510092F8DA69B0D7"
+      "bytes": 84260,
+      "sha256": "93F1DBC93918DBABAF76B0C16BAB67C6E54FAD6FAA1A878E0437B2B1F4745581"
     },
     {
       "column": 14,
@@ -1545,8 +1547,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c14_r11.webp",
-      "bytes": 8976,
-      "sha256": "0C82DD9B1639BEF255073DD9E55FF46A6F41471AC53BFA63F091483D218E19C6"
+      "bytes": 71054,
+      "sha256": "37BBE47367B893005C5B4E627E7C117308E69742639385F78926E6433E3816D0"
     },
     {
       "column": 18,
@@ -1556,8 +1558,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c18_r11.webp",
-      "bytes": 6204,
-      "sha256": "FD48336997DAD92DFC668DF8132F7BE3B14373D6B65FB8A935A60961E4CA4653"
+      "bytes": 51136,
+      "sha256": "1E670C3BE18C69973476C4932651E933934CC64E72F1BEDB912794061C2C4CD8"
     },
     {
       "column": 19,
@@ -1567,8 +1569,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c19_r11.webp",
-      "bytes": 9882,
-      "sha256": "0710480DA8CF548979C7073388B35E01DC40EF0F3066AD58F116C915DDB68983"
+      "bytes": 109598,
+      "sha256": "423A668540861C5C69A2FC950E7A373B8CF4071248A8A88EFBE38D0B5BBFDAD5"
     },
     {
       "column": 20,
@@ -1578,8 +1580,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c20_r11.webp",
-      "bytes": 6008,
-      "sha256": "655BC43DEEB9B35D94CC4FDF819AB0DA902AD455E25D946D24199F68A88D08F8"
+      "bytes": 94388,
+      "sha256": "1F35B31A252441054F26EE4B19B256C92CB8A455C5E723F0A3DDC2A4AE6A25D7"
     },
     {
       "column": 21,
@@ -1589,8 +1591,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c21_r11.webp",
-      "bytes": 12044,
-      "sha256": "40971D37FF08A864EE188985C30824EB6D3FCA52476A87A264135A403675636D"
+      "bytes": 88872,
+      "sha256": "1A9191E386189AA38C44A77804C90FC2DEE149F59B5EC78F2267C7B1EC264B57"
     },
     {
       "column": 22,
@@ -1600,8 +1602,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c22_r11.webp",
-      "bytes": 13690,
-      "sha256": "232ADD9E5C1F74B27874A4401CAF26CD101C71B8D38415B356F64602D777DD3E"
+      "bytes": 86996,
+      "sha256": "0EAAA4489AFF4466ABAE6033EF4FBE42003179C7870B2F02127BC7255784B5DF"
     },
     {
       "column": 23,
@@ -1611,8 +1613,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c23_r11.webp",
-      "bytes": 14238,
-      "sha256": "4F79EB6A0CF5AFAEA6F2E408EA1A486EE328320837613468ED873A2384BE4D06"
+      "bytes": 90126,
+      "sha256": "DCE6B0AC1DE4366FF895095FB570D6F0C19731C1F2E9B5E8706E17A6F7BEFC9A"
     },
     {
       "column": 24,
@@ -1622,8 +1624,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c24_r11.webp",
-      "bytes": 17190,
-      "sha256": "D32278973864CBD077EE7C17298F4545E41E681C007D9F1AECE4147DEE3C64F3"
+      "bytes": 70624,
+      "sha256": "73F8FA4E0DA44D93E881F50BB1FC2CC98047246423550DB45B6B6CF9EA957B65"
     },
     {
       "column": 25,
@@ -1633,8 +1635,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c25_r11.webp",
-      "bytes": 14532,
-      "sha256": "4964EC1E8B1DA8CAE02086929FAFBA13F9ACF477FEAD430CCD9A574363A45180"
+      "bytes": 55142,
+      "sha256": "7A694959622546039F2333B31264161FD0369304BDD52B6FE00A2815F3B9C1C4"
     },
     {
       "column": 26,
@@ -1644,8 +1646,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c26_r11.webp",
-      "bytes": 4840,
-      "sha256": "C06C4977D8AAF5C3B61266F75C5D63190257FC0F992FC8116365E6D48D3300F7"
+      "bytes": 10918,
+      "sha256": "FA074E79297FF0FDCF6F420288384A9B737713B24120ACF308EDBE12A175244B"
     },
     {
       "column": 27,
@@ -1655,8 +1657,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c27_r11.webp",
-      "bytes": 3550,
-      "sha256": "6F4778091E07AAE91DC3FD043127DBA09778B9A57B49A209ABD8E93B63EB19F2"
+      "bytes": 6406,
+      "sha256": "52A262FAFCE512B6F4E26AB8B88293841838A80757AB2AFB3853C3597FF0124C"
     },
     {
       "column": 5,
@@ -1666,8 +1668,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c05_r12.webp",
-      "bytes": 26382,
-      "sha256": "DAFF795B83096A14A32162A25221A1F6D2061DAF34C6322CCBE18156CB4A7755"
+      "bytes": 142296,
+      "sha256": "7962CC5419B8DA4327F57C457B7D6A4701B6DEBCDC9C1501E3657057E8678310"
     },
     {
       "column": 6,
@@ -1677,8 +1679,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c06_r12.webp",
-      "bytes": 26908,
-      "sha256": "53702C6C731BF4D7F637E6DE5AF983FFF4F232B83648AE90BDCBB03E6CDEDA93"
+      "bytes": 124904,
+      "sha256": "50A62C91386904660D6297B38AB3374EFE42FEA4BBA8A53DDF2461AF34B92A32"
     },
     {
       "column": 7,
@@ -1688,8 +1690,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c07_r12.webp",
-      "bytes": 20984,
-      "sha256": "431276CE55541EEE5077CB0026444209E47BD5F01F8F6CAC2653A3C5D46D69BE"
+      "bytes": 85152,
+      "sha256": "129BB06006DDBFC4B920969634677F2037472775DB1508D3E304BD8C54BC7BB9"
     },
     {
       "column": 8,
@@ -1699,8 +1701,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c08_r12.webp",
-      "bytes": 16854,
-      "sha256": "10F42FA004B8817616C1BB8BB680DA3F5F7CF80CF43D064E9F765D6D85559254"
+      "bytes": 51274,
+      "sha256": "42201A802E827C8226D16A696549598D1074D437AA91F7552A1DA6395B31DC1D"
     },
     {
       "column": 9,
@@ -1710,8 +1712,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c09_r12.webp",
-      "bytes": 22002,
-      "sha256": "760640405DDBE50B3BF55507C505652BBF49BD1D07B5D00A4D1B6F6F5DE7CCD1"
+      "bytes": 57818,
+      "sha256": "3D02BE294FAE671C847F4C19DE97E281CCCDC7D45BAF06F6CE907FE14E19C59B"
     },
     {
       "column": 10,
@@ -1721,8 +1723,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c10_r12.webp",
-      "bytes": 19222,
-      "sha256": "C4E98EF14A973810590F2FC1223C7665DCE17DEF3F1E6C70A61C9CE0CCC22425"
+      "bytes": 59368,
+      "sha256": "D0A6F61C3348C248F187B7C16A77AF94A1E9F76630114CB82176BE58C574D20C"
     },
     {
       "column": 11,
@@ -1732,8 +1734,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c11_r12.webp",
-      "bytes": 14890,
-      "sha256": "5293DDB40F0A69F3E4156A613DC1A4359419D1CEC8680AA1A03209C8204991D4"
+      "bytes": 72866,
+      "sha256": "6A9220EF0C3B32CD1A97F7D17933B0AD21E41648C036171DAF805D769E2B93C5"
     },
     {
       "column": 12,
@@ -1743,8 +1745,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c12_r12.webp",
-      "bytes": 14212,
-      "sha256": "57DED6FF436E108A9A9E081E41144C05AE8523D766DAD2F44BB30FE934B24914"
+      "bytes": 74670,
+      "sha256": "08CB48BA847410CF3FBDB06D5E4C799A666BBE4EDDA7AF2CCE611075A556C9AB"
     },
     {
       "column": 13,
@@ -1754,8 +1756,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c13_r12.webp",
-      "bytes": 13998,
-      "sha256": "D465D01B1C6F943F38D869A15A44AB37A7C1C2BE2FA3A8C16AF3E5E60F2DFF2F"
+      "bytes": 83306,
+      "sha256": "53174FE12FEA0AA5A0C6ED677CA5CADD0BD78B9A25D50B34A87CBE72305E332D"
     },
     {
       "column": 14,
@@ -1765,8 +1767,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c14_r12.webp",
-      "bytes": 6320,
-      "sha256": "76293F8D9278FCFE922EA9523DD6BB6A7D65AC4DBE38AC6C0F26670534AB5FE0"
+      "bytes": 63614,
+      "sha256": "73ECB0B8BC03FE006CECE3FE6273165D1B14060711EF1FB809DD338595E927F0"
     },
     {
       "column": 15,
@@ -1776,8 +1778,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c15_r12.webp",
-      "bytes": 2230,
-      "sha256": "626572FFB0CFFA2FA931032F070CA9000159D3C4BD1B74ABD3B7DF8ECF518A7B"
+      "bytes": 5014,
+      "sha256": "C5788ADC879F8AB3165230C35AED2B69B13D813F9F14487A25ED8D522A978CCB"
     },
     {
       "column": 18,
@@ -1787,8 +1789,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c18_r12.webp",
-      "bytes": 5594,
-      "sha256": "3487B0F9E4A54250F8925F4E111C024F231213C136813E4310AF793B78BC2376"
+      "bytes": 21224,
+      "sha256": "88D8A5A3F682897265B6A64AA7C23D8B80F41386FECE010552DFF98264783A7D"
     },
     {
       "column": 19,
@@ -1798,8 +1800,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c19_r12.webp",
-      "bytes": 9460,
-      "sha256": "9370E71E84B506C026A21D73F6A2811BDCD403D693391AE03D54067FB3F18696"
+      "bytes": 68742,
+      "sha256": "ADA9E966EDA93C2EF551BD316D716354C443A9B15DCE824DDE9CE418031F4A52"
     },
     {
       "column": 20,
@@ -1809,8 +1811,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c20_r12.webp",
-      "bytes": 14930,
-      "sha256": "1878F4A8B9D08ED3952E813D989A2B75487D30C17F508DF06C1DFF5BB74C9454"
+      "bytes": 89854,
+      "sha256": "F96884214024F4E93B873DC246A23A0A7F621B72F0F161EF24E5649719A3A257"
     },
     {
       "column": 21,
@@ -1820,8 +1822,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c21_r12.webp",
-      "bytes": 14950,
-      "sha256": "C1245953AB8589E703A2769AB27E9C0D237E923DDFAE7FC8B663E8541A942B14"
+      "bytes": 93782,
+      "sha256": "53A83356BA4AB3CADA241B89D8A70F53F92E33FB0CD9E01446EDCC09775B05F8"
     },
     {
       "column": 22,
@@ -1831,8 +1833,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c22_r12.webp",
-      "bytes": 18082,
-      "sha256": "E61F732E3B4239C1A3738CE3757B4415CE8699A78EC50C1358CCEE49A4E72910"
+      "bytes": 82428,
+      "sha256": "CA0B003BF6F8699290D2C1F48E279A5C532923DA7B43DBB849306DB33B138CE2"
     },
     {
       "column": 23,
@@ -1842,8 +1844,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c23_r12.webp",
-      "bytes": 18634,
-      "sha256": "B070333D3FF9A08DDC2B87EC2FD7476405D1AB7F7609F74DAAB173E17DDDCC0E"
+      "bytes": 77230,
+      "sha256": "EA71F9C95C100EB67A52825D2EE40DE4207786BB87EAF8957DBC97D35D66BA38"
     },
     {
       "column": 24,
@@ -1853,8 +1855,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c24_r12.webp",
-      "bytes": 18298,
-      "sha256": "EDF8408014EDFFCBFE34D6D93928622F2B65649DF9DF7E97D8CFA45F8FFBB443"
+      "bytes": 72578,
+      "sha256": "2BDED25C360A91A63D9F7F8448861265487FE93557D09385AA9F38EE1A0CCBE2"
     },
     {
       "column": 25,
@@ -1864,8 +1866,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c25_r12.webp",
-      "bytes": 8182,
-      "sha256": "652A4ED18A9D9CFDEF104746440383381B4C263EFE2ADFF1FDE97DED7BF51BB0"
+      "bytes": 26594,
+      "sha256": "25C23205DF13250F4CB49633CFDCCEF8FC450476C2BC64F1C55E19422E64E3C5"
     },
     {
       "column": 26,
@@ -1875,8 +1877,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c26_r12.webp",
-      "bytes": 18560,
-      "sha256": "4F8CBA4A57FBE1D8CC9E00E36FCBCB292A416846A5692F87076C2FAFD24F8C6B"
+      "bytes": 65884,
+      "sha256": "4D726244F16583F29F7CBEF3099FE65AC750BD5D06DF32DB6CDE5A4211C23D0A"
     },
     {
       "column": 27,
@@ -1886,8 +1888,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c27_r12.webp",
-      "bytes": 16004,
-      "sha256": "58024C0B1BB5F799EBB5B2A3F806FAA9A358847A9C94DB731DC2AE5077C9C7BD"
+      "bytes": 46852,
+      "sha256": "B1A315E4385D863B35444963637FA68AD964F51CB12F4463A29CF51C938D46BD"
     },
     {
       "column": 28,
@@ -1897,8 +1899,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c28_r12.webp",
-      "bytes": 2238,
-      "sha256": "5DC759E7ACBC175AFAF88EA7751D31F612A58A758692571037E5F60E24EF2475"
+      "bytes": 2382,
+      "sha256": "7771ADC373858CE3CDEAF107180F333AF6D63686DBAC085DCC17F8CD038DEFCA"
     },
     {
       "column": 4,
@@ -1908,8 +1910,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c04_r13.webp",
-      "bytes": 5890,
-      "sha256": "C8EA83019DB9CB6BD668C89163D0CB2EA909F49F3887DB4374BC0285F71AEB04"
+      "bytes": 24116,
+      "sha256": "0E6E8E1C2EED758CADE9EA755D9172438F4B2D6E65F43F966A62C5CE97014F04"
     },
     {
       "column": 5,
@@ -1919,8 +1921,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c05_r13.webp",
-      "bytes": 32128,
-      "sha256": "C5D6A1A6B8B2146562D38C66C73FD5B514C3B1F98A7F5EDBAF48100B6910A651"
+      "bytes": 115346,
+      "sha256": "ACB688A86BDE116E98D89B7A23BC09DEED19CF1E39DDD69CC3B5148E0677BF02"
     },
     {
       "column": 6,
@@ -1930,8 +1932,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c06_r13.webp",
-      "bytes": 28832,
-      "sha256": "7264968130107EA66764A9DD1423BE61EF8ED05DC3BCF6F7D51190AA4F424E8A"
+      "bytes": 92906,
+      "sha256": "CA14DE04E0ABCD980B741D9D78A0B91F33FC048EA7B07CA71719AB08F5F07531"
     },
     {
       "column": 7,
@@ -1941,8 +1943,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c07_r13.webp",
-      "bytes": 24180,
-      "sha256": "DF1F0D79FED0C6C2ED1371B036BE0EC173ED76E1F816E4C4FF3F08946B5C36B2"
+      "bytes": 87440,
+      "sha256": "540CBB17F0C41A71374F3EE9DBA51CF3E115B2D5263FFE28A380EFB5DE86367D"
     },
     {
       "column": 8,
@@ -1952,8 +1954,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c08_r13.webp",
-      "bytes": 19050,
-      "sha256": "EDB0B6987BA78835EDDEF8BC42EA4C9C8F5DD4A1AB1ABBE3E02604865A25EBF3"
+      "bytes": 70808,
+      "sha256": "F1D18AB7F2A8B43845E25FC35AC762973D73447E75D3B40802791B3D35196091"
     },
     {
       "column": 9,
@@ -1963,8 +1965,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c09_r13.webp",
-      "bytes": 16348,
-      "sha256": "206218ADA568CA49DE4060D3154BDD8EFF065699633840AED0A15D20D038B096"
+      "bytes": 54538,
+      "sha256": "B815FF0334818B1F61FEBC36611D8F7D8BADCF8AA6ECC4CC3690B17888CD9745"
     },
     {
       "column": 10,
@@ -1974,8 +1976,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c10_r13.webp",
-      "bytes": 18770,
-      "sha256": "6820C8380EFF70B3B0B0959C43F101CF07C64C99B5D1F8C9004733BC9DF1B48B"
+      "bytes": 55816,
+      "sha256": "39A1DE8B1AD597482E8164B496D08CF46CA03C2F95229F47976A827D21B8EFF0"
     },
     {
       "column": 11,
@@ -1985,8 +1987,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c11_r13.webp",
-      "bytes": 15216,
-      "sha256": "862C5769D700DC3F0332BE1A2B375C6F98D4154C4B936583DBDB22155F49C189"
+      "bytes": 63380,
+      "sha256": "D1C9ACB32EB8E4A3E1D86AFBCEB2CEFBF10E9830B279B9E5DEE6FA67BABDA152"
     },
     {
       "column": 12,
@@ -1996,8 +1998,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c12_r13.webp",
-      "bytes": 17400,
-      "sha256": "EED463627BC3BE455B8A60237761F2D58205597D36F1BCB50A25D7AE53C6802A"
+      "bytes": 62844,
+      "sha256": "F86D827DDBD3E7790947D51C031D12E798D0DD5CE1A4721F2F576A6D93B58B2E"
     },
     {
       "column": 13,
@@ -2007,8 +2009,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c13_r13.webp",
-      "bytes": 15678,
-      "sha256": "DEE1EF01F53DACAAE6BA7A35776477FE29D544BDF1434719C5F600573B148898"
+      "bytes": 71842,
+      "sha256": "4F29173144BB2D599F56F3FD306DDB9B62E1A94934A851361586846E21384276"
     },
     {
       "column": 14,
@@ -2018,8 +2020,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c14_r13.webp",
-      "bytes": 11856,
-      "sha256": "329A5425E5384F1070FBE3751E57B7DFC7ECC5A91E2ADD9D14F308445F05CA62"
+      "bytes": 71804,
+      "sha256": "46ED867D908452BFD977F3F87CE4CA3C0191564FEDF93A51C012E0AC059F2F53"
     },
     {
       "column": 15,
@@ -2029,8 +2031,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c15_r13.webp",
-      "bytes": 8216,
-      "sha256": "3A743B2D9841C48276B73F0E5CF1639F56277B449BD9D61C0DE75AD8BF6F6944"
+      "bytes": 56894,
+      "sha256": "0B3D988110605EBCA8864984B5FFE75ABD4D3DD1F4B7D3ED4559CD43922E085F"
     },
     {
       "column": 16,
@@ -2040,8 +2042,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c16_r13.webp",
-      "bytes": 8050,
-      "sha256": "57536BBA21AC3063BF021F194CCC371920F0A79A88FB4E2BDB93AFD0827D58F1"
+      "bytes": 37854,
+      "sha256": "B248DE2DC8FFEB85A9BD250C32F83E97DAAAE70316359F548EDFB0B7A0347314"
     },
     {
       "column": 17,
@@ -2051,8 +2053,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c17_r13.webp",
-      "bytes": 6346,
-      "sha256": "353F09B8C69A739B96555966DC3E47FE9D20B3E50B39F79075BAFBB63FA12629"
+      "bytes": 17784,
+      "sha256": "78E0C3D6C6AC3728FEDE3215440D2A02C98E99734DD1636D91AF8D1F0D401125"
     },
     {
       "column": 18,
@@ -2062,8 +2064,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c18_r13.webp",
-      "bytes": 6998,
-      "sha256": "1AC4595F92FB76D2372FD6A425F51191F65407361ECC6E51A08E8F27C5D05B6D"
+      "bytes": 17586,
+      "sha256": "C48A7DFEA2E2B935DC6F1CD0CE50219B872F76ED312C7CE7BCFD20B929020115"
     },
     {
       "column": 19,
@@ -2073,8 +2075,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c19_r13.webp",
-      "bytes": 11650,
-      "sha256": "7C800BB3422DB6531636F4B9C51CD9C5681D86A65EA1E492465285B6F7932158"
+      "bytes": 63202,
+      "sha256": "EEEAFF60EC92F3C84DCC1C6BBAE2DEAF4825E805EC7CFFA45F17AA469A9290EF"
     },
     {
       "column": 20,
@@ -2084,8 +2086,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c20_r13.webp",
-      "bytes": 16268,
-      "sha256": "0D14B9B0DC951CD5C772CA0D1B77844EDDC7587BE01F1A6E9942AF5131D3C562"
+      "bytes": 81236,
+      "sha256": "23705429E996265564CCC07EC52D242B299BD23D6F9A6F84C5B27A2C5524C09C"
     },
     {
       "column": 21,
@@ -2095,8 +2097,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c21_r13.webp",
-      "bytes": 14496,
-      "sha256": "93EE0B64D84AA20A10C8CE7EFE12944EBDC5A190AE367485098546209DFF959D"
+      "bytes": 88976,
+      "sha256": "257AF6994BD9407F8A010484392B0FE62854AFC7FA6D6C3A85C80DB408F05AD0"
     },
     {
       "column": 22,
@@ -2106,8 +2108,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c22_r13.webp",
-      "bytes": 17928,
-      "sha256": "CE5D9F44EEA055DFF0B350126C98D0A581B9782D1E841E0DBD83D71993F8B8E2"
+      "bytes": 74132,
+      "sha256": "6F757B5412612021817AB8A5231960ABFB0060E5F1BD8E5E4A7BA9DECF8D79F1"
     },
     {
       "column": 23,
@@ -2117,8 +2119,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c23_r13.webp",
-      "bytes": 16704,
-      "sha256": "4A660353218D66436619E588F02794BFA939E804EEF743CBEF9E6B6B87715AA7"
+      "bytes": 57196,
+      "sha256": "3191C8E2AD79759064801A2B9DA9E066EEC3A00E57F19DA735545EE807E9D1F7"
     },
     {
       "column": 24,
@@ -2128,8 +2130,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c24_r13.webp",
-      "bytes": 9462,
-      "sha256": "37D4FCF0C62CFF5D9D1362F17551A6057233C0F78385A22B48ACB12800EA91B1"
+      "bytes": 30188,
+      "sha256": "095FD3E7D8FE9FE713E65522CEC54DB97C90D98B64127B5346705C77766E9886"
     },
     {
       "column": 25,
@@ -2139,8 +2141,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c25_r13.webp",
-      "bytes": 2318,
-      "sha256": "49E6CE9E27588EE3C97478DEAD242E764B0042AD73D79EA55D14989A9F24696B"
+      "bytes": 3410,
+      "sha256": "BD4C6B0B4CA15E40161D7E10FAA46EC3035418CEBD7D98CF6FBD9105F45D566F"
     },
     {
       "column": 26,
@@ -2150,8 +2152,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c26_r13.webp",
-      "bytes": 6386,
-      "sha256": "96961611D3A7AF8255BA92B79EBA7A9E048CBBD99E4F0591BB1D4B112AD4CD87"
+      "bytes": 19994,
+      "sha256": "0931C08631F8630E032BC825EE170EB26847ABC09EECF217D2B73131349D7A3B"
     },
     {
       "column": 27,
@@ -2161,8 +2163,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c27_r13.webp",
-      "bytes": 3004,
-      "sha256": "7594597823C371EA35E44262B2253591F06F87EA7BF2E23A20EB3AC247CC208A"
+      "bytes": 4550,
+      "sha256": "B19F98EB21F5665274A4711F6F6141DD648C624F715AB0794F9DC47D99C13CDD"
     },
     {
       "column": 4,
@@ -2172,8 +2174,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c04_r14.webp",
-      "bytes": 2676,
-      "sha256": "5ADDB27BB6B375A8CE0B409A608B2FCCC835E6A42C0C694E6822F335856CBBE1"
+      "bytes": 7042,
+      "sha256": "68F74F80E03FE41E3E634F41DB1C11ED0C7C901F880D53A8938CFEAC9BE37ABC"
     },
     {
       "column": 5,
@@ -2183,8 +2185,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c05_r14.webp",
-      "bytes": 25920,
-      "sha256": "91CBD5BDC52A8583389E3C6F1BBE798EECDD85BDFFDC55B85D2748C62F613874"
+      "bytes": 101576,
+      "sha256": "EE295F31C40706FE15869D259BC93EB06440CA99DB8D4A93A06C2B1002E63A05"
     },
     {
       "column": 6,
@@ -2194,8 +2196,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c06_r14.webp",
-      "bytes": 15276,
-      "sha256": "7D29EDE1D5B89B6C2FBE295407DFFC987E68480E6ACB7AFDBA6D5CBB914EED77"
+      "bytes": 71586,
+      "sha256": "E0AB93AF9A616693CA92B0C924140602B11D4DBD853B814A1EB9AE635B3477B2"
     },
     {
       "column": 7,
@@ -2205,8 +2207,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c07_r14.webp",
-      "bytes": 26360,
-      "sha256": "A5F38EACECF17EFA3C6BC94E4445A5E24976B670C17B1D284385C1E42878D7C7"
+      "bytes": 98540,
+      "sha256": "77D800B227B431565E4F48B140B5E55A5039E290CD2305D7B7118CAA14E1FBA9"
     },
     {
       "column": 8,
@@ -2216,8 +2218,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c08_r14.webp",
-      "bytes": 17726,
-      "sha256": "8FC44C32163EF35AE360AB0AB6858C7E8B0172A088F524E886C2AC47D808C475"
+      "bytes": 74716,
+      "sha256": "15ACA1E53C17948CF14745BEA8A20BAF229C83246A458F1F25A4EAFDF2653FA9"
     },
     {
       "column": 9,
@@ -2227,8 +2229,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c09_r14.webp",
-      "bytes": 20186,
-      "sha256": "C8E9718E9C29720373E5106F8FB0D1E6C60192C1D51107BF4915B1A391193BBD"
+      "bytes": 69430,
+      "sha256": "FCBA75281FC3A2A09A33BBD9CADF60A80700505D82EEB3B46D934CADEA171569"
     },
     {
       "column": 10,
@@ -2238,8 +2240,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c10_r14.webp",
-      "bytes": 17582,
-      "sha256": "09813045742B29AC6B4544BF12831306E7798C4C24C3B2253E1C09A00E2D8A8F"
+      "bytes": 56988,
+      "sha256": "0E59A7440052781A9E4396E82B57937B92C5758B6196C58A4183A8B6F24EA1C6"
     },
     {
       "column": 11,
@@ -2249,8 +2251,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c11_r14.webp",
-      "bytes": 22622,
-      "sha256": "66DD21161FFA0F3ECCE84B7D5F1AD2BBED87E64786399806AC92385D54E68474"
+      "bytes": 46344,
+      "sha256": "A93E4B9AB489AE978FAE589D7E0D4AF1CBC029D8E774C6C2BD824D94F14B2D25"
     },
     {
       "column": 12,
@@ -2260,8 +2262,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c12_r14.webp",
-      "bytes": 24538,
-      "sha256": "89BB527EB77CB325948051C6F387446DAB2C3CF66D0479B0B5296BE678293F89"
+      "bytes": 49802,
+      "sha256": "F56C3AED70CA709D8DA2ACD14BDDA652234823661D84314B456C65697A23F728"
     },
     {
       "column": 13,
@@ -2271,8 +2273,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c13_r14.webp",
-      "bytes": 24866,
-      "sha256": "72E9E872CA58ED2CE057C5EA6CD25870ED420862A647DFC57D6B563C2C287D82"
+      "bytes": 60998,
+      "sha256": "4517D7740BFE8ED4749C4045609976B3F3F85000A3C0AC86B41C71F2D49D7FAB"
     },
     {
       "column": 14,
@@ -2282,8 +2284,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c14_r14.webp",
-      "bytes": 22172,
-      "sha256": "E36291541050CC650FA8776E76D93B63C814BEDD31B9664FD274D2570EAB260F"
+      "bytes": 56984,
+      "sha256": "ED5A87DA27DA533B4CB4C8EF067E3EAB73C09D22D1B500D97ACBCDD52F22549A"
     },
     {
       "column": 15,
@@ -2293,8 +2295,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c15_r14.webp",
-      "bytes": 14550,
-      "sha256": "A4E4226D06E0C659146283DF6BD46BC6E0FF9A4DF2B999D12C8721A6D8452DD6"
+      "bytes": 51350,
+      "sha256": "EC8C5A9A771623BFF44738CB4356D507EE6C9C987B32ECD08102319D487F2477"
     },
     {
       "column": 16,
@@ -2304,8 +2306,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c16_r14.webp",
-      "bytes": 11276,
-      "sha256": "E19761AD75D3050F435BB04ACB043CE5409168A06B46D02A02E9856C99AC5CAB"
+      "bytes": 55734,
+      "sha256": "5BFEBF7C8AED5B17E0321EE4AC8889911BC7DCE5D7562D1ECF8B22E3695903BA"
     },
     {
       "column": 17,
@@ -2315,8 +2317,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c17_r14.webp",
-      "bytes": 9082,
-      "sha256": "D027F5AF28753D5F3CDE321F65DBD5772F58E21D3BCB85E1CD969A281C31C838"
+      "bytes": 77440,
+      "sha256": "DCB9A1EDA72409C4CD1A62FD1224FA903F86BCA3DC3D5A5CEC7BB7AF2A8CCAFA"
     },
     {
       "column": 18,
@@ -2326,8 +2328,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c18_r14.webp",
-      "bytes": 10282,
-      "sha256": "31EEE4BB3561D6B040D083DD62B767F5DC80D67B5FF3B8445627FA6BC38B9929"
+      "bytes": 46104,
+      "sha256": "0C773B693466536242CABA8D503ABC810FDDCF3B66DB64C7FD831C82DCEC33B9"
     },
     {
       "column": 19,
@@ -2337,8 +2339,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c19_r14.webp",
-      "bytes": 11304,
-      "sha256": "3E80860F16ED7660E108F7E32836FC56D072CD7ED879F0EBB60A584BDDBECC8E"
+      "bytes": 44326,
+      "sha256": "62AA7140B583A27341F0F91B9F0EF3B3223DBF2E6D12F29ED6B9151C065ABBB7"
     },
     {
       "column": 20,
@@ -2348,8 +2350,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c20_r14.webp",
-      "bytes": 15712,
-      "sha256": "8595E0B5F194AF6DD18D1FED45A60B38AECFB12F65B677F6DBB7D54469AA7483"
+      "bytes": 59380,
+      "sha256": "0ACBA541DC1F60D3929782F2F06AE3A3B783FBCAF6C8E34ACC8637C606DBCAD4"
     },
     {
       "column": 21,
@@ -2359,8 +2361,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c21_r14.webp",
-      "bytes": 17326,
-      "sha256": "CFB98A00DB46ADEC37278E19A82F67756E4580A6BCA8D0480AE95F47B3EEDA55"
+      "bytes": 63886,
+      "sha256": "EB501D080468653E8FD17F045B5F963A2763512E68984CA4D5D5FF2522C490C7"
     },
     {
       "column": 22,
@@ -2370,8 +2372,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c22_r14.webp",
-      "bytes": 20420,
-      "sha256": "656E0D22787FA378252B49050668FB52D464FE45AB83AE89D7AC1A154C42BCD0"
+      "bytes": 57748,
+      "sha256": "A80C6C51A6E2A2CBC76FF002DFC802CDC5A7D564758A71E0875EB7CAE352AB53"
     },
     {
       "column": 23,
@@ -2381,8 +2383,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c23_r14.webp",
-      "bytes": 15050,
-      "sha256": "0648A70F8CF5A4ABCB2EB4B6CB3DD1F8A3695BDF13926475F9FB517180772060"
+      "bytes": 41556,
+      "sha256": "DDF433928CDB3F84326DE8342C9663D11701C3515B8B2A96AC01BB79DD344130"
     },
     {
       "column": 24,
@@ -2392,8 +2394,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c24_r14.webp",
-      "bytes": 13346,
-      "sha256": "0D3B490E07652AD3DE3231118B66815E7221D9496A3B5F3AF4D461E7E42536B5"
+      "bytes": 32970,
+      "sha256": "C9F8AB271516AE1E96529873EF8FD30B18585E57BF4B756C91BC56A6E27DAA44"
     },
     {
       "column": 25,
@@ -2403,8 +2405,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c25_r14.webp",
-      "bytes": 5324,
-      "sha256": "7A47FAEDA51DA8B51DD4AE9D9C5CF45C5A32E8AEA2751B6859C72952C680D297"
+      "bytes": 15836,
+      "sha256": "8B0B2C8D1936D326F3F513AC5C3388D669F6EFE9037637F6E47892B9B1E8E6CF"
     },
     {
       "column": 26,
@@ -2414,8 +2416,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c26_r14.webp",
-      "bytes": 7484,
-      "sha256": "113DEB29291A4E4AE269F457CA41D558B8C914789E07A2090091A00AB3F134CE"
+      "bytes": 20364,
+      "sha256": "DF9784499F4FA28207C967F28E4E49896466A60778D56712E417B13F2D3F1C20"
     },
     {
       "column": 4,
@@ -2425,8 +2427,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c04_r15.webp",
-      "bytes": 1478,
-      "sha256": "8B8D6135DA0E366FE401A018EB72EB90E3916F02AB1C3AE6E5EE7B7D5A40EA32"
+      "bytes": 3746,
+      "sha256": "6FCCFCF89F5C74F648D34330ECBAE07143B833D368350667A79B84C8CFEF86B2"
     },
     {
       "column": 5,
@@ -2436,8 +2438,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c05_r15.webp",
-      "bytes": 23988,
-      "sha256": "7D14CA18549C86D441BD05156E895C9E957ACF33753994C0427EBEF8CBADF698"
+      "bytes": 95008,
+      "sha256": "B6A8098626411007C84A59EA6379D0C5D49019CCF91D6EEC0975A83568F25ED0"
     },
     {
       "column": 6,
@@ -2447,8 +2449,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c06_r15.webp",
-      "bytes": 20438,
-      "sha256": "8A5A3E7E935C0F17E3B764512B91CD678DE164EA412B5077CCADABD5C5538343"
+      "bytes": 97690,
+      "sha256": "EA601EE0304B08556A96AF6D9DBB3623E3F03CCEB643255090AAEC4E0A5A65BE"
     },
     {
       "column": 7,
@@ -2458,8 +2460,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c07_r15.webp",
-      "bytes": 26242,
-      "sha256": "AF3D7AE0FC254555E387EC577435A516FFF2150EDACF2F45EF7F68E5A26A52C5"
+      "bytes": 105040,
+      "sha256": "76F209459614B7D1FAC23B2A12D76AA2774AC94CF26F151CC2899D755CB92D28"
     },
     {
       "column": 8,
@@ -2469,8 +2471,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c08_r15.webp",
-      "bytes": 22550,
-      "sha256": "527CF91CA9C6E0F2FF70AA6315D07A6D7653CA252BAD5C609F507E1312639640"
+      "bytes": 109306,
+      "sha256": "36CB3BE9B1467CA0362DC8159C04CE2B1ED8B67B0BA8B34708A3D337B6875594"
     },
     {
       "column": 9,
@@ -2480,8 +2482,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c09_r15.webp",
-      "bytes": 13336,
-      "sha256": "EFD64DDC801DE1B4F888705CD23C3B45C02A7AE66C95A0231C6B6CF7B84BFD70"
+      "bytes": 89708,
+      "sha256": "18EF5F9ABC655731B837CF110E4F3D268A9C73436DAF78B94BF5F8D8DF24C7AD"
     },
     {
       "column": 10,
@@ -2491,8 +2493,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c10_r15.webp",
-      "bytes": 11234,
-      "sha256": "62C8F8E4D605D6751C69659D70B76DA523BB33858072CD4AE31013024C1B3A71"
+      "bytes": 90480,
+      "sha256": "77E004CC9DF66F0DA86D032F6A326071005B530B75AE2F9602D5FA14B8E957ED"
     },
     {
       "column": 11,
@@ -2502,8 +2504,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c11_r15.webp",
-      "bytes": 16494,
-      "sha256": "0F4542F56169B7C9C4BF984F84C6E591B86ADDB356B6004F82E16102F18D657D"
+      "bytes": 78496,
+      "sha256": "0FDE14527139732EC14A6E212FD35BEA287481E09D9B83980078404A5B30E66A"
     },
     {
       "column": 12,
@@ -2513,8 +2515,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c12_r15.webp",
-      "bytes": 19188,
-      "sha256": "A71215659AC6CE9D781FC5BACB19B4A152F08F81BF813B8A2ACB136B893FCC97"
+      "bytes": 63382,
+      "sha256": "C9CE5DE6CDDDBE22CA8ABC50485388EB9CFABBA63B7E51320D68C974226A5318"
     },
     {
       "column": 13,
@@ -2524,8 +2526,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c13_r15.webp",
-      "bytes": 21748,
-      "sha256": "4E436CDE77E3BC094B5698CC1B3F68DFDDB92035D87551CDA98E2FA98F70BE1F"
+      "bytes": 58150,
+      "sha256": "BEF16963ED829A6484096D868E7D0FD1D27EFCF0DB04D71C15D3468A44A4A35F"
     },
     {
       "column": 14,
@@ -2535,8 +2537,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c14_r15.webp",
-      "bytes": 19638,
-      "sha256": "787C6DE4903E22265381F96467E72B86A2FAE97446EF32F7EF347013F0FD217E"
+      "bytes": 57162,
+      "sha256": "A53F5D9B0E02F233464A775EE08ECF00ED469F3FDDC58D155D7B9EC43F2D467E"
     },
     {
       "column": 15,
@@ -2546,8 +2548,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c15_r15.webp",
-      "bytes": 20162,
-      "sha256": "457A4534679C8E377C5F9C0A198346F99DD4FAD8B27E090A87B8C2923921A1FE"
+      "bytes": 57518,
+      "sha256": "8D37EB3E5EE2A03D34336F7F4AA77B837E795E5DB584C3941B03004362D27C8C"
     },
     {
       "column": 16,
@@ -2557,8 +2559,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c16_r15.webp",
-      "bytes": 18750,
-      "sha256": "7080202CD3F8CCBAE1A0D5074B88895D42D4ED855AAC0C8B937966487A9A8806"
+      "bytes": 55942,
+      "sha256": "987976328207E5D69A2D1C1F3738CB0F9BB000D812003415613062B5E96593D6"
     },
     {
       "column": 17,
@@ -2568,8 +2570,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c17_r15.webp",
-      "bytes": 16408,
-      "sha256": "F2F1657423DB57C9626FA95EC0ABB6ABCED373F084902ED21534DCC6F74B892C"
+      "bytes": 48310,
+      "sha256": "99187F47A5F866A07A47564ED6489214FD87A9AD733BAF9078CE105F9924F453"
     },
     {
       "column": 18,
@@ -2579,8 +2581,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c18_r15.webp",
-      "bytes": 13922,
-      "sha256": "D7E9D0DA181A6936081A1929307F332C3F917F60A7AEC0CBCE00F037E58EF6E9"
+      "bytes": 53212,
+      "sha256": "6BCAABEC6003508588A3F28ADCDE6451056CBAE98FEA283EB756ED24B32EAA2E"
     },
     {
       "column": 19,
@@ -2590,8 +2592,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c19_r15.webp",
-      "bytes": 16128,
-      "sha256": "35BC0F8C23C4E7570A1E46EB3835092BDFE251A7C4F7EF06FD8F87E77DF90ED3"
+      "bytes": 45886,
+      "sha256": "479378AFB5F674A40CC671230ABC0BF078EF0E40EAF490856C34999F17B305A4"
     },
     {
       "column": 20,
@@ -2601,8 +2603,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c20_r15.webp",
-      "bytes": 20354,
-      "sha256": "04B25305D6F00CD7B1816CD2AE23216D84AE417BB25705AB22D83DDEE3CF62B9"
+      "bytes": 51120,
+      "sha256": "8BAB068F5095DD6CC7F24629ED5041D6DA2965FDC8ED08E1196BFB33CD4C3925"
     },
     {
       "column": 21,
@@ -2612,8 +2614,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c21_r15.webp",
-      "bytes": 20264,
-      "sha256": "2378B27B04A2B84B28525125A93C6B0405FDE3E2E09A8FAA3F74E17BCB4AC62A"
+      "bytes": 54532,
+      "sha256": "80B9112528CBAC91AEF238BF491B1E7BCFDAACC0619367FAE18C5CBDE4D66562"
     },
     {
       "column": 22,
@@ -2623,8 +2625,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c22_r15.webp",
-      "bytes": 19650,
-      "sha256": "ED5398036F7E1B07E483010230ACFB51523FD5FB3804CC6E591DE2965C640EEF"
+      "bytes": 55448,
+      "sha256": "A78322CD8AE55C8F566D0E7D199490CDE010A3954B65FBEF4B905A2C48B7CDDF"
     },
     {
       "column": 23,
@@ -2634,8 +2636,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c23_r15.webp",
-      "bytes": 19710,
-      "sha256": "C841026506842125A9E8AD6AE0FDF4B0BC9DCA9F1557A2BFD30B2E2BB2254969"
+      "bytes": 61040,
+      "sha256": "0190BF51BEAD717C0F199A5BFB8A327CD3F77A721D55614C704550E05026FC69"
     },
     {
       "column": 24,
@@ -2645,8 +2647,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c24_r15.webp",
-      "bytes": 16138,
-      "sha256": "1F10BF4ED03F55930E7A255A5C04B2FE943E58BF71CC4447A4F92FC38639B576"
+      "bytes": 59740,
+      "sha256": "1E5C0329915C9C45FDCF40A8709C97C87202A6DCD821FA463CEF19AEF7B94970"
     },
     {
       "column": 25,
@@ -2656,8 +2658,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c25_r15.webp",
-      "bytes": 12104,
-      "sha256": "1F9DCAC1C8BE80632B5AB4A49F2AB8BAECE8B55BD3DAD29D3D5C1BA3A8D72EF0"
+      "bytes": 46144,
+      "sha256": "D9DBFA168AEACFEBB60B7A70ED622D7B3F5547EBA4ACBA74E8EDD046A2860B95"
     },
     {
       "column": 26,
@@ -2667,8 +2669,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c26_r15.webp",
-      "bytes": 2794,
-      "sha256": "23E119B92B10945A587379D2CE4E90174E6989A0B043CC45D60F77754822A094"
+      "bytes": 6278,
+      "sha256": "9E9061C6E69EF0E8A3254FB0885A31740EE860A9509991B24C7B82F5398DFE0C"
     },
     {
       "column": 5,
@@ -2678,8 +2680,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c05_r16.webp",
-      "bytes": 10456,
-      "sha256": "7D0CE13040B0E61237907B3D5416B34955E847466835E38E7A19CD06FDCCF8F4"
+      "bytes": 37550,
+      "sha256": "EC9A14749B8C017F109CC3634C436FFBE8791C32180C55CB4F87023C772665BA"
     },
     {
       "column": 6,
@@ -2689,8 +2691,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c06_r16.webp",
-      "bytes": 26466,
-      "sha256": "12A335B0E0FD53FE74ABD1129F599EE1018C28B2ABB60F5CE06CEA41D6908CFE"
+      "bytes": 96604,
+      "sha256": "DBBFC00CF1CFEB17920F5E5CA4A6EAB3E33AB1E56FE9109DA00F977F148FBBC2"
     },
     {
       "column": 7,
@@ -2700,8 +2702,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c07_r16.webp",
-      "bytes": 24014,
-      "sha256": "1CCCBDB7052808B180439FEDC4F6671DDD9B0272938CFA9ABBCA448512189FC9"
+      "bytes": 88766,
+      "sha256": "4D281E1CF258B49FD4B044491CD60671C82973B959B930C859A97FD433DB5EDB"
     },
     {
       "column": 8,
@@ -2711,8 +2713,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c08_r16.webp",
-      "bytes": 28518,
-      "sha256": "222FB92F67E65CD1F2E3A5B57E926F6DC530B4595BB23BCB4F4E270645B382B7"
+      "bytes": 120822,
+      "sha256": "10BBEC815D0E3471D9CFC6A47DCA6A64728A9FA0B10357F36DACD96635940FDB"
     },
     {
       "column": 9,
@@ -2722,8 +2724,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c09_r16.webp",
-      "bytes": 9898,
-      "sha256": "AD2F8B565ECDCE6B67C4D0CDCEC381C7F3169EF670248DECA709400870513F6E"
+      "bytes": 80078,
+      "sha256": "CBAA74105BF0B7FEE9153A570491B9174C6BD159F629706DC46C9AA598F66FDF"
     },
     {
       "column": 10,
@@ -2733,8 +2735,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c10_r16.webp",
-      "bytes": 8376,
-      "sha256": "84CB61B060F21F48B9E1B16499A661CD2C96C48CCEA18619FF7A99461074E308"
+      "bytes": 73156,
+      "sha256": "65D6898554930BC3CC48C60AAEB13B4FBCDF91EDDE0B59A30E6CB4099E9A90F9"
     },
     {
       "column": 11,
@@ -2744,8 +2746,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c11_r16.webp",
-      "bytes": 9714,
-      "sha256": "9256CEE3E03D93F282846B57190A4AB92BD3308BC19E651696BA8031A096DB2C"
+      "bytes": 78230,
+      "sha256": "6F7BA2B16CF0A6ACDC3B6FC18513B0CCC083EBD4EC837DBC11C1E2282344921A"
     },
     {
       "column": 12,
@@ -2755,8 +2757,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c12_r16.webp",
-      "bytes": 14354,
-      "sha256": "7250E68EA475CD19EE7334F66BC742074A792A6434F8126D4274E218BFCD8750"
+      "bytes": 81066,
+      "sha256": "994C18B4AA71A7A140CAA6EB70BD7606D3F1D1BB1DD22A437972AD053C145BBB"
     },
     {
       "column": 13,
@@ -2766,8 +2768,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c13_r16.webp",
-      "bytes": 19040,
-      "sha256": "50AD5C3508C5BF80C20CC57EF96612EA448FFBD206F01C719D2C715A4AF17894"
+      "bytes": 71906,
+      "sha256": "D3270E663B087CBEFA7BF95E4493B2274E466FC79074ACCD56919BF3FDE3C750"
     },
     {
       "column": 14,
@@ -2777,8 +2779,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c14_r16.webp",
-      "bytes": 18358,
-      "sha256": "089262B08251B557E0D1CA2D6498A3362F8AB72D43CF960C47AA8C3B7B640EB8"
+      "bytes": 60520,
+      "sha256": "ED811DA48C355238B4D2D0647D9284D11733CBCB93572C3A5F713A64DFBDBD62"
     },
     {
       "column": 15,
@@ -2788,8 +2790,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c15_r16.webp",
-      "bytes": 21936,
-      "sha256": "8DD31B5F66065E7CDD238EC598E9F69330B6B5804BCD15A45475B429240036A9"
+      "bytes": 60152,
+      "sha256": "D762C2127625623D04E5AB0574A7D63D026C414F08D5C62461E18C8443D0CB20"
     },
     {
       "column": 16,
@@ -2799,8 +2801,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c16_r16.webp",
-      "bytes": 21034,
-      "sha256": "268FBD1F98FA2C78C79F5A0D0EB392AE04533B47C5C5574FF639A562CB6AF9E5"
+      "bytes": 54744,
+      "sha256": "6093753AA9AE51BC789C0A8FDA4FA8F66583EAEC1D863A103B4509745A3C4CDD"
     },
     {
       "column": 17,
@@ -2810,8 +2812,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c17_r16.webp",
-      "bytes": 18572,
-      "sha256": "0B61E330E6F85C054C8163EA600619A79BEC566EAEF98B3DD1D657D770706BE6"
+      "bytes": 46564,
+      "sha256": "C5D587EECD1D4CE6A61BE82597E1EFAF440CC8D4D7BEF7A6CB72C99547EA1F60"
     },
     {
       "column": 18,
@@ -2821,8 +2823,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c18_r16.webp",
-      "bytes": 23068,
-      "sha256": "4A8A5E939F698584DE9A44A0D83C1817DA8CC6C99DD9A20580C00ECA1CB35087"
+      "bytes": 50920,
+      "sha256": "9A79283BE554FE478F09918AC9A06BE690E27391815C113ECC4A9B75F6C5C787"
     },
     {
       "column": 19,
@@ -2832,8 +2834,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c19_r16.webp",
-      "bytes": 23908,
-      "sha256": "88B65CA340C44FA41896BE83E0042457B07AB9342DC63F7CA9D3CD89599D3FAA"
+      "bytes": 48540,
+      "sha256": "C566CCF89275A933A24C8AB60A1FB134D61CBB10D2F81BBA423214DF39A96204"
     },
     {
       "column": 20,
@@ -2843,8 +2845,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c20_r16.webp",
-      "bytes": 22824,
-      "sha256": "BE573664C876C1981019EAD2D498928B172982EF01A9781427AE8D7E1C6FFA6D"
+      "bytes": 54766,
+      "sha256": "8D0CDA6774D63227876338D03A268FFDD023411E045D55D527B7BF263F9E50F1"
     },
     {
       "column": 21,
@@ -2854,8 +2856,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c21_r16.webp",
-      "bytes": 20244,
-      "sha256": "6C421003C6DD8C906A2349738D240057B5EDC7016CC864FC0893961C242D4B0B"
+      "bytes": 50272,
+      "sha256": "3205F3790A2D8CF2584C071144C458086411DCB7258BC1F644A9F008E143543F"
     },
     {
       "column": 22,
@@ -2865,8 +2867,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c22_r16.webp",
-      "bytes": 21484,
-      "sha256": "7C95777EE64E608444BC3EB2A750CB10183E65DAA22BB6D3B9C83B4D2EE4C909"
+      "bytes": 64894,
+      "sha256": "C39B70E4062C1B4120CF3DE6BF17EFD6D3F682DA69D34AAEDBF585389AF683EC"
     },
     {
       "column": 23,
@@ -2876,8 +2878,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c23_r16.webp",
-      "bytes": 21268,
-      "sha256": "2DF5F89836D05D0E44E2EE08BCF490B0698480F253A569128849CB0BFE1E1F4B"
+      "bytes": 62836,
+      "sha256": "BF35D2EE1E4A248A23B07FE62E820716B344CC132A7E837B8CDD56AAC9EE137F"
     },
     {
       "column": 24,
@@ -2887,8 +2889,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c24_r16.webp",
-      "bytes": 9572,
-      "sha256": "9552DB36749D04AE9E2790FEDAD8E264A8B6A067CD5BF16BD419F7CDDF084EF5"
+      "bytes": 36872,
+      "sha256": "6B4C4B58213667C46869E5BEF3CBB6BEC18CC70B2F7B829C5734079732FD8AF2"
     },
     {
       "column": 25,
@@ -2898,8 +2900,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c25_r16.webp",
-      "bytes": 4614,
-      "sha256": "F127477AD1311DD34EEE36829A383C03904067F9BC5C616D1D3D0EA283D628F8"
+      "bytes": 14810,
+      "sha256": "9481EBB032CA25DDCAB04D69DF6C86D5EFB866985302DFE187E37C1079C70A36"
     },
     {
       "column": 5,
@@ -2909,8 +2911,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c05_r17.webp",
-      "bytes": 7104,
-      "sha256": "AFD8A918E4D6F5778D1A5100645E7894E9A66F0D668A51501D71CDA2B6540A57"
+      "bytes": 27938,
+      "sha256": "63685283E5C8C9EA35E669B4535FADC3491F023CD01D5D0AD285F2C47FCCD9AC"
     },
     {
       "column": 7,
@@ -2920,8 +2922,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c07_r17.webp",
-      "bytes": 14834,
-      "sha256": "E3DAB40E2F2AEECE2A8D432E8D91F121EE55516DE0FAE0B96596810503C03E7D"
+      "bytes": 80798,
+      "sha256": "86F0009385986C065C8D96D31C1BC7CEF806F7195980621A9536987B180454ED"
     },
     {
       "column": 8,
@@ -2931,8 +2933,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c08_r17.webp",
-      "bytes": 21314,
-      "sha256": "80F5B8A88373BC71C46419A7E3E092322CD7FFF8C6CAEB3DD30D0EC163B1ABFC"
+      "bytes": 81306,
+      "sha256": "FB1E418488B5815798A2AD35A5CAA9698A495AF6FD990CB6716D8A0F286AB554"
     },
     {
       "column": 9,
@@ -2942,8 +2944,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c09_r17.webp",
-      "bytes": 14218,
-      "sha256": "4EEEE2BAFF7BCFD788942F91A07AC33D0338EBC696BB8A1A6EAA77DA0E9666EA"
+      "bytes": 83334,
+      "sha256": "D329BAD9F71B5F488DA8BD2FC57E8E40899B7647247098D30EA293F65DF6A9C0"
     },
     {
       "column": 10,
@@ -2953,8 +2955,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c10_r17.webp",
-      "bytes": 11596,
-      "sha256": "AC1155F5B73B5F5CC18DBE562F4F0A864E22CCE675854A38B9E5DB86B1400AE5"
+      "bytes": 68444,
+      "sha256": "8E68604FFCECC649D91A926A0C3EAFD7512EE48E36E94E0FD10E1B6285521B9D"
     },
     {
       "column": 11,
@@ -2964,8 +2966,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c11_r17.webp",
-      "bytes": 11402,
-      "sha256": "F311049AF9D3AD75C5764ADAFBBB22BBD230CA68B8FC53C1ACA65308F26FE4CC"
+      "bytes": 71828,
+      "sha256": "8DF1274F3BB185A3A94D76C026A00F02BF2C804C4D1632AB480E20280EDDF354"
     },
     {
       "column": 12,
@@ -2975,8 +2977,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c12_r17.webp",
-      "bytes": 9050,
-      "sha256": "108BF2618091559C2233958DF4B2E08E3AF761891591AF95F3EDB66AF12EADAB"
+      "bytes": 77732,
+      "sha256": "B845D0F972DF766EAA3D266169CEB2D0F9A5314F1B326C15F67C7B0962C01A04"
     },
     {
       "column": 13,
@@ -2986,8 +2988,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c13_r17.webp",
-      "bytes": 9578,
-      "sha256": "5378A1B1A88C6C884FA0017F85092FA7C78AC50EAA143C29884A57636F89809C"
+      "bytes": 76476,
+      "sha256": "194785C3D85FBDB73DA0D7D61A11A4D1CE504394A11F803F11652B4B7F3FB0CF"
     },
     {
       "column": 14,
@@ -2997,8 +2999,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c14_r17.webp",
-      "bytes": 12058,
-      "sha256": "50FDE842354E520F977DBA4E4277392605BB5DC5C3968BE57583B512DF867CF5"
+      "bytes": 67492,
+      "sha256": "C67E6968DA4D04627DC1104D75EC57028FD7063A973EB566B9BF2F8842C06F1E"
     },
     {
       "column": 15,
@@ -3008,8 +3010,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c15_r17.webp",
-      "bytes": 18638,
-      "sha256": "51EBCFA97B708FA33E3D0C54ADDB031E752B876DF0947243DCCACD0DC75B95BA"
+      "bytes": 54648,
+      "sha256": "E3137BEA630960C271CC918901C355197397A9DBB030263CA7AE67E84B87EE32"
     },
     {
       "column": 16,
@@ -3019,8 +3021,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c16_r17.webp",
-      "bytes": 19822,
-      "sha256": "D896E47CB8CC61F0A781C2FA8A6A7212D93202F6828631D6A93F256F3A4DE15B"
+      "bytes": 52178,
+      "sha256": "999630E804AF2C4B0372D0B65A71F85017F9BC828F69D6EE736C4A48EC85A449"
     },
     {
       "column": 17,
@@ -3030,8 +3032,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c17_r17.webp",
-      "bytes": 8484,
-      "sha256": "5A3B3E67ACB7ACEAEBE1FC9D824ADF472B11EB9E7FA4187CBCAC73259764CC43"
+      "bytes": 19352,
+      "sha256": "C439909B442256D65C6783F600818C7C8D05EA3F9A925E6E99C78219B9A662D0"
     },
     {
       "column": 18,
@@ -3041,8 +3043,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c18_r17.webp",
-      "bytes": 11388,
-      "sha256": "9ED414DB478BDFBCE8AD4FAE9C2C8470D2C434E75BFA21DD07CDD26DC260981D"
+      "bytes": 31560,
+      "sha256": "0845DFD2C9EDC3AD33A76BBD6A5971CE0F30B88EA0511143466AF82FFEF565D1"
     },
     {
       "column": 19,
@@ -3052,8 +3054,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c19_r17.webp",
-      "bytes": 21958,
-      "sha256": "B7C4A78B2ECFD29470B15591586C86490A3D20A53D37478941FD290AB79A78F7"
+      "bytes": 50422,
+      "sha256": "82E829ADFAC0F2DCF7C5EF2A4A5E14A7288C7400BEAFFB6B19895CF283E71C7F"
     },
     {
       "column": 20,
@@ -3063,8 +3065,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c20_r17.webp",
-      "bytes": 17630,
-      "sha256": "775D0D049CA136A02B2BE1AE654C4D7245B66604CDB1EE99F920C4EB0245EC17"
+      "bytes": 53470,
+      "sha256": "42A85B368403957B465C9CBB6F259D6B563DBAA295E13670A6C858659DF70FA2"
     },
     {
       "column": 21,
@@ -3074,8 +3076,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c21_r17.webp",
-      "bytes": 14904,
-      "sha256": "EAF360CFE3E0F4D665B8F18E816FBBC2F4791F613D79BF3B71F7A0BFBB9CE037"
+      "bytes": 60024,
+      "sha256": "9CF4400BDAFA65D211C90BBF8598CBE54831557B74E8F50EA983E0786572EC48"
     },
     {
       "column": 22,
@@ -3085,8 +3087,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c22_r17.webp",
-      "bytes": 13410,
-      "sha256": "AA120160A1D0FB76FE829BDB87FA6AEB8C14280AC5DE59C9A33CD626E8676F15"
+      "bytes": 68534,
+      "sha256": "B312C0E82824DECA87F1A8B6E37D52B887463A5E578261F033629352ECA70AE2"
     },
     {
       "column": 23,
@@ -3096,8 +3098,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c23_r17.webp",
-      "bytes": 12388,
-      "sha256": "1433B59F9C51D663F02263922B63496B8B23549AB4AD0988C6CDE2478DF8CA50"
+      "bytes": 63914,
+      "sha256": "F4E959AC46D8917E080ABBCCDA33DA487FA85C79362574B0C92F94D570EF64AC"
     },
     {
       "column": 18,
@@ -3107,8 +3109,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c18_r18.webp",
-      "bytes": 11886,
-      "sha256": "9814D949CAEB841266AD4E6998DE155145AA5DA19187610D3C7546C28C95E17D"
+      "bytes": 37992,
+      "sha256": "E18F5AFB2A69D0C238781DF8658226AEB95575634AD6E2EA75CE835E19FD3CE0"
     },
     {
       "column": 19,
@@ -3118,8 +3120,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c19_r18.webp",
-      "bytes": 9034,
-      "sha256": "FF64A77B5671B929C14E4A5D4CAEA4DE077D73C755C60CD47D44C00F3764956F"
+      "bytes": 27576,
+      "sha256": "3EE829B76C930DD247F8398A64B14AA5AF7C9B7537853C32FE3E79552561CDBE"
     },
     {
       "column": 20,
@@ -3129,8 +3131,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c20_r18.webp",
-      "bytes": 9658,
-      "sha256": "EE6790325E2C4069F83CCEC7E5391813AEDEF8395EB8779991DC1636909AD57B"
+      "bytes": 51286,
+      "sha256": "BFA24629B42075AE10DF987EB5841E49B9FE822CDCF586CB604E2FEDA76F8A25"
     },
     {
       "column": 21,
@@ -3140,8 +3142,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c21_r18.webp",
-      "bytes": 10126,
-      "sha256": "1A4FC02D712A6F4A7D74C43DA08CADAE1D13C9857BAF7C15888CC99AC93510EE"
+      "bytes": 49944,
+      "sha256": "9F50C7A04C6D811D2E8AC430AF8FADEC1BA099C2700757689BED42710859BBFA"
     },
     {
       "column": 22,
@@ -3151,8 +3153,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c22_r18.webp",
-      "bytes": 11236,
-      "sha256": "FE37DAB73731209E2B6B50C78FAC7574B6CBC86B161B40D77684BFEFE60227DF"
+      "bytes": 63348,
+      "sha256": "7100AB8FE6896904330579A1B1CA6B4C6DEC9CF980456FA5BCE4A82040477172"
     },
     {
       "column": 19,
@@ -3162,8 +3164,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c19_r19.webp",
-      "bytes": 12536,
-      "sha256": "3C1C751838B65D094DBB9D04B359B5FE619E51CCC009230250F458455F84D74E"
+      "bytes": 76648,
+      "sha256": "8F617350CDDC4BAF6883A4A2E963BA57966448026F9CC298E2BCED085FB3EC09"
     },
     {
       "column": 20,
@@ -3173,8 +3175,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c20_r19.webp",
-      "bytes": 9120,
-      "sha256": "371C21CA3AC78B1F7777A64916DEBCC3E9CEDB7A9B57D74CBEDD9F0E6AE7F85F"
+      "bytes": 51376,
+      "sha256": "97148C4037027E0173883837D0AD8B9EDA64F1D59A73D5AB4D9B98AF186B7A65"
     },
     {
       "column": 21,
@@ -3184,10 +3186,8 @@
       "width": 512,
       "height": 512,
       "file": "canada_ultra_c21_r19.webp",
-      "bytes": 9182,
-      "sha256": "3F69863D30CF2CDABFF84F5FC4F4082528F9E2B9C75970494DF2108630730C89"
+      "bytes": 54526,
+      "sha256": "BC4400C991CFB3C3EB140BB504C298F304B122E943EB70774F0D28595B61973A"
     }
-  ],
-  "source": "NASA Blue Marble Next Generation (April 2004)",
-  "sourceUrl": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/bmng/bmng-base/april/world.200404.3x21600x10800_geo.tif"
+  ]
 }

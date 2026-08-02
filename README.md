@@ -12,7 +12,7 @@ tiles on demand and keeps a bounded, persistent local cache.
 Production clients use immutable Git tags:
 
 ```text
-https://raw.githubusercontent.com/jenesaisquoi-dev/cityquiz-enhancer-satellite/v1/{quiz}/{file}
+https://raw.githubusercontent.com/jenesaisquoi-dev/cityquiz-enhancer-satellite/v2/{quiz}/{file}
 ```
 
 Never move or replace files behind a published tag. Publish a new tag and
@@ -24,9 +24,8 @@ workflow before publication.
 
 ## Sources and attribution
 
-- NASA Blue Marble Next Generation imagery is credited to NASA Earth
-  Observatory.
-- ESA WorldCover Sentinel-2 imagery is © ESA WorldCover project 2021 and is
+- Every quiz uses the ESA WorldCover Sentinel-2 median L2A RGB composite for
+  2021 at 10 m resolution. The imagery is © ESA WorldCover project 2021 and is
   distributed under CC BY 4.0.
 - Map projection and region geometry are aligned with CityQuiz quiz maps.
 
