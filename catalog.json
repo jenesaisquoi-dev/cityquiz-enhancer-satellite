@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 1,
+  "assetVersion": "v1",
+  "quizCount": 16,
+  "totalBytes": 58986106,
+  "quizzes": [
+    {
+      "quiz": "africa",
+      "width": 16384,
+      "height": 10240,
+      "tileSize": 512,
+      "tileCount": 216,
+      "totalBytes": 2016364,
+      "source": "NASA Blue Marble Next Generation (April 2004)"
+    },
+    {
+      "quiz": "asia",
+      "width": 16384,
+      "height": 10240,
+      "tileSize": 512,
+      "tileCount": 320,
+      "totalBytes": 5027258,
+      "source": "NASA Blue Marble Next Generation (April 2004)"
+    },
+    {
+      "quiz": "australia",
+      "width": 16384,
+      "height": 10240,
+      "tileSize": 512,
+      "tileCount": 309,
+      "totalBytes": 2267952,
+      "source": "NASA Blue Marble Next Generation (April 2004)"
+    },
+    {
+      "quiz": "brazil",
+      "width": 16384,
+      "height": 10240,
+      "tileSize": 512,
+      "tileCount": 226,
+      "totalBytes": 1686246,
+      "source": "NASA Blue Marble Next Generation (April 2004)"
+    },
+    {
+      "quiz": "canada",
+      "width": 16384,
+      "height": 10240,
+      "tileSize": 512,
+      "tileCount": 288,
+      "totalBytes": 3492452,
+      "source": "NASA Blue Marble Next Generation (April 2004)"
+    },
+    {
+      "quiz": "china",
+      "width": 16384,
+      "height": 10240,
+      "tileSize": 512,
+      "tileCount": 279,
+      "totalBytes": 3070858,
+      "source": "NASA Blue Marble Next Generation (April 2004)"
+    },
+    {
+      "quiz": "europe",
+      "width": 16384,
+      "height": 10240,
+      "tileSize": 512,
+      "tileCount": 288,
+      "totalBytes": 3807326,
+      "source": "NASA Blue Marble Next Generation (April 2004)"
+    },
+    {
+      "quiz": "france",
+      "width": 16384,
+      "height": 10240,
+      "tileSize": 512,
+      "tileCount": 249,
+      "totalBytes": 1893302,
+      "source": "NASA Blue Marble Next Generation, April 2004 (500 m)"
+    },
+    {
+      "quiz": "germany",
+      "width": 16384,
+      "height": 10240,
+      "tileSize": 512,
+      "tileCount": 242,
+      "totalBytes": 16452260,
+      "source": "ESA WorldCover Sentinel-2 median L2A RGB composite (2021, 10 m)"
+    },
+    {
+      "quiz": "india",
+      "width": 16384,
+      "height": 10240,
+      "tileSize": 512,
+      "tileCount": 190,
+      "totalBytes": 1361022,
+      "source": "NASA Blue Marble Next Generation (April 2004)"
+    },
+    {
+      "quiz": "mexico",
+      "width": 16384,
+      "height": 10240,
+      "tileSize": 512,
+      "tileCount": 280,
+      "totalBytes": 1392250,
+      "source": "NASA Blue Marble Next Generation (April 2004)"
+    },
+    {
+      "quiz": "north-america",
+      "width": 16384,
+      "height": 14043,
+      "tileSize": 512,
+      "tileCount": 357,
+      "totalBytes": 4244776,
+      "source": "NASA Blue Marble Next Generation (April 2004)"
+    },
+    {
+      "quiz": "south-america",
+      "width": 16384,
+      "height": 16384,
+      "tileSize": 512,
+      "tileCount": 374,
+      "totalBytes": 3131968,
+      "source": "NASA Blue Marble Next Generation (April 2004)"
+    },
+    {
+      "quiz": "uk",
+      "width": 16384,
+      "height": 10240,
+      "tileSize": 512,
+      "tileCount": 124,
+      "totalBytes": 517890,
+      "source": "NASA Blue Marble Next Generation (April 2004)"
+    },
+    {
+      "quiz": "usa",
+      "width": 16384,
+      "height": 10240,
+      "tileSize": 512,
+      "tileCount": 434,
+      "totalBytes": 3776484,
+      "source": "NASA Blue Marble Next Generation (April 2004)"
+    },
+    {
+      "quiz": "world",
+      "width": 16384,
+      "height": 10240,
+      "tileSize": 512,
+      "tileCount": 290,
+      "totalBytes": 4847698,
+      "source": "NASA Blue Marble Next Generation (April 2004)"
+    }
+  ]
+}
